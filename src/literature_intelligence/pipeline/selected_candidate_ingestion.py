@@ -159,7 +159,7 @@ class SelectedCandidateIngestion:
                     domain_id=domains[code].id,
                     source="pubmed",
                     query_text="(" + " OR ".join(f'\"{pmid}\"[PMID]' for pmid in pmids) + ")",
-                    lookback_days=45,
+                    lookback_days=365,
                     version=(latest_version or 0) + 1,
                     is_active=True,
                 )
@@ -178,7 +178,7 @@ class SelectedCandidateIngestion:
                     "selection_package": selection_path.as_posix(),
                     "selection_package_sha256": _selection_sha256(selection_path),
                     "selected": selected,
-                    "lookback_days": 45,
+                    "lookback_days": 365,
                     "require_batch_publish_confirmation": True,
                 },
             )

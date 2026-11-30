@@ -1,8 +1,8 @@
 {
   "version": "0.1",
   "retrieval": {
-    "lookback_days": 45,
-    "pubmed_date_field": "edat",
+    "lookback_days": 365,
+    "pubmed_date_field": "pdat",
     "sort": "relevance",
     "per_domain_hard_cap": 200,
     "deduplication_keys": ["pmid", "doi", "historical_processing_state"],
@@ -32,9 +32,11 @@
     }
   },
   "recency_scoring": [
-    {"min_age_days": 0, "max_age_days": 14, "points": 10},
-    {"min_age_days": 15, "max_age_days": 30, "points": 7},
-    {"min_age_days": 31, "max_age_days": 45, "points": 4}
+    {"min_age_days": 0, "max_age_days": 30, "points": 10},
+    {"min_age_days": 31, "max_age_days": 90, "points": 8},
+    {"min_age_days": 91, "max_age_days": 180, "points": 6},
+    {"min_age_days": 181, "max_age_days": 270, "points": 4},
+    {"min_age_days": 271, "max_age_days": 365, "points": 2}
   ],
   "scoring": {
     "weights": {

@@ -14,7 +14,7 @@
 V0.1 试运行配置由四个文件共同组成：
 
 - `config/domains.v1.json`：四个领域画像、PubMed concept blocks、排除/降级规则和多领域策略；
-- `config/update.v1.json`：45 天 EDAT 回看、四类候选入口、评分权重、时效分档及人工运行/发布规则；
+- `config/update.v1.json`：365 天 PDAT（发表日期）回看、四类候选入口、评分权重、时效分档及人工运行/发布规则；
 - `config/journal_tiers.v0.1.json`：全局 S-tier 和各领域 A/B-tier starter list，明确标记为待领域同事确认，不作为硬筛选；
 - `config/site.v2.json`：领域 code 到稳定站点 URL 的映射。
 
@@ -146,7 +146,7 @@ V0.1 试运行配置由四个文件共同组成：
   --site-url https://<owner>.github.io/<repository>/
 ~~~
 
-`config/update.v1.json` 已配置 45 天 PubMed EDAT 滚动回看，并预留时区、星期和运行时间。当前 `schedule.enabled=false`，只允许人工触发；该配置尚未接入调度器。45 天用于处理 PubMed 收录延迟，历史 PMID / DOI / 已处理状态仍须去重，不代表每次重新分析窗口内全部论文。
+`config/update.v1.json` 已配置 365 天 PubMed PDAT（发表日期）滚动回看，并预留时区、星期和运行时间。当前 `schedule.enabled=false`，只允许人工触发；该配置尚未接入调度器。检索窗口以每次任务实际触发日为基准动态计算，不写死具体日期：起始日期为触发日往前 365 天（含），截止日期为触发日前一天（含），不包含触发日当天。时间筛选统一以文献发表日期（PDAT）为准，不再使用入库日期（EDAT）。365 天宽窗口可充分覆盖 PubMed 收录与出版延迟，历史 PMID / DOI / 已处理状态仍须去重，不代表每次重新分析窗口内全部论文。时效评分（recency）同步调整为五档：0–30 天 10 分、31–90 天 8 分、91–180 天 6 分、181–270 天 4 分、271–365 天 2 分，保持时效满分 10 分与总分 100 分体系不变；时效仅为推荐质量的一个维度，窗口内较早发表的文献不会因时效得分较低而被排除。
 
 联网采集遵循 NCBI E-utilities 的请求频率限制；生产运行建议在 `.env` 配置 `NCBI_EMAIL`，高频调用时再配置个人 `NCBI_API_KEY`。采集后运行内容门禁，将结构、哈希和来源权利检查通过的论文推进到 `CONTENT_READY`，随后等待相关性筛选/AI 分析阶段。
 

@@ -53,9 +53,9 @@ def _spec(domain: str, route: str) -> QuerySpec:
         route=route,
         query=f"{domain} AND {route}",
         limit=50,
-        mindate="2026/07/28",
-        maxdate="2026/09/10",
-        datetype="edat",
+        mindate="2025/09/10",
+        maxdate="2026/09/09",
+        datetype="pdat",
         sort="relevance",
     )
 
@@ -89,9 +89,9 @@ class PubMedCandidateDryRunTests(unittest.TestCase):
         self.assertEqual({spec.route for spec in specs}, {
             "journal_radar", "frontier_radar", "clinical_radar", "business_relevance_radar"
         })
-        self.assertTrue(all(spec.mindate == "2026/07/28" for spec in specs))
-        self.assertTrue(all(spec.maxdate == "2026/09/10" for spec in specs))
-        self.assertTrue(all(spec.datetype == "edat" for spec in specs))
+        self.assertTrue(all(spec.mindate == "2025/09/10" for spec in specs))
+        self.assertTrue(all(spec.maxdate == "2026/09/09" for spec in specs))
+        self.assertTrue(all(spec.datetype == "pdat" for spec in specs))
         gut_journal = next(
             spec for spec in specs
             if spec.domain_code == "gut_health" and spec.route == "journal_radar"
@@ -140,8 +140,47 @@ class PubMedCandidateDryRunTests(unittest.TestCase):
             report["cross_domain_candidates"],
             [{"pmid": "2", "domain_codes": ["gut_health", "immune_health"]}],
         )
-        self.assertEqual(source.calls[0]["datetype"], "edat")
-        self.assertEqual(source.calls[0]["mindate"], "2026/07/28")
+        self.assertEqual(source.calls[0]["datetype"], "pdat")
+        self.assertEqual(source.calls[0]["mindate"], "2025/09/10")
+
+    def test_window_excludes_trigger_day_and_spans_365_days(self) -> None:
+        domains = json.loads(
+            (PROJECT_ROOT / "config" / "domains.v1.json").read_text(encoding="utf-8")
+        )
+        update = json.loads(
+            (PROJECT_ROOT / "config" / "update.v1.json").read_text(encoding="utf-8")
+        )
+        journals = json.loads(
+            (PROJECT_ROOT / "config" / "journal_tiers.v0.1.json").read_text(encoding="utf-8")
+        )
+        specs = build_query_specs(
+            domains=domains,
+            update=update,
+            journal_tiers=journals,
+            run_date=date(2026, 11, 27),
+        )
+        # 触发日 2026-11-27：起始 2025-11-27（含），截止 2026-11-26（含），不含触发日当天
+        self.assertTrue(all(spec.mindate == "2025/11/27" for spec in specs))
+        self.assertTrue(all(spec.maxdate == "2026/11/26" for spec in specs))
+        self.assertTrue(all(spec.datetype == "pdat" for spec in specs))
+
+    def test_early_window_candidate_is_not_dropped_by_recency(self) -> None:
+        # 候选筛选只看 PubMed 命中、历史去重与 per-domain cap，不看发表日期或 recency。
+        # 因此落在窗口最早期（recency 最低档）的文献也不会被时效性规则排除。
+        specs = [_spec("gut_health", "journal_radar")]
+        source = QueueSearchSource([(3, ("111", "222", "333"))])
+        report = run_candidate_dry_run(
+            source=source,
+            specs=specs,
+            per_domain_hard_cap=200,
+            historical_pmids=set(),
+            generated_at=datetime(2026, 11, 27, tzinfo=timezone.utc),
+        )
+        candidates = report["domains"][0]["candidates"]
+        self.assertEqual([item["pmid"] for item in candidates], ["111", "222", "333"])
+        self.assertEqual(report["date_window"]["pubmed_date_field"], "pdat")
+        self.assertEqual(report["date_window"]["start"], "2025-09-10")
+        self.assertEqual(report["date_window"]["end"], "2026-09-09")
 
 
 if __name__ == "__main__":

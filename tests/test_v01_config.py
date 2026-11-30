@@ -38,7 +38,7 @@ class V01ConfigurationTests(unittest.TestCase):
     def test_repository_v01_configuration_is_valid(self) -> None:
         result = validate_v01_configuration(**self.paths)
         self.assertEqual(result["status"], "valid")
-        self.assertEqual(result["lookback_days"], 45)
+        self.assertEqual(result["lookback_days"], 365)
         self.assertEqual(result["score_total"], 100)
         self.assertEqual(len(result["domain_codes"]), 4)
         self.assertEqual(result["journal_counts"], {"global_s": 12, "domain_a": 37, "domain_b": 46})

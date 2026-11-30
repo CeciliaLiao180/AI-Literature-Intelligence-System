@@ -89,9 +89,10 @@ def build_query_specs(
 ) -> list[QuerySpec]:
     retrieval = update["retrieval"]
     lookback_days = retrieval["lookback_days"]
-    window_start = run_date - timedelta(days=lookback_days - 1)
+    window_end = run_date - timedelta(days=1)
+    window_start = run_date - timedelta(days=lookback_days)
     mindate = window_start.strftime("%Y/%m/%d")
-    maxdate = run_date.strftime("%Y/%m/%d")
+    maxdate = window_end.strftime("%Y/%m/%d")
     datetype = retrieval["pubmed_date_field"]
     sort = retrieval["sort"]
     base_filter = retrieval["base_filter"].strip()

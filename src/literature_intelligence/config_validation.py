@@ -96,8 +96,8 @@ def _validate_domain_catalog(payload: dict[str, Any]) -> set[str]:
 def _validate_update_config(payload: dict[str, Any]) -> None:
     retrieval = payload.get("retrieval")
     _require(isinstance(retrieval, dict), "retrieval must be an object")
-    _require(retrieval.get("lookback_days") == 45, "PubMed lookback must be 45 days")
-    _require(str(retrieval.get("pubmed_date_field", "")).lower() == "edat", "PubMed date field must be EDAT")
+    _require(retrieval.get("lookback_days") == 365, "PubMed lookback must be 365 days")
+    _require(str(retrieval.get("pubmed_date_field", "")).lower() == "pdat", "PubMed date field must be PDAT")
     _require(retrieval.get("per_domain_hard_cap") == 200, "per-domain hard cap must be 200")
     dedupe = retrieval.get("deduplication_keys")
     _require(isinstance(dedupe, list) and {"pmid", "doi", "historical_processing_state"}.issubset(dedupe), "deduplication must cover PMID, DOI and historical state")
@@ -121,10 +121,10 @@ def _validate_update_config(payload: dict[str, Any]) -> None:
     _require(payload["scoring"].get("impact_factor_is_hard_filter") is False, "impact factor must not be a hard filter")
 
     recency = payload.get("recency_scoring")
-    _require(isinstance(recency, list) and len(recency) == 3, "recency scoring must contain three bands")
-    expected_bands = [(0, 14, 10), (15, 30, 7), (31, 45, 4)]
+    _require(isinstance(recency, list) and len(recency) == 5, "recency scoring must contain five bands")
+    expected_bands = [(0, 30, 10), (31, 90, 8), (91, 180, 6), (181, 270, 4), (271, 365, 2)]
     actual_bands = [(band.get("min_age_days"), band.get("max_age_days"), band.get("points")) for band in recency]
-    _require(actual_bands == expected_bands, "recency bands must be 0-14/15-30/31-45 days")
+    _require(actual_bands == expected_bands, "recency bands must be 0-30/31-90/91-180/181-270/271-365 days")
 
     frontier_types = payload.get("frontier_types")
     _require(isinstance(frontier_types, list), "frontier_types must be a list")
@@ -202,7 +202,7 @@ def validate_v01_configuration(
     return {
         "status": "valid",
         "domain_codes": sorted(domain_codes),
-        "lookback_days": 45,
+        "lookback_days": 365,
         "candidate_routes": sorted(EXPECTED_ROUTE_NAMES),
         "score_total": 100,
         "journal_counts": journal_counts,

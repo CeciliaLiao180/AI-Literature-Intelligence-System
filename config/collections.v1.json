@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "recent_progress_years": 5,
+  "categories": {
+    "foundational": {
+      "name": "基础精选",
+      "time_label": "不限发表时间",
+      "description": "收录具有长期参考价值的经典研究、高质量综述、重要机制研究及代表性临床证据。"
+    },
+    "recent_progress": {
+      "name": "近年重要进展",
+      "description": "收录具有创新性、前沿性和研究价值的代表性文献，不仅依据发表时间选择。"
+    }
+  },
+  "items": []
+}

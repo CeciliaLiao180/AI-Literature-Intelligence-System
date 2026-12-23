@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-12T09:10:01.899283Z",
+  "generated_at": "2026-12-23T11:31:43.601446Z",
   "publication_status": "published",
   "data_mode": "cumulative_database",
   "batch_id": "b9d2568e-3d17-4f65-b006-8b691907f453",
@@ -8,12 +8,18 @@
   "site": {
     "title": "科研文献速递",
     "subtitle": "面向保健食品、生物科技与生命科学研发人员的文献情报预览",
-    "config_version": "2.0",
+    "config_version": "3.0",
     "output_directory": "site",
     "home_latest_per_domain": 3,
     "archive": {
       "directory": "archive",
       "date_format": "%Y-%m-%d"
+    },
+    "home_latest_digest_items": 3,
+    "latest_digest": {
+      "lookback_days": 365,
+      "date_field": "PDAT",
+      "window_type": "rolling"
     }
   },
   "summary": {
@@ -27,11 +33,44 @@
   },
   "domains": [
     {
+      "code": "immune_health",
+      "slug": "immune",
+      "aliases": [
+        "immune-modulation"
+      ],
+      "name": "免疫",
+      "short_name": "免疫",
+      "description": "关注健康免疫功能、免疫稳态、炎症调节、免疫衰老、黏膜免疫、免疫代谢以及营养或天然成分与免疫。",
+      "status": "active",
+      "paper_ids": [
+        14,
+        15
+      ],
+      "paper_count": 2
+    },
+    {
+      "code": "healthy_aging",
+      "slug": "anti-aging",
+      "aliases": [
+        "healthy-aging"
+      ],
+      "name": "延衰",
+      "short_name": "延衰",
+      "description": "关注健康寿命、衰老机制、生物年龄与衰老标志物、细胞衰老及相关干预。",
+      "status": "active",
+      "paper_ids": [
+        11,
+        10,
+        15
+      ],
+      "paper_count": 3
+    },
+    {
       "code": "gut_health",
       "slug": "gut-health",
       "aliases": [],
-      "name": "肠道/胃肠健康",
-      "short_name": "肠道健康",
+      "name": "肠胃",
+      "short_name": "肠胃",
       "description": "关注胃肠道功能、肠道菌群、消化吸收、肠屏障、排便功能及胃肠道症状相关研究。",
       "status": "active",
       "paper_ids": [
@@ -47,46 +86,13 @@
       "paper_count": 8
     },
     {
-      "code": "immune_health",
-      "slug": "immune",
-      "aliases": [
-        "immune-modulation"
-      ],
-      "name": "免疫调节",
-      "short_name": "免疫调节",
-      "description": "关注健康免疫功能、免疫稳态、炎症调节、免疫衰老、黏膜免疫、免疫代谢以及营养或天然成分与免疫。",
-      "status": "active",
-      "paper_ids": [
-        14,
-        15
-      ],
-      "paper_count": 2
-    },
-    {
-      "code": "healthy_aging",
-      "slug": "anti-aging",
-      "aliases": [
-        "healthy-aging"
-      ],
-      "name": "延缓衰老/抗衰老",
-      "short_name": "健康衰老",
-      "description": "关注健康寿命、衰老机制、生物年龄与衰老标志物、细胞衰老及相关干预。",
-      "status": "active",
-      "paper_ids": [
-        11,
-        10,
-        15
-      ],
-      "paper_count": 3
-    },
-    {
       "code": "musculoskeletal_health",
       "slug": "musculoskeletal",
       "aliases": [
         "musculoskeletal-health"
       ],
-      "name": "肌骨/筋骨关节健康",
-      "short_name": "肌骨健康",
+      "name": "骨关节",
+      "short_name": "骨关节",
       "description": "关注肌肉、骨骼、关节和软骨功能，以及营养或天然成分干预研究。",
       "status": "active",
       "paper_ids": [
@@ -94,6 +100,28 @@
         12
       ],
       "paper_count": 2
+    },
+    {
+      "code": "cardiovascular_health",
+      "slug": "cardiovascular-health",
+      "aliases": [],
+      "name": "心血管",
+      "short_name": "心血管",
+      "description": "关注心脏与血管功能、血脂和血压管理，以及相关营养与生活方式干预研究。",
+      "status": "pending_configuration",
+      "paper_ids": [],
+      "paper_count": 0
+    },
+    {
+      "code": "weight_management",
+      "slug": "weight-management",
+      "aliases": [],
+      "name": "体型管理",
+      "short_name": "体型管理",
+      "description": "关注体重、体脂、腰围、身体成分与能量代谢，以及相关营养与生活方式干预研究。",
+      "status": "pending_configuration",
+      "paper_ids": [],
+      "paper_count": 0
     }
   ],
   "papers": [
@@ -414,7 +442,12 @@
       "publication_batch_ids": [
         "b031d6db-5d87-4506-96c6-5364ad63606a"
       ],
-      "latest_edition_date": "2026-09-07"
+      "latest_edition_date": "2026-09-07",
+      "epub_date": "2025-12-22",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
     },
     {
       "paper_id": 9,
@@ -715,7 +748,12 @@
       "publication_batch_ids": [
         "b9d2568e-3d17-4f65-b006-8b691907f453"
       ],
-      "latest_edition_date": "2026-11-12"
+      "latest_edition_date": "2026-11-12",
+      "epub_date": "2026-10-22",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
     },
     {
       "paper_id": 11,
@@ -1064,7 +1102,12 @@
       "publication_batch_ids": [
         "b9d2568e-3d17-4f65-b006-8b691907f453"
       ],
-      "latest_edition_date": "2026-11-12"
+      "latest_edition_date": "2026-11-12",
+      "epub_date": "2026-10-23",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
     },
     {
       "paper_id": 14,
@@ -1353,7 +1396,12 @@
       "publication_batch_ids": [
         "b9d2568e-3d17-4f65-b006-8b691907f453"
       ],
-      "latest_edition_date": "2026-11-12"
+      "latest_edition_date": "2026-11-12",
+      "epub_date": "2026-10-09",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
     },
     {
       "paper_id": 10,
@@ -1631,7 +1679,12 @@
       "publication_batch_ids": [
         "b9d2568e-3d17-4f65-b006-8b691907f453"
       ],
-      "latest_edition_date": "2026-11-12"
+      "latest_edition_date": "2026-11-12",
+      "epub_date": "2026-10-07",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
     },
     {
       "paper_id": 13,
@@ -1915,7 +1968,12 @@
       "publication_batch_ids": [
         "b9d2568e-3d17-4f65-b006-8b691907f453"
       ],
-      "latest_edition_date": "2026-11-12"
+      "latest_edition_date": "2026-11-12",
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
     },
     {
       "paper_id": 12,
@@ -2205,7 +2263,12 @@
       "publication_batch_ids": [
         "b9d2568e-3d17-4f65-b006-8b691907f453"
       ],
-      "latest_edition_date": "2026-11-12"
+      "latest_edition_date": "2026-11-12",
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
     },
     {
       "paper_id": 8,
@@ -2658,7 +2721,12 @@
       "publication_batch_ids": [
         "b9d2568e-3d17-4f65-b006-8b691907f453"
       ],
-      "latest_edition_date": "2026-11-12"
+      "latest_edition_date": "2026-11-12",
+      "epub_date": "2026-09-30",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
     },
     {
       "paper_id": 5,
@@ -2942,7 +3010,12 @@
       "publication_batch_ids": [
         "b031d6db-5d87-4506-96c6-5364ad63606a"
       ],
-      "latest_edition_date": "2026-09-07"
+      "latest_edition_date": "2026-09-07",
+      "epub_date": "2026-06-06",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
     },
     {
       "paper_id": 6,
@@ -3242,7 +3315,12 @@
       "publication_batch_ids": [
         "b031d6db-5d87-4506-96c6-5364ad63606a"
       ],
-      "latest_edition_date": "2026-09-07"
+      "latest_edition_date": "2026-09-07",
+      "epub_date": "2026-07-29",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
     },
     {
       "paper_id": 7,
@@ -3557,7 +3635,12 @@
       "publication_batch_ids": [
         "b031d6db-5d87-4506-96c6-5364ad63606a"
       ],
-      "latest_edition_date": "2026-09-07"
+      "latest_edition_date": "2026-09-07",
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
     },
     {
       "paper_id": 15,
@@ -3827,7 +3910,12 @@
       "publication_batch_ids": [
         "b9d2568e-3d17-4f65-b006-8b691907f453"
       ],
-      "latest_edition_date": "2026-11-12"
+      "latest_edition_date": "2026-11-12",
+      "epub_date": "2026-09-29",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
     }
   ],
   "batches": [
@@ -3887,11 +3975,14 @@
       ],
       "paper_count": 8,
       "domain_counts": {
-        "gut_health": 4,
         "immune_health": 2,
         "healthy_aging": 3,
-        "musculoskeletal_health": 2
-      }
+        "gut_health": 4,
+        "musculoskeletal_health": 2,
+        "cardiovascular_health": 0,
+        "weight_management": 0
+      },
+      "edition_label": "2026年第2期"
     },
     {
       "edition_date": "2026-09-07",
@@ -3911,11 +4002,14 @@
       ],
       "paper_count": 4,
       "domain_counts": {
-        "gut_health": 4,
         "immune_health": 0,
         "healthy_aging": 0,
-        "musculoskeletal_health": 0
-      }
+        "gut_health": 4,
+        "musculoskeletal_health": 0,
+        "cardiovascular_health": 0,
+        "weight_management": 0
+      },
+      "edition_label": "2026年第1期"
     }
   ],
   "screening_audit": {
@@ -3957,5 +4051,27 @@
       "retrieved_at": "2026-09-03",
       "sha256": "83533f0e353a23e2d55ef51f4f7fe733d4dc6e26cdef3dd7c3fe3106d01c5772"
     }
+  },
+  "collections": {
+    "version": "1.0",
+    "recent_progress_years": 5,
+    "recent_start_year": 2022,
+    "recent_end_year": 2026,
+    "categories": {
+      "foundational": {
+        "name": "基础精选",
+        "time_label": "不限发表时间",
+        "description": "收录具有长期参考价值的经典研究、高质量综述、重要机制研究及代表性临床证据。"
+      },
+      "recent_progress": {
+        "name": "近年重要进展",
+        "description": "收录具有创新性、前沿性和研究价值的代表性文献，不仅依据发表时间选择。"
+      }
+    },
+    "time_labels": {
+      "foundational": "不限发表时间",
+      "recent_progress": "近5年｜2022—2026年"
+    },
+    "items": []
   }
 }

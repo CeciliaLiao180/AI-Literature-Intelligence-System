@@ -293,6 +293,22 @@ def _display_publication_date(value: str | None, precision: str | None) -> str:
     return value
 
 
+def _display_epub_date(metadata: dict[str, Any]) -> str:
+    for item in metadata.get("article_dates", []):
+        if str(item.get("date_type", "")).casefold() != "electronic":
+            continue
+        year = item.get("year")
+        if not year:
+            break
+        value = str(year).zfill(4)
+        if item.get("month"):
+            value += f'-{int(item["month"]):02d}'
+        if item.get("month") and item.get("day"):
+            value += f'-{int(item["day"]):02d}'
+        return value
+    return "电子出版日期暂无"
+
+
 def render_preview(task_path: Path, screening_path: Path, results_path: Path, output_path: Path) -> dict[str, Any]:
     validation = validate_mvp_results(task_path, screening_path, results_path)
     tasks_package = json.loads(task_path.read_text(encoding="utf-8"))
@@ -324,6 +340,7 @@ def render_preview(task_path: Path, screening_path: Path, results_path: Path, ou
         publication_date = _display_publication_date(
             paper["publication_date"], meta["publication_date_precision"]
         )
+        epub_date = _display_epub_date(meta["publication_date_metadata"])
         cards.append(f'''
 <article class="paper-card">
   <div class="card-top"><div><span class="field-label">领域分类</span>{domains}</div><span class="quality pass">Quality Gate：{_e(quality["decision"]) } · {_e(quality["quality_score"])}</span></div>
@@ -331,7 +348,7 @@ def render_preview(task_path: Path, screening_path: Path, results_path: Path, ou
   <p class="original-title">{_e(paper["title"])}</p>
   <dl class="metadata">
     <div><dt>作者</dt><dd>{_e(authors)}</dd></div><div><dt>期刊</dt><dd>{_e(paper["journal"])}</dd></div>
-    <div><dt>发布日期</dt><dd>{_e(publication_date)}（精度：{_e(meta["publication_date_precision"]) }）</dd></div>
+    <div><dt>电子出版日期</dt><dd>{_e(epub_date)}</dd></div><div><dt>原始出版日期</dt><dd>{_e(publication_date)}（精度：{_e(meta["publication_date_precision"]) }）</dd></div>
     <div><dt>研究类型</dt><dd>{_e(analysis["study_type"])} / {_e(analysis["evidence_level"])}</dd></div>
   </dl>
 {warning_line}

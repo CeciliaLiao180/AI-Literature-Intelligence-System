@@ -1,9 +1,10 @@
 {
-  "version": "2.0",
+  "version": "3.0",
   "site_title": "科研文献速递",
   "site_subtitle": "面向保健食品、生物科技与生命科学研发人员的文献情报预览",
   "output_directory": "site",
   "home_latest_per_domain": 3,
+  "home_latest_digest_items": 3,
   "preview_batch_statuses": [
     "draft",
     "preview_ready",
@@ -17,46 +18,58 @@
   },
   "domains": [
     {
-      "code": "gut_health",
-      "slug": "gut-health",
-      "aliases": [],
-      "name": "肠道/胃肠健康",
-      "short_name": "肠道健康",
-      "description": "关注胃肠道功能、肠道菌群、消化吸收、肠屏障、排便功能及胃肠道症状相关研究。",
-      "status": "active"
-    },
-    {
       "code": "immune_health",
       "slug": "immune",
-      "aliases": [
-        "immune-modulation"
-      ],
-      "name": "免疫调节",
-      "short_name": "免疫调节",
+      "aliases": ["immune-modulation"],
+      "name": "免疫",
+      "short_name": "免疫",
       "description": "关注健康免疫功能、免疫稳态、炎症调节、免疫衰老、黏膜免疫、免疫代谢以及营养或天然成分与免疫。",
       "status": "active"
     },
     {
       "code": "healthy_aging",
       "slug": "anti-aging",
-      "aliases": [
-        "healthy-aging"
-      ],
-      "name": "延缓衰老/抗衰老",
-      "short_name": "健康衰老",
+      "aliases": ["healthy-aging"],
+      "name": "延衰",
+      "short_name": "延衰",
       "description": "关注健康寿命、衰老机制、生物年龄与衰老标志物、细胞衰老及相关干预。",
+      "status": "active"
+    },
+    {
+      "code": "gut_health",
+      "slug": "gut-health",
+      "aliases": [],
+      "name": "肠胃",
+      "short_name": "肠胃",
+      "description": "关注胃肠道功能、肠道菌群、消化吸收、肠屏障、排便功能及胃肠道症状相关研究。",
       "status": "active"
     },
     {
       "code": "musculoskeletal_health",
       "slug": "musculoskeletal",
-      "aliases": [
-        "musculoskeletal-health"
-      ],
-      "name": "肌骨/筋骨关节健康",
-      "short_name": "肌骨健康",
+      "aliases": ["musculoskeletal-health"],
+      "name": "骨关节",
+      "short_name": "骨关节",
       "description": "关注肌肉、骨骼、关节和软骨功能，以及营养或天然成分干预研究。",
       "status": "active"
+    },
+    {
+      "code": "cardiovascular_health",
+      "slug": "cardiovascular-health",
+      "aliases": [],
+      "name": "心血管",
+      "short_name": "心血管",
+      "description": "关注心脏与血管功能、血脂和血压管理，以及相关营养与生活方式干预研究。",
+      "status": "pending_configuration"
+    },
+    {
+      "code": "weight_management",
+      "slug": "weight-management",
+      "aliases": [],
+      "name": "体型管理",
+      "short_name": "体型管理",
+      "description": "关注体重、体脂、腰围、身体成分与能量代谢，以及相关营养与生活方式干预研究。",
+      "status": "pending_configuration"
     }
   ]
 }

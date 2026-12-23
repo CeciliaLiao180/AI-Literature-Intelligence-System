@@ -79,7 +79,7 @@ class StaticSiteTests(unittest.TestCase):
         self.temp_dir.cleanup()
 
     def test_generates_expected_information_architecture(self) -> None:
-        self.assertEqual(self.result["domain_pages"], 4)
+        self.assertEqual(self.result["domain_pages"], 6)
         self.assertEqual(self.result["domain_alias_pages"], 3)
         self.assertEqual(self.result["paper_pages"], len(self.data["papers"]))
         generated_files = set(self.result["generated_files"])
@@ -92,10 +92,20 @@ class StaticSiteTests(unittest.TestCase):
             "data/site-data.json",
             "data/site-manifest.json",
             "archive/index.html",
+            "about.html",
+            "collections/index.html",
+            "collections/gut-health.html",
+            "collections/immune.html",
+            "collections/anti-aging.html",
+            "collections/musculoskeletal.html",
+            "collections/cardiovascular-health.html",
+            "collections/weight-management.html",
             "domains/gut-health.html",
             "domains/immune.html",
             "domains/anti-aging.html",
             "domains/musculoskeletal.html",
+            "domains/cardiovascular-health.html",
+            "domains/weight-management.html",
             "domains/immune-modulation.html",
             "domains/healthy-aging.html",
             "domains/musculoskeletal-health.html",
@@ -163,10 +173,17 @@ class StaticSiteTests(unittest.TestCase):
     def test_home_and_domain_pages_show_data_and_empty_states(self) -> None:
         home = (self.output / "index.html").read_text(encoding="utf-8")
         self.assertIn("科研文献速递", home)
-        self.assertIn("肠道/胃肠健康", home)
-        self.assertIn("免疫调节", home)
-        self.assertIn("延缓衰老/抗衰老", home)
-        self.assertIn("肌骨/筋骨关节健康", home)
+        self.assertIn("专题精选", home)
+        self.assertIn("最新速递", home)
+        self.assertNotIn("不限发表时间", home)
+        self.assertIn("近年重要进展 · 近3-5年", home)
+        self.assertIn("肠胃", home)
+        self.assertIn("免疫", home)
+        self.assertIn("延衰", home)
+        self.assertIn("骨关节", home)
+        self.assertIn("心血管", home)
+        self.assertIn("体型管理", home)
+        self.assertEqual(home.count("检索配置待接入"), 2)
         self.assertIn(self.data["papers"][0]["ai_title"], home)
         self.assertIn(f"本期更新 · {self.data['latest_edition_date']}", home)
         self.assertIn(
@@ -175,8 +192,9 @@ class StaticSiteTests(unittest.TestCase):
         self.assertIn('href="archive/index.html"', home)
         self.assertIn('<span class="journal-name">Gut microbes</span>', home)
         self.assertIn('title="Journal Impact Factor · 2025 JIF · 来源：Taylor &amp; Francis">IF：15.3</a>', home)
-        expected_home_rows = sum(
-            min(domain["paper_count"], 3) for domain in self.data["domains"]
+        expected_home_rows = min(
+            self.data["archives"][0]["paper_count"],
+            self.data["site"]["home_latest_digest_items"],
         )
         self.assertEqual(home.count('class="paper-row-head"'), expected_home_rows)
 
@@ -195,7 +213,11 @@ class StaticSiteTests(unittest.TestCase):
             page = (
                 self.output / "domains" / f"{domain['slug']}.html"
             ).read_text(encoding="utf-8")
-            self.assertIn(f"本领域共 {domain['paper_count']} 篇", page)
+            if domain["status"] == "pending_configuration":
+                self.assertIn("检索配置待接入", page)
+                self.assertIn("检索配置将在后续接入", page)
+            else:
+                self.assertIn(f"本领域共 {domain['paper_count']} 篇", page)
             if domain["paper_count"]:
                 self.assertEqual(
                     page.count('class="paper-row"'), domain["paper_count"]
@@ -208,6 +230,7 @@ class StaticSiteTests(unittest.TestCase):
             encoding="utf-8"
         )
         self.assertIn("历史速递", archive_index)
+        self.assertNotIn("近365天滚动窗口", archive_index)
         self.assertIn(f"共 {len(self.data['archives'])} 期", archive_index)
         for archive in self.data["archives"]:
             self.assertIn(f'href="{archive["edition_date"]}/"', archive_index)
@@ -218,6 +241,8 @@ class StaticSiteTests(unittest.TestCase):
         self.assertEqual(edition.count('class="paper-row"'), 4)
         self.assertIn('href="../../papers/4.html"', edition)
         self.assertIn('href="../index.html">历史速递</a>', edition)
+        self.assertIn("2026-06-01 至 2026-09-07", edition)
+        self.assertNotIn("2026-06-01 至 2026-12-31", edition)
 
     def test_legacy_domain_urls_redirect_to_canonical_routes(self) -> None:
         redirects = {
@@ -238,7 +263,8 @@ class StaticSiteTests(unittest.TestCase):
             "合生元改善中老年慢性便秘的随机对照证据",
             "作者",
             "期刊",
-            "发布时间",
+            "电子出版日期",
+            "原始出版日期",
             "PMID",
             "DOI",
             "研究背景",

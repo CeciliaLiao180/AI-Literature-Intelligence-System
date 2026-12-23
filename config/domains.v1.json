@@ -28,7 +28,7 @@
   "domains": [
     {
       "code": "gut_health",
-      "name_zh": "肠道/胃肠健康",
+      "name_zh": "肠胃",
       "description": "关注与胃肠道功能、肠道菌群、消化吸收、肠屏障、排便功能、胃肠道症状及相关宿主健康效应有关的研究；包括益生菌、益生元、合生元、后生元、膳食成分、植物活性成分等对上述指标的影响。明确排除：仅讨论食品发酵、生产工艺或菌株工业性能，但没有肠道/宿主健康结果的研究；仅因为标题或摘要出现 probiotics、microbiota 等关键词，但研究主题与肠道健康没有实质关系的论文。对边界不清楚的研究不要强行判断，保留为 uncertain / 后续人工审核候选。",
       "is_active": true,
       "priority_topics": [
@@ -48,7 +48,7 @@
     },
     {
       "code": "healthy_aging",
-      "name_zh": "延缓衰老/健康衰老",
+      "name_zh": "延衰",
       "description": "关注衰老机制、生物年龄与衰老标志物、细胞衰老、健康寿命及器官衰老研究；优先营养、天然成分、新机制和具有转化价值的研究。",
       "is_active": true,
       "priority_topics": [
@@ -66,7 +66,7 @@
     },
     {
       "code": "musculoskeletal_health",
-      "name_zh": "肌骨/筋骨关节健康",
+      "name_zh": "骨关节",
       "description": "关注骨、关节、软骨和肌肉功能，尤其是骨质疏松、骨关节炎、肌少症及营养或天然成分干预；纯手术、关节置换、假体和植入器械研究默认排除或降级。",
       "is_active": true,
       "priority_topics": [
@@ -85,7 +85,7 @@
     },
     {
       "code": "immune_health",
-      "name_zh": "免疫调节",
+      "name_zh": "免疫",
       "description": "关注健康免疫功能、免疫稳态、炎症调节、免疫衰老、黏膜免疫、免疫代谢以及营养或天然成分与免疫；纯严重疾病药物治疗研究降低优先级，但可保留重要且可转化的免疫机制研究。",
       "is_active": true,
       "priority_topics": [

@@ -180,9 +180,26 @@ def _validate_journal_tiers(payload: dict[str, Any], domain_codes: set[str]) -> 
 def _validate_site_config(payload: dict[str, Any], domain_codes: set[str]) -> None:
     domains = payload.get("domains")
     _require(isinstance(domains, list), "site domains must be a list")
-    codes = [item.get("code") for item in domains if isinstance(item, dict)]
-    slugs = [item.get("slug") for item in domains if isinstance(item, dict)]
-    _require(set(codes) == domain_codes and len(codes) == len(set(codes)), "site domain codes must match the V0.1 catalog")
+    _require(all(isinstance(item, dict) for item in domains), "every site domain must be an object")
+    codes = [item.get("code") for item in domains]
+    slugs = [item.get("slug") for item in domains]
+    active_codes = {
+        item.get("code") for item in domains if item.get("status") == "active"
+    }
+    pending_codes = {
+        item.get("code")
+        for item in domains
+        if item.get("status") == "pending_configuration"
+    }
+    _require(
+        active_codes == domain_codes and pending_codes.isdisjoint(domain_codes),
+        "active site domain codes must match the V0.1 catalog; pending domains must be new",
+    )
+    _require(len(codes) == len(set(codes)), "site domain codes must be unique")
+    _require(
+        active_codes | pending_codes == set(codes),
+        "site domain status must be active or pending_configuration",
+    )
     _require(all(_non_blank(slug) for slug in slugs) and len(slugs) == len(set(slugs)), "site domain slugs must be non-blank and unique")
     immune = next(item for item in domains if item.get("code") == "immune_health")
     _require(immune.get("slug") == "immune", "immune_health must keep the stable immune URL")

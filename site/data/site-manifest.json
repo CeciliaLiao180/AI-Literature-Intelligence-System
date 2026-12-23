@@ -29,7 +29,7 @@
   "data_mode": "cumulative_database",
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "about.html": "cb1decf0874eed434c5d3c60b9a6b9845f81fcfcab3ce6fa60370182b7826339",
+    "about.html": "f8543a375f947cc83d902af25c70439f7dbc550037624dc113d75ad00e03984c",
     "archive/2026-09-07/index.html": "14ddadf9bc2e029b8ca33f322ddc2cd71388bccf9fcfa723cdd6fcd553d7ee70",
     "archive/2026-11-12/index.html": "5501f1377accb0646bd709ffa4eccf859cb1665446120805d99ade845f2da90c",
     "archive/index.html": "71710489c4c0ee36135c3752b2e9742582410d1f11dee6dc748f89a72c90cc1b",
@@ -43,7 +43,7 @@
     "collections/index.html": "95875310a05d45c983cb745a5382b70f61569dc328473856ff7bc47bf0557a0f",
     "collections/musculoskeletal.html": "58f21536d06ea2e2b6af453d6b49b2ede0a64e127c93d9bb3196a43ed453e8f3",
     "collections/weight-management.html": "e2887900c00d03144bf1d2bdf23c1a567261f08a6e5501bc2aed8e00ec66d905",
-    "data/site-data.json": "cbcf1fc0dfe60e3b0dbd6c9e8b1305a76a79b0436072753cbf08d895c0032dd4",
+    "data/site-data.json": "a66dd62c61f3b61a332a40f61a5abd522385100a473d9d8ccbe029cf3ff837de",
     "domains/anti-aging.html": "5ebbc747bd2b7f5c7adebe52dc83fcd59d02aafe8ba400f04770b372b2990c40",
     "domains/cardiovascular-health.html": "82b25999550e5726d7d78661feb3c92e6c745beec858d1935a3e2f753fe0a09e",
     "domains/gut-health.html": "d1c74702422e11f1288bb7c48c1dd5511ef08d3fd9a9c8b1cfbea5c36f356397",
@@ -53,7 +53,7 @@
     "domains/musculoskeletal-health.html": "84836d5449110dda1a28170c995a99eff97665a54b77ef2c935de084c05d4f34",
     "domains/musculoskeletal.html": "64b2fce74c17d274ef0a03677f54841a5c30413c49d55658a27f3c82e3a67b23",
     "domains/weight-management.html": "b456f219dc588987ac7236d2f87c99396ebea74fad75e218e824ed517dbfd43f",
-    "index.html": "13195e3c9d132359b49015a747366457995f27906cb3a6a284f9741ed5cc87d7",
+    "index.html": "06a1b59d3b044a7fe816a6756e0fe6522bdd28b063fee40e89dcbd9ee976f631",
     "papers/10.html": "b1747565b9db6cbf3bdc36e0466e8b26fdbb91ac0791f5b762a5291cddd4c77e",
     "papers/11.html": "0c8999d5f70b450f140258d6970c90b9495d8f37cee2740a20cf60e9a904c5c5",
     "papers/12.html": "c4eca499f7428217b41b6ed344b48f6de58b01c05cf1442fb2d80f81f4f034bf",
@@ -67,7 +67,7 @@
     "papers/8.html": "4745e45d223ee436abc904c67ed7b474c30f504b4551671ea24a00d77a586b36",
     "papers/9.html": "62a711be428d449d33a5f7917b806e49d8eb325d512cc9b73b54c35799f26475"
   },
-  "generated_at": "2026-12-23T11:31:43.601446Z",
+  "generated_at": "2026-12-23T11:49:01.939606Z",
   "latest_batch_id": "b9d2568e-3d17-4f65-b006-8b691907f453",
   "latest_edition_date": "2026-11-12",
   "paper_ids": [

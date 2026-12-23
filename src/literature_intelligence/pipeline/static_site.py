@@ -973,7 +973,7 @@ def _render_index(data: dict[str, Any]) -> str:
         if data["publication_status"] == "published"
         else "AI Research Digest · Preview"
     )
-    source_section = '''<section class="home-sources"><div class="home-sources-head"><h2>文献数据来源</h2><p>系统使用及计划接入的文献平台</p></div><div class="source-group"><h3>已接入自动检索</h3><div class="source-tags"><span class="source-item connected">PubMed：核心医学文献</span></div></div><div class="source-group"><h3>计划接入</h3><div class="source-tags"><span class="source-item">Europe PMC：文献及开放全文补充</span><span class="source-item">PMC：开放全文获取</span><span class="source-item">bioRxiv、medRxiv：预印本</span><span class="source-item">ClinicalTrials.gov：国际临床试验</span><span class="source-item">Crossref、OpenAlex：按需补充元数据</span></div></div></section>'''
+    source_section = '''<section class="home-sources"><div class="home-sources-head"><h2>文献数据来源</h2><p>系统使用及计划接入的文献平台</p></div><div class="source-group"><h3>已接入自动检索</h3><div class="source-tags"><span class="source-item connected">PubMed：核心医学文献</span></div></div><div class="source-group"><h3>已接入（未启用检索）</h3><div class="source-tags"><span class="source-item connected">Europe PMC：文献及开放全文补充</span></div></div><div class="source-group"><h3>计划接入</h3><div class="source-tags"><span class="source-item">PMC：开放全文获取</span><span class="source-item">bioRxiv、medRxiv：预印本</span><span class="source-item">ClinicalTrials.gov：国际临床试验</span><span class="source-item">Crossref、OpenAlex：按需补充元数据</span></div></div></section>'''
     body = f'''<main class="shell"><section class="hero"><div><span class="kicker">{kicker}</span><h1>{_e(data["site"]["title"])}</h1><p>{_e(data["site"]["subtitle"])}</p></div><div class="hero-stat"><strong>{data["summary"]["included"]}</strong><span>{count_label}</span></div></section><section class="core-grid"><a class="core-card latest" href="archive/index.html"><span class="kicker">Latest Digest</span><h2>最新速递</h2><p>追踪近{data["site"]["latest_digest"]["lookback_days"]}天内发表的研究，按期数持续更新。</p><div class="core-labels"><span>近{data["site"]["latest_digest"]["lookback_days"]}天滚动窗口</span></div><strong>查看最新速递 →</strong></a><a class="core-card curated" href="collections/index.html"><span class="kicker">Curated Collection</span><h2>专题精选</h2><p>长期积累高价值文献，持续整理各领域代表性研究。</p><div class="core-labels"><span>近年重要进展 · 近3-5年</span></div><strong>进入专题精选 →</strong></a></section>{edition_strip}<div class="section-head"><div><h2>关注领域</h2><p>从领域进入最新文献列表，再查看结构化研究详情。</p></div></div><section class="domain-grid">{cards}</section>{source_section}{''.join(sections)}</main>'''
     return _page(
         "首页",
@@ -1042,7 +1042,7 @@ def _render_about(data: dict[str, Any]) -> str:
     sources = [
         ("PubMed", "生物医学文献摘要与元数据", "候选文献自动检索与元数据获取", "已接入自动检索", "https://pubmed.ncbi.nlm.nih.gov/"),
         ("Crossref", "DOI 注册与出版元数据", "DOI 核验，不作为当前候选文献自动检索来源", "已接入 DOI 核验", "https://www.crossref.org/"),
-        ("Europe PMC", "生命科学文献平台", "计划用于补充文献来源", "计划接入", "https://europepmc.org/"),
+        ("Europe PMC", "生命科学文献平台", "已建立 API 连接，仅用于后续文献及开放全文补充；当前不参与候选文献检索", "已接入 · 未启用检索", "https://europepmc.org/"),
         ("PubMed Central（PMC）", "开放获取全文档案", "计划用于合规全文内容补充", "计划接入", "https://pmc.ncbi.nlm.nih.gov/"),
         ("OpenAlex", "开放科研知识图谱", "计划用于补充文献发现与元数据", "计划接入", "https://openalex.org/"),
         ("中国知网", "中文学术文献平台", "计划用于中文文献补充", "计划接入", "https://www.cnki.net/"),

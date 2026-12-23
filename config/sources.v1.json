@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "sources": {
+    "europe_pmc": {
+      "name": "Europe PMC",
+      "base_url": "https://www.ebi.ac.uk/europepmc/webservices/rest",
+      "connection_enabled": true,
+      "retrieval_enabled": false,
+      "purpose": "文献及开放全文补充"
+    }
+  }
+}

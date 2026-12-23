@@ -1,0 +1,667 @@
+{
+  "result_package_version": "1.0",
+  "generated_at": "2026-12-23T19:47:46.208684Z",
+  "execution_mode": "kimi_manual",
+  "source": {
+    "batch_id": "ee50d89a-6d46-4a86-a976-20261224a001",
+    "task_package_sha256": "0099251f8da4c5a9eef7d7087e0f107b321b2d2f65a58e5c2cfb22ac28267034",
+    "screening_results_sha256": "1f71b6074ee56c11d0111d160629eff06efc09017b6aef697a7d7610bd6533ce"
+  },
+  "prompts": {
+    "paper_analysis": "1.0.0",
+    "paper_classification": "1.0.0",
+    "report_composition": "1.0.0",
+    "report_quality_gate": "1.0.0"
+  },
+  "summary": {
+    "retrieved": 4,
+    "included": 4,
+    "excluded": 0,
+    "manual_review": 0,
+    "quality_pass": 4,
+    "quality_review": 0,
+    "quality_reject": 0
+  },
+  "items": [
+    {
+      "paper_id": 1,
+      "paper_task_id": "5b0b4687-a41c-494e-94fe-dd49cae61c08",
+      "pmid": "41677077",
+      "input_sha256": "3ec6d5b56195b59c7e062a0ab31e159adba440fc9b1e36165fff847ceea58675",
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "randomized_controlled_trial",
+        "evidence_level": "human_interventional",
+        "background": "衰弱是失能前的重要阶段，需要同时评价生活方式干预的功能获益和早期分子变化。",
+        "objective": "评估六个月营养补充与 supervised exercise 的多域生活方式干预对衰弱老年人功能轨迹及表观遗传衰老指标的影响。",
+        "methods": {
+          "design": "随机对照试验，比较多域生活方式干预与常规照护，并分析全血甲基化、五种表观遗传时钟和端粒长度估计。",
+          "intervention": "六个月营养补充与 supervised exercise。",
+          "comparator": "常规照护。",
+          "duration": "六个月。"
+        },
+        "sample": {
+          "size": null,
+          "population": "西班牙社区衰弱老年人；对照组19人，干预组28人。",
+          "species": "人类。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "干预组SHARE-FI衰弱评分较对照组显著改善。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Compared with the CG, a significant reduction in frailty, assessed by the SHARE-FI score, was observed in the IG (p < 0.0001).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "干预组握力、步速、Tinetti评分和Barthel指数均改善。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "The IG also showed improved grip strength (p = 0.0053), gait speed (p = 0.0125), the Tinetti score (p = 0.0031), and Barthel Index (p = 0.0484).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_3",
+            "claim": "干预与DNAm PhenoAge降低和甲基化端粒长度保持相关，但其他时钟无显著变化。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "The intervention was also associated with statistically significant improvements in nutritional blood markers, indicators of biological aging, including reduced DNAm PhenoAge (p = 0.0253) and preserved telomere length (p = 0.0246).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_4",
+            "claim": "其他表观遗传时钟未显示显著变化。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Other epigenetic clocks showed nonsignificant changes.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "仅47人且干预组与对照组人数较少，结果需要更大样本验证。",
+            "basis": "inferred"
+          },
+          {
+            "text": "营养补充和运动联合实施，无法区分各自的独立贡献。",
+            "basis": "inferred"
+          },
+          {
+            "text": "不同表观遗传时钟结果不一致，不能概括为全面逆转生物年龄。",
+            "basis": "inferred"
+          },
+          {
+            "text": "试验为回顾性注册。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "多域干预研究可同时评价功能终点和生物年龄指标，避免仅以分子时钟推断临床获益。",
+            "evidence_boundary": "结果来自小样本联合干预，不支持拆分为单一成分功效。"
+          },
+          {
+            "text": "DNAm PhenoAge和甲基化端粒长度可作为探索性补充指标，并应与多种时钟交叉验证。",
+            "evidence_boundary": "其他时钟无显著变化，指标选择仍需前瞻验证。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "小样本联合干预；不能将结果归因于某一种营养成分。"
+        ],
+        "needs_human_review": false
+      },
+      "classification": {
+        "schema_version": "1.0",
+        "classifications": [
+          {
+            "domain_code": "healthy_aging",
+            "score": 0.99,
+            "reason": "研究直接涉及衰老机制、生物年龄、健康寿命或器官衰老，符合延衰领域。"
+          }
+        ],
+        "unclassified": false,
+        "confidence": 0.99,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "多域生活方式干预改善衰弱功能并影响部分衰老指标",
+        "research_background": "衰弱老年人的功能改善需要兼顾临床功能与早期分子变化。",
+        "research_objective": "评价营养补充结合运动的多域干预对衰弱、功能和表观遗传衰老指标的影响。",
+        "study_design": "47名社区衰弱老年人随机对照试验，干预六个月并分析全血甲基化。",
+        "core_results": [
+          "干预组SHARE-FI衰弱评分显著改善。",
+          "握力、步速、Tinetti评分和Barthel指数均改善。",
+          "DNAm PhenoAge降低，甲基化端粒长度得到保持，但其他表观遗传时钟无显著变化。"
+        ],
+        "limitations": [
+          "样本量仅47人。",
+          "联合干预无法区分营养补充与运动的独立作用。",
+          "不同衰老时钟结果不一致。",
+          "试验为回顾性注册。"
+        ],
+        "rd_implications": [
+          "功能指标应作为干预评价核心，生物年龄指标作为补充。",
+          "不能把联合干预结果转化为单一营养补充剂的功效宣称。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/41677077/",
+          "https://doi.org/10.1111/acel.70376"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "小样本、联合干预，证据仍需更大试验验证。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.97,
+        "issues": [],
+        "confidence": 0.97,
+        "warnings": [
+          "摘要证据已逐条核对；研究类型和外推边界已保留。"
+        ],
+        "needs_human_review": false
+      }
+    },
+    {
+      "paper_id": 2,
+      "paper_task_id": "6455e951-775f-434f-9e9a-6720fb75daac",
+      "pmid": "42702600",
+      "input_sha256": "d2e8049ac41ba89de4411379fff6ac988a10d7effbfd16ed42d602efa5257e3d",
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "observational",
+        "evidence_level": "human_observational",
+        "background": "生命早期营养可能影响终身衰老，但人体长期证据有限。",
+        "objective": "利用英国战后糖配给自然实验，评估生命最初1000天糖限制与衰老相关疾病、生物年龄、器官年龄和死亡率的关系。",
+        "methods": {
+          "design": "英国生物样本库自然实验与观察性分析，结合多种生物年龄时钟、器官年龄和蛋白组学中介分析。",
+          "intervention": "生命最初1000天处于糖配给时期的历史暴露。",
+          "comparator": "未处于相同糖配给暴露时期的参与者。",
+          "duration": "生命早期暴露并进行长期随访；摘要未报告具体随访年限。"
+        },
+        "sample": {
+          "size": null,
+          "population": "英国生物样本库参与者。",
+          "species": "人类。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "生命早期糖配给暴露与衰老相关疾病发生率低9%相关。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Exposure to sugar rationing during the first 1,000 days of life is associated with a 9% lower incidence of hallmark-related disease, with a hazard ratio of 0.91 and a 95% confidence interval of 0.88-0.94",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "该暴露与全因死亡风险低19%相关。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "and a 19% lower risk of all-cause mortality, with a hazard ratio of 0.81 and a 95% confidence interval of 0.69-0.93.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_3",
+            "claim": "配给组在多种时钟上生物年龄低1.0至1.2岁，肺、心和肝器官年龄更低。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Rationed individuals show 1.0-1.2-year younger biological ages across multiple clocks and lower organ ages, particularly in the lung, heart, and liver.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_4",
+            "claim": "蛋白组分析识别47种变化蛋白，并富集AMPK和长寿通路、抑制mTOR信号。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Proteomic profiling identifies 47 altered proteins, with enrichment of adenosine monophosphate-activated protein kinase and longevity pathways and suppression of mechanistic target of rapamycin signaling.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "自然实验和观察性队列仍可能受社会时代、饮食及其他混杂因素影响。",
+            "basis": "inferred"
+          },
+          {
+            "text": "历史糖配给不等同于现代婴幼儿配方或补充剂干预。",
+            "basis": "inferred"
+          },
+          {
+            "text": "蛋白组富集和统计中介不能单独证明分子因果机制。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "生命早期添加糖暴露可作为长期健康研究的重要时间窗，但现代干预需要独立伦理与临床验证。",
+            "evidence_boundary": "结果为历史自然实验关联，不支持对现代产品作疾病预防或延寿承诺。"
+          },
+          {
+            "text": "可联合疾病、器官年龄和蛋白组指标研究早期营养的长期效应。",
+            "evidence_boundary": "多指标一致性仍不能消除观察性研究混杂。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "自然实验结果不等同于随机干预因果证据。"
+        ],
+        "needs_human_review": false
+      },
+      "classification": {
+        "schema_version": "1.0",
+        "classifications": [
+          {
+            "domain_code": "healthy_aging",
+            "score": 0.99,
+            "reason": "研究直接涉及衰老机制、生物年龄、健康寿命或器官衰老，符合延衰领域。"
+          }
+        ],
+        "unclassified": false,
+        "confidence": 0.99,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "生命早期糖配给与更低生物年龄及死亡风险相关",
+        "research_background": "生命早期糖暴露的长期衰老效应缺少大样本人群证据。",
+        "research_objective": "评估生命最初1000天糖配给暴露与长期疾病、生物年龄和死亡风险的关系。",
+        "study_design": "64,809名英国生物样本库参与者的自然实验与观察性分析。",
+        "core_results": [
+          "糖配给暴露与衰老相关疾病发生率低9%相关。",
+          "与全因死亡风险低19%相关。",
+          "多种时钟显示生物年龄低1.0至1.2岁，肺、心和肝器官年龄更低。",
+          "蛋白组学识别47种变化蛋白及相关长寿通路。"
+        ],
+        "limitations": [
+          "自然实验仍可能受时代和人群混杂影响。",
+          "历史糖配给不能直接外推为现代营养干预效果。",
+          "统计中介和通路富集不等于机制因果证明。"
+        ],
+        "rd_implications": [
+          "支持把生命早期营养纳入长期衰老研究设计。",
+          "不应据此为现代婴幼儿产品作延寿或疾病预防宣称。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42702600/",
+          "https://doi.org/10.1038/s41467-026-76257-1"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "结果为人群关联，不应改写为确定的干预因果。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.97,
+        "issues": [],
+        "confidence": 0.97,
+        "warnings": [
+          "摘要证据已逐条核对；研究类型和外推边界已保留。"
+        ],
+        "needs_human_review": false
+      }
+    },
+    {
+      "paper_id": 3,
+      "paper_task_id": "185955b8-2b0c-475a-90f1-a25cf5ba300e",
+      "pmid": "41819088",
+      "input_sha256": "2852402f8615c3336055ab9c61cc0b4cab7c9a92a1dd0489313d5d142c93739c",
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "animal",
+        "evidence_level": "animal",
+        "background": "氧化应激与衰老相关，但可干预的铁—脂质代谢轴及其跨组织作用尚不明确。",
+        "objective": "解析ACSL4介导的ferro-aging机制，并评价维生素C作为ACSL4直接抑制剂在老年非人灵长类中的长期作用。",
+        "methods": {
+          "design": "人与非人灵长类多组织分析、机制筛选、小鼠基因编辑及老年猴长期干预，结合多组学衰老时钟。",
+          "intervention": "维生素C长期给药超过40个月；另含肝ACSL4基因编辑。",
+          "comparator": "相应对照动物；摘要未报告完整随机化和对照细节。",
+          "duration": "维生素C干预超过40个月。"
+        },
+        "sample": {
+          "size": null,
+          "population": "人体组织、非人灵长类和小鼠模型；摘要未报告样本量。",
+          "species": "人类组织、猴和小鼠。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "多组织分析显示年龄相关铁积累及ACSL4调控的慢性脂质过氧化。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Multi-tissue profiling in humans and non-human primates reveals age-progressive iron accumulation, fueling chronic lipid peroxidation orchestrated by acyl-coenzyme A (CoA) synthetase long-chain family member 4 (ACSL4).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "研究通过功能筛选和靶点结合实验识别维生素C为ACSL4直接抑制剂。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Through functional screening and target engagement studies, we identify vitamin C (VC) as a direct inhibitor of ACSL4.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_3",
+            "claim": "老年猴长期维生素C给药降低多组织ferro-aging特征，减轻多器官病理并改善神经和代谢功能。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Long-term VC administration in aged monkeys for over 40 months potently reduces ferro-aging signatures across tissues, attenuates multi-organ pathology, and improves neurological and metabolic functions.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_4",
+            "claim": "多组学衰老时钟提示维生素C介导的生物年龄逆转。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Multi-omic aging clocks indicate the VC-mediated reversal of biological age.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "核心干预证据来自动物，不能外推为人体抗衰老功效。",
+            "basis": "inferred"
+          },
+          {
+            "text": "摘要未报告样本量、剂量、随机化和不良事件。",
+            "basis": "inferred"
+          },
+          {
+            "text": "多组学时钟的生物年龄变化不等同于寿命延长或临床疾病减少。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "ACSL4和铁—脂质轴可作为衰老机制研究候选靶点。",
+            "evidence_boundary": "候选靶点主要来自临床前机制，人体可药性仍需验证。"
+          },
+          {
+            "text": "维生素C研究需明确剂量、长期安全性和目标人群，并设置临床功能终点。",
+            "evidence_boundary": "现有结果不支持一般人群长期高剂量使用或人体功效宣称。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "动物长期给药结果不代表人体功效或安全性。"
+        ],
+        "needs_human_review": false
+      },
+      "classification": {
+        "schema_version": "1.0",
+        "classifications": [
+          {
+            "domain_code": "healthy_aging",
+            "score": 0.99,
+            "reason": "研究直接涉及衰老机制、生物年龄、健康寿命或器官衰老，符合延衰领域。"
+          }
+        ],
+        "unclassified": false,
+        "confidence": 0.99,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "维生素C抑制ACSL4并改善灵长类衰老相关表型",
+        "research_background": "铁积累与脂质过氧化可能构成可干预的衰老机制。",
+        "research_objective": "验证ACSL4介导的ferro-aging机制，并评价长期维生素C干预的动物效应。",
+        "study_design": "多组织机制研究结合小鼠基因编辑及老年猴超过40个月干预。",
+        "core_results": [
+          "研究提出ACSL4介导的铁—脂质ferro-aging轴。",
+          "功能筛选和靶点结合实验识别维生素C为ACSL4直接抑制剂。",
+          "老年猴长期给药降低多组织相关衰老特征，并改善神经和代谢功能。",
+          "多组学时钟提示生物年龄指标改善。"
+        ],
+        "limitations": [
+          "核心证据为临床前动物研究。",
+          "摘要未报告样本量、剂量和安全性细节。",
+          "生物年龄时钟变化不等于人体延寿或疾病风险降低。"
+        ],
+        "rd_implications": [
+          "ACSL4可作为后续衰老机制与标志物研究线索。",
+          "人体研究必须重新评价剂量、长期安全性和临床终点，不能直接转化产品宣称。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/41819088/",
+          "https://doi.org/10.1016/j.cmet.2026.02.010"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "动物证据，不支持人体抗衰老功效宣称。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.97,
+        "issues": [],
+        "confidence": 0.97,
+        "warnings": [
+          "摘要证据已逐条核对；研究类型和外推边界已保留。"
+        ],
+        "needs_human_review": false
+      }
+    },
+    {
+      "paper_id": 4,
+      "paper_task_id": "d18fe756-bb69-4de9-822b-834362663c56",
+      "pmid": "41299092",
+      "input_sha256": "a77809ecc8755c2fa75783092cc862155223d5591ca33faba1ffa13b79346a92",
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "observational",
+        "evidence_level": "human_observational",
+        "background": "不同器官衰老速度可能不同，需要跨人群、可解释的风险分层工具。",
+        "objective": "开发并跨队列验证整体及十种器官特异性血浆蛋白组衰老时钟，评估其与疾病和死亡风险的关系。",
+        "methods": {
+          "design": "基于血浆蛋白组和机器学习的模型开发与外部验证，并开展疾病、死亡、遗传和环境因素关联分析。",
+          "intervention": null,
+          "comparator": "不同器官衰老加速度、疾病状态和遗传背景人群。",
+          "duration": "摘要未报告随访年限。"
+        },
+        "sample": {
+          "size": null,
+          "population": "英国生物样本库43,616人开发，中国3,977人和美国800人验证。",
+          "species": "人类。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "研究开发整体及十种器官特异性蛋白组衰老时钟，并在中国和美国队列验证。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Here, using plasma proteomics and machine learning, we developed organismal and ten organ-specific aging clocks in the UK Biobank (n = 43,616) and validated their high accuracy in cohorts from China (n = 3,977) and the USA (n = 800; cross-cohort r = 0.98 and 0.93).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "器官衰老加速在临床和遗传因素之外预测疾病发生、进展及死亡，脑衰老与死亡关联最强。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Accelerated organ aging predicted disease onset, progression and mortality beyond clinical and genetic risk factors, with brain aging being most strongly linked to mortality.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_3",
+            "claim": "脑衰老时钟可在APOE单倍型间进一步分层阿尔茨海默病风险。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "The brain aging clock further stratified Alzheimer's disease risk across APOE haplotypes",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_4",
+            "claim": "超年轻脑表型可能与APOE4背景下的认知韧性相关。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "and a super-youthful brain appears to confer resilience to APOE4.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "模型预测和风险分层属于观察性证据，不证明改变蛋白组时钟会改善结局。",
+            "basis": "inferred"
+          },
+          {
+            "text": "不同队列和检测平台的可迁移性仍需持续前瞻验证。",
+            "basis": "inferred"
+          },
+          {
+            "text": "摘要未报告完整随访期、绝对风险和模型校准指标。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "器官特异性蛋白组时钟可用于衰老研究分层和标志物探索。",
+            "evidence_boundary": "当前为风险预测工具，不是已验证的干预疗效替代终点。"
+          },
+          {
+            "text": "脑衰老与APOE联合分层可作为认知衰老研究方向。",
+            "evidence_boundary": "不能把关联性韧性解释为预防或治疗阿尔茨海默病的效果。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "观察性预测模型，不能作为干预有效性的替代证明。"
+        ],
+        "needs_human_review": false
+      },
+      "classification": {
+        "schema_version": "1.0",
+        "classifications": [
+          {
+            "domain_code": "healthy_aging",
+            "score": 0.99,
+            "reason": "研究直接涉及衰老机制、生物年龄、健康寿命或器官衰老，符合延衰领域。"
+          }
+        ],
+        "unclassified": false,
+        "confidence": 0.99,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "器官特异性蛋白组时钟预测疾病与死亡风险",
+        "research_background": "器官衰老差异需要可跨人群验证的蛋白组评价工具。",
+        "research_objective": "构建器官特异性衰老时钟并验证其疾病与死亡风险分层能力。",
+        "study_design": "英国43,616人开发，中国3,977人和美国800人验证的血浆蛋白组机器学习研究。",
+        "core_results": [
+          "构建整体及十种器官特异性衰老时钟，跨队列相关系数为0.98和0.93。",
+          "器官衰老加速在临床和遗传因素之外预测疾病与死亡。",
+          "脑衰老与死亡关联最强，并可进一步分层阿尔茨海默病风险。",
+          "超年轻脑表型可能与APOE4背景下的韧性相关。"
+        ],
+        "limitations": [
+          "观察性模型不能证明干预时钟可改善结局。",
+          "需要更多前瞻队列验证迁移性和临床用途。",
+          "摘要未报告完整绝对风险和校准数据。"
+        ],
+        "rd_implications": [
+          "可作为器官衰老研究的分层和标志物工具。",
+          "不应把风险预测性能等同于疾病诊断或干预疗效。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/41299092/",
+          "https://doi.org/10.1038/s43587-025-01016-8"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "预测关联不构成干预获益证据。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.97,
+        "issues": [],
+        "confidence": 0.97,
+        "warnings": [
+          "摘要证据已逐条核对；研究类型和外推边界已保留。"
+        ],
+        "needs_human_review": false
+      }
+    }
+  ]
+}

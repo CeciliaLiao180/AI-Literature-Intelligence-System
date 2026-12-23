@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1",
+  "batch_id": "ee50d89a-6d46-4a86-a976-20261224a001",
+  "edition_date": "2026-12-24",
+  "source_metadata_packages": [
+    "data/candidate_runs/2026-12-24_aging_entries_metadata.json",
+    "data/candidate_runs/2026-12-24_aging_entry4_metadata.json"
+  ],
+  "selection_policy": "延衰新增入口三、四分别评估；选择摘要信息完整、具有研发价值且证据边界可清晰表达的真实 PubMed 论文，不为凑数降低质量。",
+  "selected": [
+    {
+      "pmid": "41677077",
+      "primary_domain": "healthy_aging",
+      "selection_reason": "入口三：47名衰弱老年人的随机对照研究，联合营养补充与 supervised exercise，同时评价功能和多种表观遗传衰老指标。"
+    },
+    {
+      "pmid": "42702600",
+      "primary_domain": "healthy_aging",
+      "selection_reason": "入口三：64,809人自然实验，连接生命早期糖配给、衰老相关疾病、生物年龄、器官年龄和死亡风险。"
+    },
+    {
+      "pmid": "41819088",
+      "primary_domain": "healthy_aging",
+      "selection_reason": "入口四：Cell Metabolism 灵长类长期维生素C研究，提出ACSL4介导的ferro-aging机制并包含多组织和多组学证据。"
+    },
+    {
+      "pmid": "41299092",
+      "primary_domain": "healthy_aging",
+      "selection_reason": "入口四：Nature Aging 器官特异性蛋白组衰老时钟，在多国队列开发验证，并评估疾病与死亡风险。"
+    }
+  ]
+}

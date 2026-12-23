@@ -1,0 +1,1442 @@
+{
+  "package_version": "1.0",
+  "generated_at": "2026-12-23T19:42:32.143047Z",
+  "batch": {
+    "batch_id": "ee50d89a-6d46-4a86-a976-20261224a001",
+    "source": "pubmed",
+    "required_state": "CONTENT_READY",
+    "pipeline_run_ids": [
+      "e5137857-5c1c-4966-82cc-d7176d2f87db"
+    ],
+    "task_count": 4,
+    "generated_at": "2026-12-23T19:42:32.143047Z"
+  },
+  "domain": null,
+  "selection": {
+    "required_state": "CONTENT_READY",
+    "domain_code": null,
+    "pipeline_run_id": "e5137857-5c1c-4966-82cc-d7176d2f87db",
+    "limit": null
+  },
+  "prompt_spec": {
+    "path": "D:/KimiData/kimi/Workspaces/文献速递工具/AI-Literature-Intelligence-System/config/prompts.v1.yaml",
+    "sha256": "aeeec236b5c63df916c1925a40e51f8b93a1c1a3d606a9febf84fb6476f3fc61",
+    "input_contract_version": "1.0",
+    "workflow": [
+      "paper_relevance",
+      "paper_analysis",
+      "paper_classification",
+      "report_composition",
+      "report_quality_gate"
+    ]
+  },
+  "execution_mode": "codex_manual",
+  "state_policy": {
+    "database_is_read_only_for_export": true,
+    "export_does_not_advance_task_state": true,
+    "formal_publish_requires_human_confirmation": true
+  },
+  "task_count": 4,
+  "tasks": [
+    {
+      "paper_task_id": "5b0b4687-a41c-494e-94fe-dd49cae61c08",
+      "pipeline_run_id": "e5137857-5c1c-4966-82cc-d7176d2f87db",
+      "current_state": "CONTENT_READY",
+      "input_sha256": "3ec6d5b56195b59c7e062a0ab31e159adba440fc9b1e36165fff847ceea58675",
+      "input_data": {
+        "contract_version": "1.0",
+        "task": "paper_relevance",
+        "paper": {
+          "paper_id": 1,
+          "title": "A Multidomain Lifestyle Intervention Is Associated With Improved Functional Trajectories and Favorable Changes in Epigenetic Aging Markers in Frail Older Adults: A Randomized Controlled Trial.",
+          "abstract": "Frailty emerges as the intermediate stage preceding disability, but there is a gap in molecular signatures for early detection of subclinical cellular changes, which could help predict frailty onset or the effectiveness of interventions. In this randomized, controlled study, we assessed phenotypical and functional changes in frail individuals before and after a 6-month multidomain lifestyle intervention (nutritional supplement and supervised exercise) vs habitual care. We also analyzed whole-blood methylome, including five epigenetic clocks, a DNA methylation-based telomere length estimator, and the Rate of Epigenetic Aging (REA). Between October 2019 and July 2022, we recruited 47 frail, community-dwelling individuals in Spain. Mean age was 80.2 years (SD 3.1) in the control group (CG; n = 19) and 80.5 years (4.3) in the intervention group (IG; n = 28). Compared with the CG, a significant reduction in frailty, assessed by the SHARE-FI score, was observed in the IG (p < 0.0001). The IG also showed improved grip strength (p = 0.0053), gait speed (p = 0.0125), the Tinetti score (p = 0.0031), and Barthel Index (p = 0.0484). The intervention was also associated with statistically significant improvements in nutritional blood markers, indicators of biological aging, including reduced DNAm PhenoAge (p = 0.0253) and preserved telomere length (p = 0.0246). REA using DNAm PhenoAge indicated an acceleration of epigenetic aging in the CG (p = 0.0300). Other epigenetic clocks showed nonsignificant changes. Our findings suggest potential geroprotective effects of a multidomain intervention and indicate that DNAm PhenoAge and methylation-based telomere length may serve as complementary markers for assessing health span-related changes in frail older adults. Trial Registration: This trial was retrospectively registered: NCT06975540.",
+          "journal": "Aging cell",
+          "publication_date": "2026-02-01",
+          "identifiers": {
+            "pmid": "41677077",
+            "doi": "10.1111/acel.70376",
+            "pmcid": "PMC12895478"
+          },
+          "study_metadata": {
+            "authors": [
+              {
+                "name": "Gloria Olaso-Gonzalez",
+                "orcid": null,
+                "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain."
+              },
+              {
+                "name": "Fernando Millan-Domingo",
+                "orcid": null,
+                "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain."
+              },
+              {
+                "name": "Luis Garcia-Fernandez",
+                "orcid": null,
+                "affiliation": "Department of Geriatric Medicine, Hospital Universitario de la Ribera, Valencia, Spain."
+              },
+              {
+                "name": "Elisa Garcia-Tercero",
+                "orcid": null,
+                "affiliation": "Department of Geriatric Medicine, Hospital Universitario de la Ribera, Valencia, Spain."
+              },
+              {
+                "name": "Monica Cebrian",
+                "orcid": null,
+                "affiliation": "Instituto de, Investigación Sanitaria La Fe, Valencia, Spain."
+              },
+              {
+                "name": "Cristina Garcia-Dominguez",
+                "orcid": null,
+                "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain."
+              },
+              {
+                "name": "Juan Antonio Carbonell",
+                "orcid": null,
+                "affiliation": "INCLIVA, Health Research Institute, Valencia, Spain."
+              },
+              {
+                "name": "German Casabo-Valles",
+                "orcid": null,
+                "affiliation": "EpiDisease S.L., Scientific Park, University of Valencia, Paterna, Spain."
+              },
+              {
+                "name": "Jose Luis Garcia-Gimenez",
+                "orcid": "0000-0001-7547-7872",
+                "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain."
+              },
+              {
+                "name": "Eva Tamayo-Torres",
+                "orcid": null,
+                "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain."
+              },
+              {
+                "name": "Juan Gambini",
+                "orcid": null,
+                "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain."
+              },
+              {
+                "name": "Francisco Jose Tarazona-Santabalbina",
+                "orcid": "0000-0003-4531-1446",
+                "affiliation": "CIBER de Fragilidad y Envejecimiento Saludable (CIBERFES) ISCIII, Madrid, Spain."
+              },
+              {
+                "name": "Jose Vina",
+                "orcid": null,
+                "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain."
+              },
+              {
+                "name": "Maria Carmen Gomez-Cabrera",
+                "orcid": "0000-0003-4000-1684",
+                "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain."
+              }
+            ],
+            "article_type": "randomized_controlled_trial",
+            "language": "eng",
+            "publication_date_precision": "month",
+            "publication_date_metadata": {
+              "normalized_date": "2026-02-01",
+              "precision": "month",
+              "source_path": "Article/Journal/JournalIssue/PubDate",
+              "raw_issue_date": {
+                "year": 2026,
+                "month": "Feb",
+                "day": null,
+                "medline_date": null
+              },
+              "publication_model": "Print",
+              "citation_status": "MEDLINE",
+              "article_dates": [],
+              "history_dates": [
+                {
+                  "pub_status": "revised",
+                  "year": "2025",
+                  "month": "12",
+                  "day": "30",
+                  "hour": null,
+                  "minute": null
+                },
+                {
+                  "pub_status": "received",
+                  "year": "2025",
+                  "month": "6",
+                  "day": "5",
+                  "hour": null,
+                  "minute": null
+                },
+                {
+                  "pub_status": "accepted",
+                  "year": "2026",
+                  "month": "1",
+                  "day": "3",
+                  "hour": null,
+                  "minute": null
+                },
+                {
+                  "pub_status": "medline",
+                  "year": "2026",
+                  "month": "2",
+                  "day": "12",
+                  "hour": "12",
+                  "minute": "50"
+                },
+                {
+                  "pub_status": "pubmed",
+                  "year": "2026",
+                  "month": "2",
+                  "day": "12",
+                  "hour": "12",
+                  "minute": "49"
+                },
+                {
+                  "pub_status": "entrez",
+                  "year": "2026",
+                  "month": "2",
+                  "day": "12",
+                  "hour": "7",
+                  "minute": "44"
+                },
+                {
+                  "pub_status": "pmc-release",
+                  "year": "2026",
+                  "month": "2",
+                  "day": "12",
+                  "hour": null,
+                  "minute": null
+                }
+              ],
+              "is_future_date": false,
+              "warnings": []
+            },
+            "source_domain_codes": [
+              "healthy_aging"
+            ]
+          }
+        },
+        "content_snapshot": {
+          "snapshot_id": "d396fc14-286a-4642-af24-610c06f97d12",
+          "source_type": "pubmed_abstract",
+          "content_scope": "abstract",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41677077/",
+          "rights_basis": "public_metadata",
+          "retrieved_at": "2026-12-23T19:42:01.516985Z",
+          "content_sha256": "c829cacf496ff93047e21e642874b65dd408d37f04da26e503bd22db8203dda6",
+          "is_truncated": false,
+          "truncation_reason": null,
+          "sections": [
+            {
+              "section_id": "abstract",
+              "name": "Abstract",
+              "text": "Frailty emerges as the intermediate stage preceding disability, but there is a gap in molecular signatures for early detection of subclinical cellular changes, which could help predict frailty onset or the effectiveness of interventions. In this randomized, controlled study, we assessed phenotypical and functional changes in frail individuals before and after a 6-month multidomain lifestyle intervention (nutritional supplement and supervised exercise) vs habitual care. We also analyzed whole-blood methylome, including five epigenetic clocks, a DNA methylation-based telomere length estimator, and the Rate of Epigenetic Aging (REA). Between October 2019 and July 2022, we recruited 47 frail, community-dwelling individuals in Spain. Mean age was 80.2 years (SD 3.1) in the control group (CG; n = 19) and 80.5 years (4.3) in the intervention group (IG; n = 28). Compared with the CG, a significant reduction in frailty, assessed by the SHARE-FI score, was observed in the IG (p < 0.0001). The IG also showed improved grip strength (p = 0.0053), gait speed (p = 0.0125), the Tinetti score (p = 0.0031), and Barthel Index (p = 0.0484). The intervention was also associated with statistically significant improvements in nutritional blood markers, indicators of biological aging, including reduced DNAm PhenoAge (p = 0.0253) and preserved telomere length (p = 0.0246). REA using DNAm PhenoAge indicated an acceleration of epigenetic aging in the CG (p = 0.0300). Other epigenetic clocks showed nonsignificant changes. Our findings suggest potential geroprotective effects of a multidomain intervention and indicate that DNAm PhenoAge and methylation-based telomere length may serve as complementary markers for assessing health span-related changes in frail older adults. Trial Registration: This trial was retrospectively registered: NCT06975540."
+            }
+          ]
+        },
+        "domain_context": {
+          "target_audience": "保健食品、生物科技与生命科学研发人员",
+          "active_domains": [
+            {
+              "code": "gut_health",
+              "name_zh": "肠胃",
+              "description": "关注与胃肠道功能、肠道菌群、消化吸收、肠屏障、排便功能、胃肠道症状及相关宿主健康效应有关的研究；包括益生菌、益生元、合生元、后生元、膳食成分、植物活性成分等对上述指标的影响。明确排除：仅讨论食品发酵、生产工艺或菌株工业性能，但没有肠道/宿主健康结果的研究；仅因为标题或摘要出现 probiotics、microbiota 等关键词，但研究主题与肠道健康没有实质关系的论文。对边界不清楚的研究不要强行判断，保留为 uncertain / 后续人工审核候选。"
+            },
+            {
+              "code": "healthy_aging",
+              "name_zh": "延衰",
+              "description": "关注衰老机制、生物年龄与衰老标志物、细胞衰老、健康寿命及器官衰老研究；优先营养、天然成分、新机制和具有转化价值的研究。"
+            },
+            {
+              "code": "immune_health",
+              "name_zh": "免疫",
+              "description": "关注健康免疫功能、免疫稳态、炎症调节、免疫衰老、黏膜免疫、免疫代谢以及营养或天然成分与免疫；纯严重疾病药物治疗研究降低优先级，但可保留重要且可转化的免疫机制研究。"
+            },
+            {
+              "code": "musculoskeletal_health",
+              "name_zh": "骨关节",
+              "description": "关注骨、关节、软骨和肌肉功能，尤其是骨质疏松、骨关节炎、肌少症及营养或天然成分干预；纯手术、关节置换、假体和植入器械研究默认排除或降级。"
+            }
+          ]
+        },
+        "verified_source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/41677077/",
+          "https://doi.org/10.1111/acel.70376"
+        ],
+        "verification_summary": [
+          {
+            "check_type": "pmid",
+            "target": "41677077",
+            "status": "valid",
+            "http_status": null,
+            "resolved_url": "https://pubmed.ncbi.nlm.nih.gov/41677077/",
+            "checked_at": "2026-12-23T19:42:05.285104Z"
+          },
+          {
+            "check_type": "doi",
+            "target": "10.1111/acel.70376",
+            "status": "valid",
+            "http_status": 200,
+            "resolved_url": "https://doi.org/10.1111/acel.70376",
+            "checked_at": "2026-12-23T19:42:05.285104Z"
+          },
+          {
+            "check_type": "url",
+            "target": "https://pubmed.ncbi.nlm.nih.gov/41677077/",
+            "status": "valid",
+            "http_status": 203,
+            "resolved_url": "https://pubmed.ncbi.nlm.nih.gov/41677077/",
+            "checked_at": "2026-12-23T19:42:05.285104Z"
+          }
+        ],
+        "runtime_rules": {
+          "output_language": "zh-CN",
+          "max_key_findings": 5,
+          "truncated": false,
+          "manual_human_confirmation_required_before_publish": true
+        }
+      },
+      "codex_workflow": [
+        {
+          "order": 1,
+          "prompt_key": "paper_relevance",
+          "input": "input_data",
+          "produces": "paper_relevance"
+        },
+        {
+          "order": 2,
+          "prompt_key": "paper_analysis",
+          "input": "input_data",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "paper_analysis"
+        },
+        {
+          "order": 3,
+          "prompt_key": "paper_classification",
+          "input": "input_data + paper_analysis",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "paper_classification"
+        },
+        {
+          "order": 4,
+          "prompt_key": "report_composition",
+          "input": "input_data + paper_analysis + paper_classification",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "report_composition"
+        },
+        {
+          "order": 5,
+          "prompt_key": "report_quality_gate",
+          "input": "input_data + paper_analysis + paper_classification + report_composition",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "report_quality_gate"
+        }
+      ]
+    },
+    {
+      "paper_task_id": "6455e951-775f-434f-9e9a-6720fb75daac",
+      "pipeline_run_id": "e5137857-5c1c-4966-82cc-d7176d2f87db",
+      "current_state": "CONTENT_READY",
+      "input_sha256": "d2e8049ac41ba89de4411379fff6ac988a10d7effbfd16ed42d602efa5257e3d",
+      "input_data": {
+        "contract_version": "1.0",
+        "task": "paper_relevance",
+        "paper": {
+          "paper_id": 2,
+          "title": "Early life sugar rationing and ageing related diseases, biological ageing and mortality.",
+          "abstract": "Early-life nutrition may influence lifelong ageing, yet human evidence is scarce. Using Britain's postwar sugar rationing as a natural experiment, we examine its long-term effects in 64,809 United Kingdom Biobank participants. Exposure to sugar rationing during the first 1,000 days of life is associated with a 9% lower incidence of hallmark-related disease, with a hazard ratio of 0.91 and a 95% confidence interval of 0.88-0.94, and a 19% lower risk of all-cause mortality, with a hazard ratio of 0.81 and a 95% confidence interval of 0.69-0.93. Mediation analysis indicates that the survival association is statistically mediated, by approximately 60%, through differences in incident hallmark-related disease. Rationed individuals show 1.0-1.2-year younger biological ages across multiple clocks and lower organ ages, particularly in the lung, heart, and liver. Proteomic profiling identifies 47 altered proteins, with enrichment of adenosine monophosphate-activated protein kinase and longevity pathways and suppression of mechanistic target of rapamycin signaling. These findings are consistent with international recommendations to limit free or added sugars from the World Health Organization, United States Dietary Guidelines, and American Heart Association, and may inform policy discussions related to sugar taxation and infant food and marketing policies under the United Nations 2030 Agenda.",
+          "journal": "Nature communications",
+          "publication_date": "2026-07-31",
+          "identifiers": {
+            "pmid": "42702600",
+            "doi": "10.1038/s41467-026-76257-1",
+            "pmcid": "PMC13547371"
+          },
+          "study_metadata": {
+            "authors": [
+              {
+                "name": "Jiazhen Zheng",
+                "orcid": "0000-0003-0163-9175",
+                "affiliation": "Bioscience and Biomedical Engineering Thrust, Systems Hub, The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, Guangdong, China. jzheng492@connect.hkust-gz.edu.cn."
+              },
+              {
+                "name": "Zhen Zhou",
+                "orcid": null,
+                "affiliation": "School of Public Health and Preventive Medicine, Monash University, 553 St Kilda Rd, Melbourne, Australia."
+              },
+              {
+                "name": "Jinghan Huang",
+                "orcid": "0000-0003-0628-6022",
+                "affiliation": "Biomedical Genetics Section, School of Medicine, Boston University, One Silber Way, Boston, MA, USA."
+              },
+              {
+                "name": "Qiang Tu",
+                "orcid": null,
+                "affiliation": "Faculty of Medicine and Health, The University of Sydney, Sydney, NSW, Australia."
+              },
+              {
+                "name": "Haisheng Wu",
+                "orcid": "0009-0000-4011-0704",
+                "affiliation": "School of Public Health, LKS Faculty of Medicine, The University of Hong Kong, Hong Kong, China."
+              },
+              {
+                "name": "Quan Yang",
+                "orcid": null,
+                "affiliation": "Cardiac and Vascular Center, The University of Hong Kong-Shenzhen Hospital, Shenzhen, China."
+              },
+              {
+                "name": "Qi Qi",
+                "orcid": null,
+                "affiliation": "School of Public Health, Brown University, Providence, Rhode Island, USA."
+              },
+              {
+                "name": "Wenbo Huang",
+                "orcid": null,
+                "affiliation": "Department of Clinical Epidemiology and Health Economics, The University of Tokyo, Tokyo, Japan."
+              },
+              {
+                "name": "Qingwen Ren",
+                "orcid": null,
+                "affiliation": "Cardiology Division, Department of Medicine, The University of Hong Kong, Queen Mary Hospital, Hong Kong, China."
+              },
+              {
+                "name": "Junchun Shen",
+                "orcid": null,
+                "affiliation": "Bioscience and Biomedical Engineering Thrust, Systems Hub, The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, Guangdong, China."
+              },
+              {
+                "name": "Xinlong Shi",
+                "orcid": null,
+                "affiliation": "Department of Medicine, Friedrich-Alexander University (FAU) Erlangen-Nürnberg and Universitätsklinikum Erlangen, Erlangen, Germany."
+              },
+              {
+                "name": "Can Chen",
+                "orcid": "0009-0004-3703-1764",
+                "affiliation": "Department of Emergency Medicine, Second Affiliated Hospital, Zhejiang University School of Medicine, Hangzhou, China."
+              },
+              {
+                "name": "Chuang Yang",
+                "orcid": "0000-0002-1405-0960",
+                "affiliation": "Department of Thyroid Surgery, The First Affiliated Hospital of Anhui Medical University, Hefei, Anhui, China. yangchuang_leipzig@outlook.com."
+              },
+              {
+                "name": "Daniel J Cuthbertson",
+                "orcid": "0000-0002-6128-0822",
+                "affiliation": "Department of Cardiovascular and Metabolic Medicine, University of Liverpool, Liverpool, Merseyside, UK."
+              }
+            ],
+            "article_type": "journal_article",
+            "language": "eng",
+            "publication_date_precision": "day",
+            "publication_date_metadata": {
+              "normalized_date": "2026-07-31",
+              "precision": "day",
+              "source_path": "Article/Journal/JournalIssue/PubDate",
+              "raw_issue_date": {
+                "year": 2026,
+                "month": "Jul",
+                "day": 31,
+                "medline_date": null
+              },
+              "publication_model": "Electronic",
+              "citation_status": "MEDLINE",
+              "article_dates": [
+                {
+                  "date_type": "Electronic",
+                  "year": "2026",
+                  "month": "07",
+                  "day": "31"
+                }
+              ],
+              "history_dates": [
+                {
+                  "pub_status": "received",
+                  "year": "2025",
+                  "month": "9",
+                  "day": "20",
+                  "hour": null,
+                  "minute": null
+                },
+                {
+                  "pub_status": "accepted",
+                  "year": "2026",
+                  "month": "7",
+                  "day": "24",
+                  "hour": null,
+                  "minute": null
+                },
+                {
+                  "pub_status": "medline",
+                  "year": "2026",
+                  "month": "9",
+                  "day": "7",
+                  "hour": "5",
+                  "minute": "36"
+                },
+                {
+                  "pub_status": "pubmed",
+                  "year": "2026",
+                  "month": "9",
+                  "day": "7",
+                  "hour": "5",
+                  "minute": "35"
+                },
+                {
+                  "pub_status": "entrez",
+                  "year": "2026",
+                  "month": "9",
+                  "day": "6",
+                  "hour": "23",
+                  "minute": "24"
+                },
+                {
+                  "pub_status": "pmc-release",
+                  "year": "2026",
+                  "month": "7",
+                  "day": "31",
+                  "hour": null,
+                  "minute": null
+                }
+              ],
+              "is_future_date": false,
+              "warnings": []
+            },
+            "source_domain_codes": [
+              "healthy_aging"
+            ]
+          }
+        },
+        "content_snapshot": {
+          "snapshot_id": "91631107-a15d-48b7-9409-e130bc027cc6",
+          "source_type": "pubmed_abstract",
+          "content_scope": "abstract",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/42702600/",
+          "rights_basis": "public_metadata",
+          "retrieved_at": "2026-12-23T19:42:05.525997Z",
+          "content_sha256": "00746aa316bea9d0aa22ad6a2e4e574b40d3c2ec5a30a3651895ba64cfb7a74c",
+          "is_truncated": false,
+          "truncation_reason": null,
+          "sections": [
+            {
+              "section_id": "abstract",
+              "name": "Abstract",
+              "text": "Early-life nutrition may influence lifelong ageing, yet human evidence is scarce. Using Britain's postwar sugar rationing as a natural experiment, we examine its long-term effects in 64,809 United Kingdom Biobank participants. Exposure to sugar rationing during the first 1,000 days of life is associated with a 9% lower incidence of hallmark-related disease, with a hazard ratio of 0.91 and a 95% confidence interval of 0.88-0.94, and a 19% lower risk of all-cause mortality, with a hazard ratio of 0.81 and a 95% confidence interval of 0.69-0.93. Mediation analysis indicates that the survival association is statistically mediated, by approximately 60%, through differences in incident hallmark-related disease. Rationed individuals show 1.0-1.2-year younger biological ages across multiple clocks and lower organ ages, particularly in the lung, heart, and liver. Proteomic profiling identifies 47 altered proteins, with enrichment of adenosine monophosphate-activated protein kinase and longevity pathways and suppression of mechanistic target of rapamycin signaling. These findings are consistent with international recommendations to limit free or added sugars from the World Health Organization, United States Dietary Guidelines, and American Heart Association, and may inform policy discussions related to sugar taxation and infant food and marketing policies under the United Nations 2030 Agenda."
+            }
+          ]
+        },
+        "domain_context": {
+          "target_audience": "保健食品、生物科技与生命科学研发人员",
+          "active_domains": [
+            {
+              "code": "gut_health",
+              "name_zh": "肠胃",
+              "description": "关注与胃肠道功能、肠道菌群、消化吸收、肠屏障、排便功能、胃肠道症状及相关宿主健康效应有关的研究；包括益生菌、益生元、合生元、后生元、膳食成分、植物活性成分等对上述指标的影响。明确排除：仅讨论食品发酵、生产工艺或菌株工业性能，但没有肠道/宿主健康结果的研究；仅因为标题或摘要出现 probiotics、microbiota 等关键词，但研究主题与肠道健康没有实质关系的论文。对边界不清楚的研究不要强行判断，保留为 uncertain / 后续人工审核候选。"
+            },
+            {
+              "code": "healthy_aging",
+              "name_zh": "延衰",
+              "description": "关注衰老机制、生物年龄与衰老标志物、细胞衰老、健康寿命及器官衰老研究；优先营养、天然成分、新机制和具有转化价值的研究。"
+            },
+            {
+              "code": "immune_health",
+              "name_zh": "免疫",
+              "description": "关注健康免疫功能、免疫稳态、炎症调节、免疫衰老、黏膜免疫、免疫代谢以及营养或天然成分与免疫；纯严重疾病药物治疗研究降低优先级，但可保留重要且可转化的免疫机制研究。"
+            },
+            {
+              "code": "musculoskeletal_health",
+              "name_zh": "骨关节",
+              "description": "关注骨、关节、软骨和肌肉功能，尤其是骨质疏松、骨关节炎、肌少症及营养或天然成分干预；纯手术、关节置换、假体和植入器械研究默认排除或降级。"
+            }
+          ]
+        },
+        "verified_source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42702600/",
+          "https://doi.org/10.1038/s41467-026-76257-1"
+        ],
+        "verification_summary": [
+          {
+            "check_type": "pmid",
+            "target": "42702600",
+            "status": "valid",
+            "http_status": null,
+            "resolved_url": "https://pubmed.ncbi.nlm.nih.gov/42702600/",
+            "checked_at": "2026-12-23T19:42:08.832752Z"
+          },
+          {
+            "check_type": "doi",
+            "target": "10.1038/s41467-026-76257-1",
+            "status": "valid",
+            "http_status": 200,
+            "resolved_url": "https://doi.org/10.1038/s41467-026-76257-1",
+            "checked_at": "2026-12-23T19:42:08.832752Z"
+          },
+          {
+            "check_type": "url",
+            "target": "https://pubmed.ncbi.nlm.nih.gov/42702600/",
+            "status": "valid",
+            "http_status": 203,
+            "resolved_url": "https://pubmed.ncbi.nlm.nih.gov/42702600/",
+            "checked_at": "2026-12-23T19:42:08.832752Z"
+          }
+        ],
+        "runtime_rules": {
+          "output_language": "zh-CN",
+          "max_key_findings": 5,
+          "truncated": false,
+          "manual_human_confirmation_required_before_publish": true
+        }
+      },
+      "codex_workflow": [
+        {
+          "order": 1,
+          "prompt_key": "paper_relevance",
+          "input": "input_data",
+          "produces": "paper_relevance"
+        },
+        {
+          "order": 2,
+          "prompt_key": "paper_analysis",
+          "input": "input_data",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "paper_analysis"
+        },
+        {
+          "order": 3,
+          "prompt_key": "paper_classification",
+          "input": "input_data + paper_analysis",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "paper_classification"
+        },
+        {
+          "order": 4,
+          "prompt_key": "report_composition",
+          "input": "input_data + paper_analysis + paper_classification",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "report_composition"
+        },
+        {
+          "order": 5,
+          "prompt_key": "report_quality_gate",
+          "input": "input_data + paper_analysis + paper_classification + report_composition",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "report_quality_gate"
+        }
+      ]
+    },
+    {
+      "paper_task_id": "185955b8-2b0c-475a-90f1-a25cf5ba300e",
+      "pipeline_run_id": "e5137857-5c1c-4966-82cc-d7176d2f87db",
+      "current_state": "CONTENT_READY",
+      "input_sha256": "2852402f8615c3336055ab9c61cc0b4cab7c9a92a1dd0489313d5d142c93739c",
+      "input_data": {
+        "contract_version": "1.0",
+        "task": "paper_relevance",
+        "paper": {
+          "paper_id": 3,
+          "title": "Vitamin C inhibits ACSL4 to alleviate ferro-aging in primates.",
+          "abstract": "Aging is associated with oxidative stress, but specific druggable pathways remain elusive. Here, we define a conserved iron-lipid axis driving primate aging, termed \"ferro-aging.\" Multi-tissue profiling in humans and non-human primates reveals age-progressive iron accumulation, fueling chronic lipid peroxidation orchestrated by acyl-coenzyme A (CoA) synthetase long-chain family member 4 (ACSL4). Distinct from acute ferroptosis, this ACSL4-mediated process promotes cellular senescence and systemic functional decline. The therapeutic inhibition of hepatic ACSL4 via gene editing alleviates aging phenotypes in mice. Through functional screening and target engagement studies, we identify vitamin C (VC) as a direct inhibitor of ACSL4. Long-term VC administration in aged monkeys for over 40 months potently reduces ferro-aging signatures across tissues, attenuates multi-organ pathology, and improves neurological and metabolic functions. Multi-omic aging clocks indicate the VC-mediated reversal of biological age. Our work establishes ferro-aging as a core, targetable mechanism of primate aging and positions VC as a translatable geroprotective strategy through ACSL4 inhibition.",
+          "journal": "Cell metabolism",
+          "publication_date": "2026-04-07",
+          "identifiers": {
+            "pmid": "41819088",
+            "doi": "10.1016/j.cmet.2026.02.010"
+          },
+          "study_metadata": {
+            "authors": [
+              {
+                "name": "Lixiao Liu",
+                "orcid": null,
+                "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Zikai Zheng",
+                "orcid": null,
+                "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Wanbang You",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Peng Yang",
+                "orcid": null,
+                "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Yifan Wen",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Yicheng Qiao",
+                "orcid": null,
+                "affiliation": "University of Chinese Academy of Sciences, Beijing 100049, China; State Key Laboratory of Cognitive Science and Mental Health, Institute of Biophysics, Chinese Academy of Sciences, Beijing 100101, China."
+              },
+              {
+                "name": "Shuai Ma",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China; Aging Biomarker Consortium (ABC), Beijing 100101, China."
+              },
+              {
+                "name": "Hui Zhang",
+                "orcid": null,
+                "affiliation": "Beijing Institute of Heart, Lung and Blood Vessel Diseases, Beijing Anzhen Hospital, Capital Medical University, Beijing 100029, China."
+              },
+              {
+                "name": "Shuo Zhang",
+                "orcid": null,
+                "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Gang Xu",
+                "orcid": null,
+                "affiliation": "Liver Transplant Center, Organ Transplant Center, Department of General Surgery, West China Hospital of Sichuan University, Chengdu 610041, China; Laboratory of Liver Transplantation, Institute of Organ Transplantation, Key Laboratory of Transplant Engineering and Immunology, National Humanities Center, West China Hospital of Sichuan University, Chengdu 610041, China."
+              },
+              {
+                "name": "Chencan Ma",
+                "orcid": null,
+                "affiliation": "University of Chinese Academy of Sciences, Beijing 100049, China; State Key Laboratory of Cognitive Science and Mental Health, Institute of Biophysics, Chinese Academy of Sciences, Beijing 100101, China."
+              },
+              {
+                "name": "Ao Tian",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Mengmeng Jiang",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China."
+              },
+              {
+                "name": "Tongtong Zhang",
+                "orcid": null,
+                "affiliation": "Department of Breast Plastic Surgery, Plastic Surgery Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing 100000, China."
+              },
+              {
+                "name": "Lingling Geng",
+                "orcid": null,
+                "affiliation": "Advanced Innovation Center for Human Brain Protection, National Clinical Research Center for Geriatric Disorders, Aging Translational Medicine Center, Beijing Municipal Geriatric Medical Research Center, Beijing Key Laboratory of Environment and Aging, Xuanwu Hospital Capital Medical University, Beijing 100053, China."
+              },
+              {
+                "name": "Jingyi Li",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China; Aging Biomarker Consortium (ABC), Beijing 100101, China."
+              },
+              {
+                "name": "Xiaoyan Sun",
+                "orcid": null,
+                "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Feibo Wang",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China."
+              },
+              {
+                "name": "Muzhao Xiong",
+                "orcid": null,
+                "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China."
+              },
+              {
+                "name": "Yuanhan Yang",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Xiaoyong Lu",
+                "orcid": null,
+                "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Xiaoyu Jiang",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Xueda Dong",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Cognitive Science and Mental Health, Institute of Biophysics, Chinese Academy of Sciences, Beijing 100101, China; Sino-Danish College, University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Zhiyi Zhang",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Cognitive Science and Mental Health, Institute of Biophysics, Chinese Academy of Sciences, Beijing 100101, China."
+              },
+              {
+                "name": "Ying Huang",
+                "orcid": null,
+                "affiliation": "Department of Neurology, Renji Hospital, Chongqing University, Chongqing 400061, China."
+              },
+              {
+                "name": "Baohu Zhang",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Qin Qiao",
+                "orcid": null,
+                "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China."
+              },
+              {
+                "name": "Shuhui Sun",
+                "orcid": null,
+                "affiliation": "Beijing Institute of Heart, Lung and Blood Vessel Diseases, Beijing Anzhen Hospital, Capital Medical University, Beijing 100029, China."
+              },
+              {
+                "name": "Yanling Fan",
+                "orcid": null,
+                "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China."
+              },
+              {
+                "name": "Yusheng Cai",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China."
+              },
+              {
+                "name": "Kaowen Yan",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China."
+              },
+              {
+                "name": "Yiyuan Zhang",
+                "orcid": null,
+                "affiliation": "Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China."
+              },
+              {
+                "name": "Ying Jing",
+                "orcid": null,
+                "affiliation": "Advanced Innovation Center for Human Brain Protection, National Clinical Research Center for Geriatric Disorders, Aging Translational Medicine Center, Beijing Municipal Geriatric Medical Research Center, Beijing Key Laboratory of Environment and Aging, Xuanwu Hospital Capital Medical University, Beijing 100053, China."
+              },
+              {
+                "name": "Yaobin Jing",
+                "orcid": null,
+                "affiliation": "Key Laboratory of Reproductive Health Diseases Research and Translation of Ministry of Education, International Center for Aging and Cancer, Hainan Medical University, Haikou 571199, China."
+              },
+              {
+                "name": "Qiaoran Wang",
+                "orcid": null,
+                "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China."
+              },
+              {
+                "name": "Jinghui Lei",
+                "orcid": null,
+                "affiliation": "Advanced Innovation Center for Human Brain Protection, National Clinical Research Center for Geriatric Disorders, Aging Translational Medicine Center, Beijing Municipal Geriatric Medical Research Center, Beijing Key Laboratory of Environment and Aging, Xuanwu Hospital Capital Medical University, Beijing 100053, China."
+              },
+              {
+                "name": "Ansheng Tan",
+                "orcid": null,
+                "affiliation": "Beijing Friendship Hospital, Capital Medical University, Beijing 100050, China."
+              },
+              {
+                "name": "Zichu Han",
+                "orcid": null,
+                "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China."
+              },
+              {
+                "name": "Pradeep Reddy",
+                "orcid": null,
+                "affiliation": "Altos Labs San Diego Institute of Science, San Diego, CA 92121, USA; Salk Institute for Biological Studies, La Jolla, CA 92037, USA."
+              },
+              {
+                "name": "Amin Haghani",
+                "orcid": null,
+                "affiliation": "Altos Labs San Diego Institute of Science, San Diego, CA 92121, USA."
+              },
+              {
+                "name": "Concepcion Rodriguez Esteban",
+                "orcid": null,
+                "affiliation": "Altos Labs San Diego Institute of Science, San Diego, CA 92121, USA; Salk Institute for Biological Studies, La Jolla, CA 92037, USA."
+              },
+              {
+                "name": "Feng Zhang",
+                "orcid": null,
+                "affiliation": "Division of Orthopaedics, Quzhou Affiliated Hospital of Wenzhou Medical University, Quzhou 324000, China."
+              },
+              {
+                "name": "Zhili Liu",
+                "orcid": null,
+                "affiliation": "Department of Orthopedic Surgery, the First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang 330006, China."
+              },
+              {
+                "name": "Ning Liu",
+                "orcid": null,
+                "affiliation": "University of Chinese Academy of Sciences, Beijing 100049, China; State Key Laboratory of Cognitive Science and Mental Health, Institute of Biophysics, Chinese Academy of Sciences, Beijing 100101, China."
+              },
+              {
+                "name": "Si Wang",
+                "orcid": null,
+                "affiliation": "Advanced Innovation Center for Human Brain Protection, National Clinical Research Center for Geriatric Disorders, Aging Translational Medicine Center, Beijing Municipal Geriatric Medical Research Center, Beijing Key Laboratory of Environment and Aging, Xuanwu Hospital Capital Medical University, Beijing 100053, China; Aging Biomarker Consortium (ABC), Beijing 100101, China."
+              },
+              {
+                "name": "Steve Horvath",
+                "orcid": null,
+                "affiliation": "Altos Labs San Diego Institute of Science, San Diego, CA 92121, USA."
+              },
+              {
+                "name": "Jiayin Yang",
+                "orcid": null,
+                "affiliation": "Liver Transplant Center, Organ Transplant Center, Department of General Surgery, West China Hospital of Sichuan University, Chengdu 610041, China; Laboratory of Liver Transplantation, Institute of Organ Transplantation, Key Laboratory of Transplant Engineering and Immunology, National Humanities Center, West China Hospital of Sichuan University, Chengdu 610041, China."
+              },
+              {
+                "name": "Juan Carlos Izpisua Belmonte",
+                "orcid": null,
+                "affiliation": "Altos Labs San Diego Institute of Science, San Diego, CA 92121, USA; Salk Institute for Biological Studies, La Jolla, CA 92037, USA."
+              },
+              {
+                "name": "Weiqi Zhang",
+                "orcid": null,
+                "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China; Sino-Danish College, University of Chinese Academy of Sciences, Beijing 100049, China; Aging Biomarker Consortium (ABC), Beijing 100101, China. Electronic address: zhangwq@big.ac.cn."
+              },
+              {
+                "name": "Jing Qu",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China; Beijing Institute of Heart, Lung and Blood Vessel Diseases, Beijing Anzhen Hospital, Capital Medical University, Beijing 100029, China; Human Organ Physiopathology Emulation System, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Aging Biomarker Consortium (ABC), Beijing 100101, China. Electronic address: qujing@ioz.ac.cn."
+              },
+              {
+                "name": "Guang-Hui Liu",
+                "orcid": null,
+                "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China; Human Organ Physiopathology Emulation System, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Aging Biomarker Consortium (ABC), Beijing 100101, China. Electronic address: ghliu@ioz.ac.cn."
+              }
+            ],
+            "article_type": "journal_article",
+            "language": "eng",
+            "publication_date_precision": "day",
+            "publication_date_metadata": {
+              "normalized_date": "2026-04-07",
+              "precision": "day",
+              "source_path": "Article/Journal/JournalIssue/PubDate",
+              "raw_issue_date": {
+                "year": 2026,
+                "month": "Apr",
+                "day": 7,
+                "medline_date": null
+              },
+              "publication_model": "Print-Electronic",
+              "citation_status": "MEDLINE",
+              "article_dates": [
+                {
+                  "date_type": "Electronic",
+                  "year": "2026",
+                  "month": "03",
+                  "day": "11"
+                }
+              ],
+              "history_dates": [
+                {
+                  "pub_status": "received",
+                  "year": "2024",
+                  "month": "12",
+                  "day": "18",
+                  "hour": null,
+                  "minute": null
+                },
+                {
+                  "pub_status": "revised",
+                  "year": "2025",
+                  "month": "9",
+                  "day": "24",
+                  "hour": null,
+                  "minute": null
+                },
+                {
+                  "pub_status": "accepted",
+                  "year": "2026",
+                  "month": "2",
+                  "day": "13",
+                  "hour": null,
+                  "minute": null
+                },
+                {
+                  "pub_status": "medline",
+                  "year": "2026",
+                  "month": "4",
+                  "day": "9",
+                  "hour": "0",
+                  "minute": "33"
+                },
+                {
+                  "pub_status": "pubmed",
+                  "year": "2026",
+                  "month": "3",
+                  "day": "13",
+                  "hour": "0",
+                  "minute": "50"
+                },
+                {
+                  "pub_status": "entrez",
+                  "year": "2026",
+                  "month": "3",
+                  "day": "12",
+                  "hour": "19",
+                  "minute": "40"
+                }
+              ],
+              "is_future_date": false,
+              "warnings": []
+            },
+            "source_domain_codes": [
+              "healthy_aging"
+            ]
+          }
+        },
+        "content_snapshot": {
+          "snapshot_id": "4f52e0ab-4c2b-4864-8b01-38bac0446f8b",
+          "source_type": "pubmed_abstract",
+          "content_scope": "abstract",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41819088/",
+          "rights_basis": "public_metadata",
+          "retrieved_at": "2026-12-23T19:42:09.013008Z",
+          "content_sha256": "aaca2fc55841460a3bae33bbf3f3341ee34f0fec0507b90d47e2e53562c9da4c",
+          "is_truncated": false,
+          "truncation_reason": null,
+          "sections": [
+            {
+              "section_id": "abstract",
+              "name": "Abstract",
+              "text": "Aging is associated with oxidative stress, but specific druggable pathways remain elusive. Here, we define a conserved iron-lipid axis driving primate aging, termed \"ferro-aging.\" Multi-tissue profiling in humans and non-human primates reveals age-progressive iron accumulation, fueling chronic lipid peroxidation orchestrated by acyl-coenzyme A (CoA) synthetase long-chain family member 4 (ACSL4). Distinct from acute ferroptosis, this ACSL4-mediated process promotes cellular senescence and systemic functional decline. The therapeutic inhibition of hepatic ACSL4 via gene editing alleviates aging phenotypes in mice. Through functional screening and target engagement studies, we identify vitamin C (VC) as a direct inhibitor of ACSL4. Long-term VC administration in aged monkeys for over 40 months potently reduces ferro-aging signatures across tissues, attenuates multi-organ pathology, and improves neurological and metabolic functions. Multi-omic aging clocks indicate the VC-mediated reversal of biological age. Our work establishes ferro-aging as a core, targetable mechanism of primate aging and positions VC as a translatable geroprotective strategy through ACSL4 inhibition."
+            }
+          ]
+        },
+        "domain_context": {
+          "target_audience": "保健食品、生物科技与生命科学研发人员",
+          "active_domains": [
+            {
+              "code": "gut_health",
+              "name_zh": "肠胃",
+              "description": "关注与胃肠道功能、肠道菌群、消化吸收、肠屏障、排便功能、胃肠道症状及相关宿主健康效应有关的研究；包括益生菌、益生元、合生元、后生元、膳食成分、植物活性成分等对上述指标的影响。明确排除：仅讨论食品发酵、生产工艺或菌株工业性能，但没有肠道/宿主健康结果的研究；仅因为标题或摘要出现 probiotics、microbiota 等关键词，但研究主题与肠道健康没有实质关系的论文。对边界不清楚的研究不要强行判断，保留为 uncertain / 后续人工审核候选。"
+            },
+            {
+              "code": "healthy_aging",
+              "name_zh": "延衰",
+              "description": "关注衰老机制、生物年龄与衰老标志物、细胞衰老、健康寿命及器官衰老研究；优先营养、天然成分、新机制和具有转化价值的研究。"
+            },
+            {
+              "code": "immune_health",
+              "name_zh": "免疫",
+              "description": "关注健康免疫功能、免疫稳态、炎症调节、免疫衰老、黏膜免疫、免疫代谢以及营养或天然成分与免疫；纯严重疾病药物治疗研究降低优先级，但可保留重要且可转化的免疫机制研究。"
+            },
+            {
+              "code": "musculoskeletal_health",
+              "name_zh": "骨关节",
+              "description": "关注骨、关节、软骨和肌肉功能，尤其是骨质疏松、骨关节炎、肌少症及营养或天然成分干预；纯手术、关节置换、假体和植入器械研究默认排除或降级。"
+            }
+          ]
+        },
+        "verified_source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/41819088/",
+          "https://doi.org/10.1016/j.cmet.2026.02.010"
+        ],
+        "verification_summary": [
+          {
+            "check_type": "pmid",
+            "target": "41819088",
+            "status": "valid",
+            "http_status": null,
+            "resolved_url": "https://pubmed.ncbi.nlm.nih.gov/41819088/",
+            "checked_at": "2026-12-23T19:42:13.270908Z"
+          },
+          {
+            "check_type": "doi",
+            "target": "10.1016/j.cmet.2026.02.010",
+            "status": "valid",
+            "http_status": 200,
+            "resolved_url": "https://doi.org/10.1016/j.cmet.2026.02.010",
+            "checked_at": "2026-12-23T19:42:13.270908Z"
+          },
+          {
+            "check_type": "url",
+            "target": "https://pubmed.ncbi.nlm.nih.gov/41819088/",
+            "status": "valid",
+            "http_status": 203,
+            "resolved_url": "https://pubmed.ncbi.nlm.nih.gov/41819088/",
+            "checked_at": "2026-12-23T19:42:13.270908Z"
+          }
+        ],
+        "runtime_rules": {
+          "output_language": "zh-CN",
+          "max_key_findings": 5,
+          "truncated": false,
+          "manual_human_confirmation_required_before_publish": true
+        }
+      },
+      "codex_workflow": [
+        {
+          "order": 1,
+          "prompt_key": "paper_relevance",
+          "input": "input_data",
+          "produces": "paper_relevance"
+        },
+        {
+          "order": 2,
+          "prompt_key": "paper_analysis",
+          "input": "input_data",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "paper_analysis"
+        },
+        {
+          "order": 3,
+          "prompt_key": "paper_classification",
+          "input": "input_data + paper_analysis",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "paper_classification"
+        },
+        {
+          "order": 4,
+          "prompt_key": "report_composition",
+          "input": "input_data + paper_analysis + paper_classification",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "report_composition"
+        },
+        {
+          "order": 5,
+          "prompt_key": "report_quality_gate",
+          "input": "input_data + paper_analysis + paper_classification + report_composition",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "report_quality_gate"
+        }
+      ]
+    },
+    {
+      "paper_task_id": "d18fe756-bb69-4de9-822b-834362663c56",
+      "pipeline_run_id": "e5137857-5c1c-4966-82cc-d7176d2f87db",
+      "current_state": "CONTENT_READY",
+      "input_sha256": "a77809ecc8755c2fa75783092cc862155223d5591ca33faba1ffa13b79346a92",
+      "input_data": {
+        "contract_version": "1.0",
+        "task": "paper_relevance",
+        "paper": {
+          "paper_id": 4,
+          "title": "Organ-specific proteomic aging clocks predict disease and longevity across diverse populations.",
+          "abstract": "Aging and age-related diseases share convergent pathways at the proteome level. Here, using plasma proteomics and machine learning, we developed organismal and ten organ-specific aging clocks in the UK Biobank (n = 43,616) and validated their high accuracy in cohorts from China (n = 3,977) and the USA (n = 800; cross-cohort r = 0.98 and 0.93). Accelerated organ aging predicted disease onset, progression and mortality beyond clinical and genetic risk factors, with brain aging being most strongly linked to mortality. Organ aging reflected both genetic and environmental determinants: brain aging was associated with lifestyle, the GABBR1 and ECM1 genes, and brain structure. Distinct organ-specific pathogenic pathways were identified, with the brain and artery clocks linking synaptic loss, vascular dysfunction and glial activation to cognitive decline and dementia. The brain aging clock further stratified Alzheimer's disease risk across APOE haplotypes, and a super-youthful brain appears to confer resilience to APOE4. Together, proteomic organ aging clocks provide a biologically interpretable framework for tracking aging and disease risk across diverse populations.",
+          "journal": "Nature aging",
+          "publication_date": "2026-01-01",
+          "identifiers": {
+            "pmid": "41299092",
+            "doi": "10.1038/s43587-025-01016-8",
+            "pmcid": "PMC12823432"
+          },
+          "study_metadata": {
+            "authors": [
+              {
+                "name": "Yunhe Wang",
+                "orcid": "0000-0002-0923-1441",
+                "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK. yunhe.wang@channing.harvard.edu."
+              },
+              {
+                "name": "Sihao Xiao",
+                "orcid": "0000-0003-1952-6494",
+                "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK."
+              },
+              {
+                "name": "Bowen Liu",
+                "orcid": null,
+                "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK."
+              },
+              {
+                "name": "Rongtao Jiang",
+                "orcid": "0000-0003-4657-0079",
+                "affiliation": "State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University, Beijing, China."
+              },
+              {
+                "name": "Yuxi Liu",
+                "orcid": "0000-0003-2484-151X",
+                "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+              },
+              {
+                "name": "Yian Hang",
+                "orcid": null,
+                "affiliation": "Department of Biology, University of Oxford, Oxford, UK."
+              },
+              {
+                "name": "Li Chen",
+                "orcid": null,
+                "affiliation": "School of Public Health, Peking University, Beijing, China."
+              },
+              {
+                "name": "Runsen Chen",
+                "orcid": "0000-0003-3398-5750",
+                "affiliation": "Vanke School of Public Health and Institute for Healthy China, Tsinghua University, Beijing, China."
+              },
+              {
+                "name": "Michael V Vitiello",
+                "orcid": null,
+                "affiliation": "Department of Psychiatry and Behavioral Sciences, University of Washington School of Medicine, Seattle, WA, USA."
+              },
+              {
+                "name": "Derrick Bennett",
+                "orcid": null,
+                "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK."
+              },
+              {
+                "name": "Baihan Wang",
+                "orcid": null,
+                "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK."
+              },
+              {
+                "name": "Jun Lv",
+                "orcid": "0000-0001-7916-3870",
+                "affiliation": "School of Public Health, Peking University, Beijing, China."
+              },
+              {
+                "name": "Canqing Yu",
+                "orcid": "0000-0002-0019-0014",
+                "affiliation": "School of Public Health, Peking University, Beijing, China."
+              },
+              {
+                "name": "Danielle E Haslam",
+                "orcid": "0000-0003-0144-3287",
+                "affiliation": "Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital and Harvard Medical School, Boston, MA, USA."
+              },
+              {
+                "name": "Qianyan Zheng",
+                "orcid": null,
+                "affiliation": "Department of Nutrition, Harvard T.H. Chan School of Public Health, Boston, MA, USA."
+              },
+              {
+                "name": "Robert E Gerszten",
+                "orcid": "0000-0002-6767-7687",
+                "affiliation": "Division of Cardiovascular Medicine, Beth Israel Deaconess Medical Center, Boston, MA, USA."
+              },
+              {
+                "name": "Yanping Bao",
+                "orcid": null,
+                "affiliation": "School of Public Health, Peking University, Beijing, China."
+              },
+              {
+                "name": "Jie Shi",
+                "orcid": null,
+                "affiliation": "National Institute on Drug Dependence, Peking University, Beijing, China."
+              },
+              {
+                "name": "Junqing Xie",
+                "orcid": "0000-0002-0040-0042",
+                "affiliation": "Centre for Statistics in Medicine and NIHR Biomedical Research Centre Oxford, NDORMS, University of Oxford, Oxford, UK."
+              },
+              {
+                "name": "Lin Lu",
+                "orcid": "0000-0003-0742-9072",
+                "affiliation": "National Institute on Drug Dependence, Peking University, Beijing, China."
+              },
+              {
+                "name": "Liming Li",
+                "orcid": null,
+                "affiliation": "School of Public Health, Peking University, Beijing, China."
+              },
+              {
+                "name": "Cornelia M van Duijn",
+                "orcid": "0000-0002-2374-9204",
+                "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK."
+              },
+              {
+                "name": "Dong D Wang",
+                "orcid": "0000-0002-0897-3048",
+                "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+              },
+              {
+                "name": "Zhengming Chen",
+                "orcid": "0000-0001-6423-105X",
+                "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK."
+              },
+              {
+                "name": "Andrew T Chan",
+                "orcid": null,
+                "affiliation": "Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital and Harvard Medical School, Boston, MA, USA."
+              }
+            ],
+            "article_type": "journal_article",
+            "language": "eng",
+            "publication_date_precision": "month",
+            "publication_date_metadata": {
+              "normalized_date": "2026-01-01",
+              "precision": "month",
+              "source_path": "Article/Journal/JournalIssue/PubDate",
+              "raw_issue_date": {
+                "year": 2026,
+                "month": "Jan",
+                "day": null,
+                "medline_date": null
+              },
+              "publication_model": "Print-Electronic",
+              "citation_status": "MEDLINE",
+              "article_dates": [
+                {
+                  "date_type": "Electronic",
+                  "year": "2025",
+                  "month": "11",
+                  "day": "26"
+                }
+              ],
+              "history_dates": [
+                {
+                  "pub_status": "received",
+                  "year": "2024",
+                  "month": "8",
+                  "day": "20",
+                  "hour": null,
+                  "minute": null
+                },
+                {
+                  "pub_status": "accepted",
+                  "year": "2025",
+                  "month": "10",
+                  "day": "15",
+                  "hour": null,
+                  "minute": null
+                },
+                {
+                  "pub_status": "medline",
+                  "year": "2026",
+                  "month": "1",
+                  "day": "22",
+                  "hour": "7",
+                  "minute": "43"
+                },
+                {
+                  "pub_status": "pubmed",
+                  "year": "2025",
+                  "month": "11",
+                  "day": "27",
+                  "hour": "0",
+                  "minute": "27"
+                },
+                {
+                  "pub_status": "entrez",
+                  "year": "2025",
+                  "month": "11",
+                  "day": "26",
+                  "hour": "23",
+                  "minute": "57"
+                },
+                {
+                  "pub_status": "pmc-release",
+                  "year": "2025",
+                  "month": "11",
+                  "day": "26",
+                  "hour": null,
+                  "minute": null
+                }
+              ],
+              "is_future_date": false,
+              "warnings": []
+            },
+            "source_domain_codes": [
+              "healthy_aging"
+            ]
+          }
+        },
+        "content_snapshot": {
+          "snapshot_id": "ee031388-60d2-4206-9f28-35c728c11c3d",
+          "source_type": "pubmed_abstract",
+          "content_scope": "abstract",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/41299092/",
+          "rights_basis": "public_metadata",
+          "retrieved_at": "2026-12-23T19:42:13.475656Z",
+          "content_sha256": "4883e3fcafc9b20ee35943b6ad454016ac761bf827b829cbce68bbac721cfbd9",
+          "is_truncated": false,
+          "truncation_reason": null,
+          "sections": [
+            {
+              "section_id": "abstract",
+              "name": "Abstract",
+              "text": "Aging and age-related diseases share convergent pathways at the proteome level. Here, using plasma proteomics and machine learning, we developed organismal and ten organ-specific aging clocks in the UK Biobank (n = 43,616) and validated their high accuracy in cohorts from China (n = 3,977) and the USA (n = 800; cross-cohort r = 0.98 and 0.93). Accelerated organ aging predicted disease onset, progression and mortality beyond clinical and genetic risk factors, with brain aging being most strongly linked to mortality. Organ aging reflected both genetic and environmental determinants: brain aging was associated with lifestyle, the GABBR1 and ECM1 genes, and brain structure. Distinct organ-specific pathogenic pathways were identified, with the brain and artery clocks linking synaptic loss, vascular dysfunction and glial activation to cognitive decline and dementia. The brain aging clock further stratified Alzheimer's disease risk across APOE haplotypes, and a super-youthful brain appears to confer resilience to APOE4. Together, proteomic organ aging clocks provide a biologically interpretable framework for tracking aging and disease risk across diverse populations."
+            }
+          ]
+        },
+        "domain_context": {
+          "target_audience": "保健食品、生物科技与生命科学研发人员",
+          "active_domains": [
+            {
+              "code": "gut_health",
+              "name_zh": "肠胃",
+              "description": "关注与胃肠道功能、肠道菌群、消化吸收、肠屏障、排便功能、胃肠道症状及相关宿主健康效应有关的研究；包括益生菌、益生元、合生元、后生元、膳食成分、植物活性成分等对上述指标的影响。明确排除：仅讨论食品发酵、生产工艺或菌株工业性能，但没有肠道/宿主健康结果的研究；仅因为标题或摘要出现 probiotics、microbiota 等关键词，但研究主题与肠道健康没有实质关系的论文。对边界不清楚的研究不要强行判断，保留为 uncertain / 后续人工审核候选。"
+            },
+            {
+              "code": "healthy_aging",
+              "name_zh": "延衰",
+              "description": "关注衰老机制、生物年龄与衰老标志物、细胞衰老、健康寿命及器官衰老研究；优先营养、天然成分、新机制和具有转化价值的研究。"
+            },
+            {
+              "code": "immune_health",
+              "name_zh": "免疫",
+              "description": "关注健康免疫功能、免疫稳态、炎症调节、免疫衰老、黏膜免疫、免疫代谢以及营养或天然成分与免疫；纯严重疾病药物治疗研究降低优先级，但可保留重要且可转化的免疫机制研究。"
+            },
+            {
+              "code": "musculoskeletal_health",
+              "name_zh": "骨关节",
+              "description": "关注骨、关节、软骨和肌肉功能，尤其是骨质疏松、骨关节炎、肌少症及营养或天然成分干预；纯手术、关节置换、假体和植入器械研究默认排除或降级。"
+            }
+          ]
+        },
+        "verified_source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/41299092/",
+          "https://doi.org/10.1038/s43587-025-01016-8"
+        ],
+        "verification_summary": [
+          {
+            "check_type": "pmid",
+            "target": "41299092",
+            "status": "valid",
+            "http_status": null,
+            "resolved_url": "https://pubmed.ncbi.nlm.nih.gov/41299092/",
+            "checked_at": "2026-12-23T19:42:16.958585Z"
+          },
+          {
+            "check_type": "doi",
+            "target": "10.1038/s43587-025-01016-8",
+            "status": "valid",
+            "http_status": 200,
+            "resolved_url": "https://doi.org/10.1038/s43587-025-01016-8",
+            "checked_at": "2026-12-23T19:42:16.958585Z"
+          },
+          {
+            "check_type": "url",
+            "target": "https://pubmed.ncbi.nlm.nih.gov/41299092/",
+            "status": "valid",
+            "http_status": 203,
+            "resolved_url": "https://pubmed.ncbi.nlm.nih.gov/41299092/",
+            "checked_at": "2026-12-23T19:42:16.958585Z"
+          }
+        ],
+        "runtime_rules": {
+          "output_language": "zh-CN",
+          "max_key_findings": 5,
+          "truncated": false,
+          "manual_human_confirmation_required_before_publish": true
+        }
+      },
+      "codex_workflow": [
+        {
+          "order": 1,
+          "prompt_key": "paper_relevance",
+          "input": "input_data",
+          "produces": "paper_relevance"
+        },
+        {
+          "order": 2,
+          "prompt_key": "paper_analysis",
+          "input": "input_data",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "paper_analysis"
+        },
+        {
+          "order": 3,
+          "prompt_key": "paper_classification",
+          "input": "input_data + paper_analysis",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "paper_classification"
+        },
+        {
+          "order": 4,
+          "prompt_key": "report_composition",
+          "input": "input_data + paper_analysis + paper_classification",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "report_composition"
+        },
+        {
+          "order": 5,
+          "prompt_key": "report_quality_gate",
+          "input": "input_data + paper_analysis + paper_classification + report_composition",
+          "run_when": "paper_relevance.decision == 'relevant'",
+          "produces": "report_quality_gate"
+        }
+      ]
+    }
+  ]
+}

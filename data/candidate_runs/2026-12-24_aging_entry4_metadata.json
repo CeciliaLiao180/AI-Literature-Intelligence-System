@@ -1,0 +1,4449 @@
+{
+  "schema_version": "0.1",
+  "package_type": "pubmed_candidate_metadata_shortlist",
+  "generated_at": "2026-12-23T19:40:49.255353+00:00",
+  "source_dry_run": {
+    "run_type": "pubmed_candidate_dry_run",
+    "date_window": {
+      "start": "2025-12-24",
+      "end": "2026-12-23",
+      "pubmed_date_field": "pdat"
+    }
+  },
+  "selection_policy": {
+    "per_domain_limit": 20,
+    "route_points": {
+      "journal_radar": 4,
+      "frontier_radar": 3,
+      "clinical_radar": 2,
+      "business_relevance_radar": 1
+    },
+    "cross_route_overlap_bonus_per_extra_route": 2,
+    "database_writes": false
+  },
+  "summary": {
+    "requested_unique_pmids": 20,
+    "fetched_records": 20,
+    "missing_records": 0
+  },
+  "missing_pmids": [],
+  "items": [
+    {
+      "pmid": "42842650",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 1,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "42842650",
+        "title": "Epigenetic insights into extreme longevity in the world's oldest terrestrial animal, Jonathan.",
+        "abstract": "Aldabra giant tortoises (Aldabrachelys gigantea) are exceptionally long-lived. We sequenced the genome and methylome of Jonathan, a 194-year-old Aldabra, to explore the molecular basis of his longevity. Relative to other giant tortoises (A. gigantea and Chelonoidis abingdonii), Jonathan has unique gene variants in most aging pathways. Moreover, Jonathan has substantial DNA methylation and methylation entropy changes compared to four other Aldabras ranging in age from a 5-year-old juvenile to older adults. Notably, we found that lower-entropy regions in Jonathan's methylome were enriched for the promoters of genes involved in the mitochondrial electron transport chain, and RNA metabolism. This suggests that high-fidelity transcription of the genes in these pathways may be crucial for long-lived species. Our findings support a model for aging wherein the maintenance of low methylation entropy in gene promoters is coupled to efficient mitochondrial energy production, efficient RNA processing, and efficient genomic repair.",
+        "journal": "Science advances",
+        "publication_year": 2026,
+        "publication_month": "Oct",
+        "publication_day": 9,
+        "medline_date": null,
+        "doi": "10.1126/sciadv.adw8887",
+        "pmcid": "PMC13644754",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Benjamin Vaisvil",
+            "last_name": "Vaisvil",
+            "fore_name": "Benjamin",
+            "initials": "B",
+            "affiliation": "Kallel Foundation, Nashville, TN, USA.",
+            "orcid": "0000-0003-1688-0295"
+          },
+          {
+            "display_name": "Daniel P Schmitt",
+            "last_name": "Schmitt",
+            "fore_name": "Daniel P",
+            "initials": "DP",
+            "affiliation": "Igenbio, Inc., Chicago, IL, USA.",
+            "orcid": "0009-0002-6057-5669"
+          },
+          {
+            "display_name": "Angela Jones",
+            "last_name": "Jones",
+            "fore_name": "Angela",
+            "initials": "A",
+            "affiliation": "VANTAGE, Vanderbilt University Medical Center, Nashville, TN, USA.",
+            "orcid": "0000-0002-1565-4360"
+          },
+          {
+            "display_name": "Vinayak Kapatral",
+            "last_name": "Kapatral",
+            "fore_name": "Vinayak",
+            "initials": "V",
+            "affiliation": "Igenbio, Inc., Chicago, IL, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "James M Ford",
+            "last_name": "Ford",
+            "fore_name": "James M",
+            "initials": "JM",
+            "affiliation": "Vanderbilt University, Nashville, TN, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Madison L Taylor",
+            "last_name": "Taylor",
+            "fore_name": "Madison L",
+            "initials": "ML",
+            "affiliation": "VANTAGE, Vanderbilt University Medical Center, Nashville, TN, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Mathia Colwell",
+            "last_name": "Colwell",
+            "fore_name": "Mathia",
+            "initials": "M",
+            "affiliation": "Oregon Institute of Occupational Health Sciences, Oregon Health and Science University, Portland, OR, USA.",
+            "orcid": "0000-0001-5008-8520"
+          },
+          {
+            "display_name": "Jonathan Hollins",
+            "last_name": "Hollins",
+            "fore_name": "Jonathan",
+            "initials": "J",
+            "affiliation": "Agriculture and Natural Resources Division, St. Helena Government, Jamestown, St. Helena.",
+            "orcid": "0009-0005-8290-0903"
+          },
+          {
+            "display_name": "Sam Pascucci",
+            "last_name": "Pascucci",
+            "fore_name": "Sam",
+            "initials": "S",
+            "affiliation": "Florida Iguana & Tortoise Breeders, Southwest Ranches, FL, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Konstantin Weissenow",
+            "last_name": "Weissenow",
+            "fore_name": "Konstantin",
+            "initials": "K",
+            "affiliation": "Department of Bioinformatics & Computational Biology, Technical University of Munich, Munich, Germany.",
+            "orcid": "0000-0002-2205-1795"
+          },
+          {
+            "display_name": "Burkhard Rost",
+            "last_name": "Rost",
+            "fore_name": "Burkhard",
+            "initials": "B",
+            "affiliation": "Department of Bioinformatics & Computational Biology, Technical University of Munich, Munich, Germany.",
+            "orcid": "0000-0003-0179-8424"
+          },
+          {
+            "display_name": "Pascal Notin",
+            "last_name": "Notin",
+            "fore_name": "Pascal",
+            "initials": "P",
+            "affiliation": "Systems Biology Department, Harvard Medical School, Boston, MA, USA.",
+            "orcid": "0000-0002-1877-8983"
+          },
+          {
+            "display_name": "Justin Gerlach",
+            "last_name": "Gerlach",
+            "fore_name": "Justin",
+            "initials": "J",
+            "affiliation": "Peterhouse, University of Cambridge, Cambridge, UK.",
+            "orcid": "0000-0002-0157-0449"
+          },
+          {
+            "display_name": "Thomas C Terwilliger",
+            "last_name": "Terwilliger",
+            "fore_name": "Thomas C",
+            "initials": "TC",
+            "affiliation": "New Mexico Consortium, Los Alamos, NM, USA.",
+            "orcid": "0000-0001-6384-0320"
+          },
+          {
+            "display_name": "Li-Wei Hung",
+            "last_name": "Hung",
+            "fore_name": "Li-Wei",
+            "initials": "LW",
+            "affiliation": "Los Alamos National Laboratory, Los Alamos, NM, USA.",
+            "orcid": "0000-0001-6690-8458"
+          },
+          {
+            "display_name": "Lars Juhl Jensen",
+            "last_name": "Jensen",
+            "fore_name": "Lars Juhl",
+            "initials": "LJ",
+            "affiliation": "NNF Center for Protein Research, University of Copenhagen, Copenhagen, Denmark.",
+            "orcid": "0000-0001-7885-715X"
+          },
+          {
+            "display_name": "Kathlyn Reed",
+            "last_name": "Reed",
+            "fore_name": "Kathlyn",
+            "initials": "K",
+            "affiliation": "SeaWorld of Texas, San Antonio, TX, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Todd R Robeck",
+            "last_name": "Robeck",
+            "fore_name": "Todd R",
+            "initials": "TR",
+            "affiliation": "United Parks and Resorts, Orlando, FL, USA.",
+            "orcid": "0000-0001-8573-5070"
+          },
+          {
+            "display_name": "Steve Horvath",
+            "last_name": "Horvath",
+            "fore_name": "Steve",
+            "initials": "S",
+            "affiliation": "The University of California, Los Angeles, Los Angeles, CA, USA.",
+            "orcid": "0000-0002-4110-3589"
+          },
+          {
+            "display_name": "Christopher Faulk",
+            "last_name": "Faulk",
+            "fore_name": "Christopher",
+            "initials": "C",
+            "affiliation": "Department of Animal Science, University of Minnesota, Minneapolis, MN, USA.",
+            "orcid": "0000-0002-9749-9658"
+          },
+          {
+            "display_name": "Yanjun Ma",
+            "last_name": "Ma",
+            "fore_name": "Yanjun",
+            "initials": "Y",
+            "affiliation": "Tennessee Oncology, Nashville, TN, USA.",
+            "orcid": "0009-0008-0494-4398"
+          },
+          {
+            "display_name": "Stephen W Clark",
+            "last_name": "Clark",
+            "fore_name": "Stephen W",
+            "initials": "SW",
+            "affiliation": "Kallel Foundation, Nashville, TN, USA.",
+            "orcid": "0000-0003-1732-1065"
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "10",
+            "day": "07"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "10",
+            "day": "7",
+            "hour": "17",
+            "minute": "34"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "10",
+            "day": "7",
+            "hour": "17",
+            "minute": "33"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "10",
+            "day": "7",
+            "hour": "14",
+            "minute": "4"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2026",
+            "month": "10",
+            "day": "7",
+            "hour": null,
+            "minute": null
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42842650/",
+      "doi_url": "https://doi.org/10.1126/sciadv.adw8887"
+    },
+    {
+      "pmid": "41610247",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 2,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "41610247",
+        "title": "Rethinking the heritability of aging.",
+        "abstract": "The genetic contribution to human longevity is greater than previously thought.",
+        "journal": "Science (New York, N.Y.)",
+        "publication_year": 2026,
+        "publication_month": "Jan",
+        "publication_day": 29,
+        "medline_date": null,
+        "doi": "10.1126/science.aee3844",
+        "pmcid": null,
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Daniela Bakula",
+            "last_name": "Bakula",
+            "fore_name": "Daniela",
+            "initials": "D",
+            "affiliation": "Department of Cellular and Molecular Medicine, University of Copenhagen, Copenhagen, Denmark.",
+            "orcid": null
+          },
+          {
+            "display_name": "Morten Scheibye-Knudsen",
+            "last_name": "Scheibye-Knudsen",
+            "fore_name": "Morten",
+            "initials": "M",
+            "affiliation": "Department of Cellular and Molecular Medicine, University of Copenhagen, Copenhagen, Denmark.",
+            "orcid": null
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "01",
+            "day": "29"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "1",
+            "day": "29",
+            "hour": "19",
+            "minute": "12"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "1",
+            "day": "29",
+            "hour": "19",
+            "minute": "11"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "1",
+            "day": "29",
+            "hour": "14",
+            "minute": "13"
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41610247/",
+      "doi_url": "https://doi.org/10.1126/science.aee3844"
+    },
+    {
+      "pmid": "42875584",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 3,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "42875584",
+        "title": "Suppressing neural stem cell PLA2G7 restores inhibitory circuit function and improves cognition in aging mice.",
+        "abstract": "Age-related cognitive decline is associated with altered inhibitory signaling in hippocampal circuits, but the mechanisms underlying this dysfunction remain incompletely understood. Neural stem cells (NSCs) persist in the adult hippocampus and influence brain function beyond generating new neurons, although the molecular signals involved remain unclear. Here we show that phospholipase A2 group VII (PLA2G7), a secreted lipid-metabolizing enzyme expressed in NSCs, negatively regulates inhibitory circuit function in the dentate gyrus. Conditional deletion of Pla2g7 in NSCs enhanced inhibitory inputs onto dentate granule cells and improved hippocampal cognition. Lipidomic profiling revealed PLA2G7-dependent remodeling of phospholipid composition, linking NSC-derived lipid metabolism to inhibitory synaptic regulation. Supplementation with phosphatidylcholine rescued PLA2G7-associated inhibitory synapse deficits. In aged mice, PLA2G7 suppression restored inhibitory circuit function, partially normalized circuit imbalance and improved cognition. These findings identify a non-neurogenic mechanism through which NSCs modulate hippocampal circuits and suggest PLA2G7 as a target for promoting cognitive function during aging.",
+        "journal": "Nature aging",
+        "publication_year": 2026,
+        "publication_month": "Oct",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1038/s43587-026-01202-2",
+        "pmcid": null,
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Fuling Wu",
+            "last_name": "Wu",
+            "fore_name": "Fuling",
+            "initials": "F",
+            "affiliation": "Key Laboratory of Mental Health of the Ministry of Education, Guangdong-Hong Kong-Macao Greater Bay Area Center for Brain Science and Brain-Inspired Intelligence, Guangdong Province Key Laboratory of Psychiatric Disorders, Department of Neurobiology, School of Basic Medical Sciences, Southern Medical University, Guangzhou, China.",
+            "orcid": "0009-0006-8887-0589"
+          },
+          {
+            "display_name": "Yingxue Wu",
+            "last_name": "Wu",
+            "fore_name": "Yingxue",
+            "initials": "Y",
+            "affiliation": "Key Laboratory of Mental Health of the Ministry of Education, Guangdong-Hong Kong-Macao Greater Bay Area Center for Brain Science and Brain-Inspired Intelligence, Guangdong Province Key Laboratory of Psychiatric Disorders, Department of Neurobiology, School of Basic Medical Sciences, Southern Medical University, Guangzhou, China.",
+            "orcid": "0009-0002-2110-4020"
+          },
+          {
+            "display_name": "Bingbing Qin",
+            "last_name": "Qin",
+            "fore_name": "Bingbing",
+            "initials": "B",
+            "affiliation": "Key Laboratory of Mental Health of the Ministry of Education, Guangdong-Hong Kong-Macao Greater Bay Area Center for Brain Science and Brain-Inspired Intelligence, Guangdong Province Key Laboratory of Psychiatric Disorders, Department of Neurobiology, School of Basic Medical Sciences, Southern Medical University, Guangzhou, China.",
+            "orcid": "0009-0007-6190-2330"
+          },
+          {
+            "display_name": "Jinfeng Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Jinfeng",
+            "initials": "J",
+            "affiliation": "Key Laboratory of Mental Health of the Ministry of Education, Guangdong-Hong Kong-Macao Greater Bay Area Center for Brain Science and Brain-Inspired Intelligence, Guangdong Province Key Laboratory of Psychiatric Disorders, Department of Neurobiology, School of Basic Medical Sciences, Southern Medical University, Guangzhou, China.",
+            "orcid": "0009-0003-6506-4611"
+          },
+          {
+            "display_name": "Xinyu Zhu",
+            "last_name": "Zhu",
+            "fore_name": "Xinyu",
+            "initials": "X",
+            "affiliation": "Key Laboratory of Mental Health of the Ministry of Education, Guangdong-Hong Kong-Macao Greater Bay Area Center for Brain Science and Brain-Inspired Intelligence, Guangdong Province Key Laboratory of Psychiatric Disorders, Department of Neurobiology, School of Basic Medical Sciences, Southern Medical University, Guangzhou, China.",
+            "orcid": "0009-0008-7236-9532"
+          },
+          {
+            "display_name": "Shuji Li",
+            "last_name": "Li",
+            "fore_name": "Shuji",
+            "initials": "S",
+            "affiliation": "Key Laboratory of Mental Health of the Ministry of Education, Guangdong-Hong Kong-Macao Greater Bay Area Center for Brain Science and Brain-Inspired Intelligence, Guangdong Province Key Laboratory of Psychiatric Disorders, Department of Neurobiology, School of Basic Medical Sciences, Southern Medical University, Guangzhou, China.",
+            "orcid": "0009-0000-0230-513X"
+          },
+          {
+            "display_name": "Yuehao Chen",
+            "last_name": "Chen",
+            "fore_name": "Yuehao",
+            "initials": "Y",
+            "affiliation": "Key Laboratory of Mental Health of the Ministry of Education, Guangdong-Hong Kong-Macao Greater Bay Area Center for Brain Science and Brain-Inspired Intelligence, Guangdong Province Key Laboratory of Psychiatric Disorders, Department of Neurobiology, School of Basic Medical Sciences, Southern Medical University, Guangzhou, China.",
+            "orcid": "0009-0009-9684-0234"
+          },
+          {
+            "display_name": "Jingyi Lin",
+            "last_name": "Lin",
+            "fore_name": "Jingyi",
+            "initials": "J",
+            "affiliation": "Key Laboratory of Mental Health of the Ministry of Education, Guangdong-Hong Kong-Macao Greater Bay Area Center for Brain Science and Brain-Inspired Intelligence, Guangdong Province Key Laboratory of Psychiatric Disorders, Department of Neurobiology, School of Basic Medical Sciences, Southern Medical University, Guangzhou, China.",
+            "orcid": "0009-0005-3829-7924"
+          },
+          {
+            "display_name": "Xiaofei Zheng",
+            "last_name": "Zheng",
+            "fore_name": "Xiaofei",
+            "initials": "X",
+            "affiliation": "Key Laboratory of Mental Health of the Ministry of Education, Guangdong-Hong Kong-Macao Greater Bay Area Center for Brain Science and Brain-Inspired Intelligence, Guangdong Province Key Laboratory of Psychiatric Disorders, Department of Neurobiology, School of Basic Medical Sciences, Southern Medical University, Guangzhou, China.",
+            "orcid": "0009-0004-9130-1278"
+          },
+          {
+            "display_name": "Amar Sahay",
+            "last_name": "Sahay",
+            "fore_name": "Amar",
+            "initials": "A",
+            "affiliation": "Center for Regenerative Medicine, Massachusetts General Hospital, Boston, MA, USA.",
+            "orcid": "0000-0003-0677-1693"
+          },
+          {
+            "display_name": "Feng Yi",
+            "last_name": "Yi",
+            "fore_name": "Feng",
+            "initials": "F",
+            "affiliation": "Key Laboratory of Mental Health of the Ministry of Education, Guangdong-Hong Kong-Macao Greater Bay Area Center for Brain Science and Brain-Inspired Intelligence, Guangdong Province Key Laboratory of Psychiatric Disorders, Department of Neurobiology, School of Basic Medical Sciences, Southern Medical University, Guangzhou, China.",
+            "orcid": "0000-0002-0049-742X"
+          },
+          {
+            "display_name": "Nannan Guo",
+            "last_name": "Guo",
+            "fore_name": "Nannan",
+            "initials": "N",
+            "affiliation": "Key Laboratory of Mental Health of the Ministry of Education, Guangdong-Hong Kong-Macao Greater Bay Area Center for Brain Science and Brain-Inspired Intelligence, Guangdong Province Key Laboratory of Psychiatric Disorders, Department of Neurobiology, School of Basic Medical Sciences, Southern Medical University, Guangzhou, China. guonannan@smu.edu.cn.",
+            "orcid": "0009-0006-9212-9670"
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "10",
+            "day": "14"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2025",
+            "month": "7",
+            "day": "10",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "7",
+            "day": "27",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "10",
+            "day": "15",
+            "hour": "7",
+            "minute": "19"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "10",
+            "day": "15",
+            "hour": "7",
+            "minute": "18"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "10",
+            "day": "14",
+            "hour": "23",
+            "minute": "46"
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42875584/",
+      "doi_url": "https://doi.org/10.1038/s43587-026-01202-2"
+    },
+    {
+      "pmid": "41819088",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 4,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "41819088",
+        "title": "Vitamin C inhibits ACSL4 to alleviate ferro-aging in primates.",
+        "abstract": "Aging is associated with oxidative stress, but specific druggable pathways remain elusive. Here, we define a conserved iron-lipid axis driving primate aging, termed \"ferro-aging.\" Multi-tissue profiling in humans and non-human primates reveals age-progressive iron accumulation, fueling chronic lipid peroxidation orchestrated by acyl-coenzyme A (CoA) synthetase long-chain family member 4 (ACSL4). Distinct from acute ferroptosis, this ACSL4-mediated process promotes cellular senescence and systemic functional decline. The therapeutic inhibition of hepatic ACSL4 via gene editing alleviates aging phenotypes in mice. Through functional screening and target engagement studies, we identify vitamin C (VC) as a direct inhibitor of ACSL4. Long-term VC administration in aged monkeys for over 40 months potently reduces ferro-aging signatures across tissues, attenuates multi-organ pathology, and improves neurological and metabolic functions. Multi-omic aging clocks indicate the VC-mediated reversal of biological age. Our work establishes ferro-aging as a core, targetable mechanism of primate aging and positions VC as a translatable geroprotective strategy through ACSL4 inhibition.",
+        "journal": "Cell metabolism",
+        "publication_year": 2026,
+        "publication_month": "Apr",
+        "publication_day": 7,
+        "medline_date": null,
+        "doi": "10.1016/j.cmet.2026.02.010",
+        "pmcid": null,
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Lixiao Liu",
+            "last_name": "Liu",
+            "fore_name": "Lixiao",
+            "initials": "L",
+            "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Zikai Zheng",
+            "last_name": "Zheng",
+            "fore_name": "Zikai",
+            "initials": "Z",
+            "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Wanbang You",
+            "last_name": "You",
+            "fore_name": "Wanbang",
+            "initials": "W",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Peng Yang",
+            "last_name": "Yang",
+            "fore_name": "Peng",
+            "initials": "P",
+            "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Yifan Wen",
+            "last_name": "Wen",
+            "fore_name": "Yifan",
+            "initials": "Y",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Yicheng Qiao",
+            "last_name": "Qiao",
+            "fore_name": "Yicheng",
+            "initials": "Y",
+            "affiliation": "University of Chinese Academy of Sciences, Beijing 100049, China; State Key Laboratory of Cognitive Science and Mental Health, Institute of Biophysics, Chinese Academy of Sciences, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Shuai Ma",
+            "last_name": "Ma",
+            "fore_name": "Shuai",
+            "initials": "S",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China; Aging Biomarker Consortium (ABC), Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Hui Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Hui",
+            "initials": "H",
+            "affiliation": "Beijing Institute of Heart, Lung and Blood Vessel Diseases, Beijing Anzhen Hospital, Capital Medical University, Beijing 100029, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Shuo Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Shuo",
+            "initials": "S",
+            "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Gang Xu",
+            "last_name": "Xu",
+            "fore_name": "Gang",
+            "initials": "G",
+            "affiliation": "Liver Transplant Center, Organ Transplant Center, Department of General Surgery, West China Hospital of Sichuan University, Chengdu 610041, China; Laboratory of Liver Transplantation, Institute of Organ Transplantation, Key Laboratory of Transplant Engineering and Immunology, National Humanities Center, West China Hospital of Sichuan University, Chengdu 610041, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Chencan Ma",
+            "last_name": "Ma",
+            "fore_name": "Chencan",
+            "initials": "C",
+            "affiliation": "University of Chinese Academy of Sciences, Beijing 100049, China; State Key Laboratory of Cognitive Science and Mental Health, Institute of Biophysics, Chinese Academy of Sciences, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Ao Tian",
+            "last_name": "Tian",
+            "fore_name": "Ao",
+            "initials": "A",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Mengmeng Jiang",
+            "last_name": "Jiang",
+            "fore_name": "Mengmeng",
+            "initials": "M",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Tongtong Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Tongtong",
+            "initials": "T",
+            "affiliation": "Department of Breast Plastic Surgery, Plastic Surgery Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing 100000, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Lingling Geng",
+            "last_name": "Geng",
+            "fore_name": "Lingling",
+            "initials": "L",
+            "affiliation": "Advanced Innovation Center for Human Brain Protection, National Clinical Research Center for Geriatric Disorders, Aging Translational Medicine Center, Beijing Municipal Geriatric Medical Research Center, Beijing Key Laboratory of Environment and Aging, Xuanwu Hospital Capital Medical University, Beijing 100053, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Jingyi Li",
+            "last_name": "Li",
+            "fore_name": "Jingyi",
+            "initials": "J",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China; Aging Biomarker Consortium (ABC), Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Xiaoyan Sun",
+            "last_name": "Sun",
+            "fore_name": "Xiaoyan",
+            "initials": "X",
+            "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Feibo Wang",
+            "last_name": "Wang",
+            "fore_name": "Feibo",
+            "initials": "F",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Muzhao Xiong",
+            "last_name": "Xiong",
+            "fore_name": "Muzhao",
+            "initials": "M",
+            "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Yuanhan Yang",
+            "last_name": "Yang",
+            "fore_name": "Yuanhan",
+            "initials": "Y",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Xiaoyong Lu",
+            "last_name": "Lu",
+            "fore_name": "Xiaoyong",
+            "initials": "X",
+            "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Xiaoyu Jiang",
+            "last_name": "Jiang",
+            "fore_name": "Xiaoyu",
+            "initials": "X",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Xueda Dong",
+            "last_name": "Dong",
+            "fore_name": "Xueda",
+            "initials": "X",
+            "affiliation": "State Key Laboratory of Cognitive Science and Mental Health, Institute of Biophysics, Chinese Academy of Sciences, Beijing 100101, China; Sino-Danish College, University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Zhiyi Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Zhiyi",
+            "initials": "Z",
+            "affiliation": "State Key Laboratory of Cognitive Science and Mental Health, Institute of Biophysics, Chinese Academy of Sciences, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Ying Huang",
+            "last_name": "Huang",
+            "fore_name": "Ying",
+            "initials": "Y",
+            "affiliation": "Department of Neurology, Renji Hospital, Chongqing University, Chongqing 400061, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Baohu Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Baohu",
+            "initials": "B",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Qin Qiao",
+            "last_name": "Qiao",
+            "fore_name": "Qin",
+            "initials": "Q",
+            "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Shuhui Sun",
+            "last_name": "Sun",
+            "fore_name": "Shuhui",
+            "initials": "S",
+            "affiliation": "Beijing Institute of Heart, Lung and Blood Vessel Diseases, Beijing Anzhen Hospital, Capital Medical University, Beijing 100029, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Yanling Fan",
+            "last_name": "Fan",
+            "fore_name": "Yanling",
+            "initials": "Y",
+            "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Yusheng Cai",
+            "last_name": "Cai",
+            "fore_name": "Yusheng",
+            "initials": "Y",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Kaowen Yan",
+            "last_name": "Yan",
+            "fore_name": "Kaowen",
+            "initials": "K",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Yiyuan Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Yiyuan",
+            "initials": "Y",
+            "affiliation": "Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Ying Jing",
+            "last_name": "Jing",
+            "fore_name": "Ying",
+            "initials": "Y",
+            "affiliation": "Advanced Innovation Center for Human Brain Protection, National Clinical Research Center for Geriatric Disorders, Aging Translational Medicine Center, Beijing Municipal Geriatric Medical Research Center, Beijing Key Laboratory of Environment and Aging, Xuanwu Hospital Capital Medical University, Beijing 100053, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Yaobin Jing",
+            "last_name": "Jing",
+            "fore_name": "Yaobin",
+            "initials": "Y",
+            "affiliation": "Key Laboratory of Reproductive Health Diseases Research and Translation of Ministry of Education, International Center for Aging and Cancer, Hainan Medical University, Haikou 571199, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Qiaoran Wang",
+            "last_name": "Wang",
+            "fore_name": "Qiaoran",
+            "initials": "Q",
+            "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Jinghui Lei",
+            "last_name": "Lei",
+            "fore_name": "Jinghui",
+            "initials": "J",
+            "affiliation": "Advanced Innovation Center for Human Brain Protection, National Clinical Research Center for Geriatric Disorders, Aging Translational Medicine Center, Beijing Municipal Geriatric Medical Research Center, Beijing Key Laboratory of Environment and Aging, Xuanwu Hospital Capital Medical University, Beijing 100053, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Ansheng Tan",
+            "last_name": "Tan",
+            "fore_name": "Ansheng",
+            "initials": "A",
+            "affiliation": "Beijing Friendship Hospital, Capital Medical University, Beijing 100050, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Zichu Han",
+            "last_name": "Han",
+            "fore_name": "Zichu",
+            "initials": "Z",
+            "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Pradeep Reddy",
+            "last_name": "Reddy",
+            "fore_name": "Pradeep",
+            "initials": "P",
+            "affiliation": "Altos Labs San Diego Institute of Science, San Diego, CA 92121, USA; Salk Institute for Biological Studies, La Jolla, CA 92037, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Amin Haghani",
+            "last_name": "Haghani",
+            "fore_name": "Amin",
+            "initials": "A",
+            "affiliation": "Altos Labs San Diego Institute of Science, San Diego, CA 92121, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Concepcion Rodriguez Esteban",
+            "last_name": "Rodriguez Esteban",
+            "fore_name": "Concepcion",
+            "initials": "C",
+            "affiliation": "Altos Labs San Diego Institute of Science, San Diego, CA 92121, USA; Salk Institute for Biological Studies, La Jolla, CA 92037, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Feng Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Feng",
+            "initials": "F",
+            "affiliation": "Division of Orthopaedics, Quzhou Affiliated Hospital of Wenzhou Medical University, Quzhou 324000, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Zhili Liu",
+            "last_name": "Liu",
+            "fore_name": "Zhili",
+            "initials": "Z",
+            "affiliation": "Department of Orthopedic Surgery, the First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang 330006, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Ning Liu",
+            "last_name": "Liu",
+            "fore_name": "Ning",
+            "initials": "N",
+            "affiliation": "University of Chinese Academy of Sciences, Beijing 100049, China; State Key Laboratory of Cognitive Science and Mental Health, Institute of Biophysics, Chinese Academy of Sciences, Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Si Wang",
+            "last_name": "Wang",
+            "fore_name": "Si",
+            "initials": "S",
+            "affiliation": "Advanced Innovation Center for Human Brain Protection, National Clinical Research Center for Geriatric Disorders, Aging Translational Medicine Center, Beijing Municipal Geriatric Medical Research Center, Beijing Key Laboratory of Environment and Aging, Xuanwu Hospital Capital Medical University, Beijing 100053, China; Aging Biomarker Consortium (ABC), Beijing 100101, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Steve Horvath",
+            "last_name": "Horvath",
+            "fore_name": "Steve",
+            "initials": "S",
+            "affiliation": "Altos Labs San Diego Institute of Science, San Diego, CA 92121, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Jiayin Yang",
+            "last_name": "Yang",
+            "fore_name": "Jiayin",
+            "initials": "J",
+            "affiliation": "Liver Transplant Center, Organ Transplant Center, Department of General Surgery, West China Hospital of Sichuan University, Chengdu 610041, China; Laboratory of Liver Transplantation, Institute of Organ Transplantation, Key Laboratory of Transplant Engineering and Immunology, National Humanities Center, West China Hospital of Sichuan University, Chengdu 610041, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Juan Carlos Izpisua Belmonte",
+            "last_name": "Izpisua Belmonte",
+            "fore_name": "Juan Carlos",
+            "initials": "JC",
+            "affiliation": "Altos Labs San Diego Institute of Science, San Diego, CA 92121, USA; Salk Institute for Biological Studies, La Jolla, CA 92037, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Weiqi Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Weiqi",
+            "initials": "W",
+            "affiliation": "China National Center for Bioinformation and Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China; Sino-Danish College, University of Chinese Academy of Sciences, Beijing 100049, China; Aging Biomarker Consortium (ABC), Beijing 100101, China. Electronic address: zhangwq@big.ac.cn.",
+            "orcid": null
+          },
+          {
+            "display_name": "Jing Qu",
+            "last_name": "Qu",
+            "fore_name": "Jing",
+            "initials": "J",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China; Beijing Institute of Heart, Lung and Blood Vessel Diseases, Beijing Anzhen Hospital, Capital Medical University, Beijing 100029, China; Human Organ Physiopathology Emulation System, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Aging Biomarker Consortium (ABC), Beijing 100101, China. Electronic address: qujing@ioz.ac.cn.",
+            "orcid": null
+          },
+          {
+            "display_name": "Guang-Hui Liu",
+            "last_name": "Liu",
+            "fore_name": "Guang-Hui",
+            "initials": "GH",
+            "affiliation": "State Key Laboratory of Organ Regeneration and Reconstruction, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; University of Chinese Academy of Sciences, Beijing 100049, China; Beijing Institute for Stem Cell and Regenerative Medicine, Beijing 100101, China; Human Organ Physiopathology Emulation System, Institute of Zoology, Chinese Academy of Sciences, Beijing 100101, China; Aging Biomarker Consortium (ABC), Beijing 100101, China. Electronic address: ghliu@ioz.ac.cn.",
+            "orcid": null
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "03",
+            "day": "11"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2024",
+            "month": "12",
+            "day": "18",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "revised",
+            "year": "2025",
+            "month": "9",
+            "day": "24",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "2",
+            "day": "13",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "4",
+            "day": "9",
+            "hour": "0",
+            "minute": "33"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "3",
+            "day": "13",
+            "hour": "0",
+            "minute": "50"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "3",
+            "day": "12",
+            "hour": "19",
+            "minute": "40"
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41819088/",
+      "doi_url": "https://doi.org/10.1016/j.cmet.2026.02.010"
+    },
+    {
+      "pmid": "41299207",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 5,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "41299207",
+        "title": "Early-Life Climbing Stratifies the Metabolome and Mortality Risk in Genetically Identical Flies.",
+        "abstract": "Studies in laboratory organisms typically minimize all environmental and genetic variation other than the intervention of interest. In aging studies, these highly controlled conditions have yielded profound insights into aging. But even within isogenic cohorts of lab animals in controlled environments, we observe substantial variation in lifespan. Here we exploited the climbing behavior of Drosophila to study variation in mortality among isogenic populations in a controlled environment. We show that fractionating large cohorts of relatively young isogenic flies by climbing behavior predicts future mortality risk and stress sensitivity. Using metabolomics to dissect this variation, we found metabolites whose abundances differ among the fractions. We also took advantage of the large number of individuals in each fraction, and the ease with which they can be collected, to explore the covariance structure of metabolites in flies that are genetically identical, but divisible into short-lived and long-lived fractions. In doing so, we identified metabolites and metabolic pathways as candidate biomarkers of intrinsic mortality risk.",
+        "journal": "Aging cell",
+        "publication_year": 2026,
+        "publication_month": "Jan",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1111/acel.70299",
+        "pmcid": "PMC12740087",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Benjamin R Harrison",
+            "last_name": "Harrison",
+            "fore_name": "Benjamin R",
+            "initials": "BR",
+            "affiliation": "Department of Anesthesiology and Pain Medicine, Northwest Metabolomics Research Center, University of Washington, Seattle, Washington, USA.",
+            "orcid": "0000-0002-4268-7686"
+          },
+          {
+            "display_name": "Yangxi Sun",
+            "last_name": "Sun",
+            "fore_name": "Yangxi",
+            "initials": "Y",
+            "affiliation": "Department of Lab Medicine and Pathology, University of Washington, Seattle, Washington, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Tom Nonacs",
+            "last_name": "Nonacs",
+            "fore_name": "Tom",
+            "initials": "T",
+            "affiliation": "Department of Lab Medicine and Pathology, University of Washington, Seattle, Washington, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Harini Shankar",
+            "last_name": "Shankar",
+            "fore_name": "Harini",
+            "initials": "H",
+            "affiliation": "Barnard College, New York, New York, USA.",
+            "orcid": "0009-0003-8935-7638"
+          },
+          {
+            "display_name": "Danijel Djukovic",
+            "last_name": "Djukovic",
+            "fore_name": "Danijel",
+            "initials": "D",
+            "affiliation": "Department of Anesthesiology and Pain Medicine, Northwest Metabolomics Research Center, University of Washington, Seattle, Washington, USA.",
+            "orcid": "0000-0001-5954-8810"
+          },
+          {
+            "display_name": "Daniel Raftery",
+            "last_name": "Raftery",
+            "fore_name": "Daniel",
+            "initials": "D",
+            "affiliation": "Department of Anesthesiology and Pain Medicine, Northwest Metabolomics Research Center, University of Washington, Seattle, Washington, USA.",
+            "orcid": "0000-0003-2467-8118"
+          },
+          {
+            "display_name": "Daniel E L Promislow",
+            "last_name": "Promislow",
+            "fore_name": "Daniel E L",
+            "initials": "DEL",
+            "affiliation": "Jean Mayer USDA Human Nutrition Research Center on Aging, Tufts University, Boston, Massachusetts, USA.",
+            "orcid": "0000-0001-7088-4495"
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2025",
+            "month": "11",
+            "day": "26"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "revised",
+            "year": "2025",
+            "month": "11",
+            "day": "4",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "received",
+            "year": "2025",
+            "month": "7",
+            "day": "17",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2025",
+            "month": "11",
+            "day": "7",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2025",
+            "month": "12",
+            "day": "28",
+            "hour": "18",
+            "minute": "30"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2025",
+            "month": "11",
+            "day": "27",
+            "hour": "0",
+            "minute": "27"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2025",
+            "month": "11",
+            "day": "27",
+            "hour": "0",
+            "minute": "0"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2025",
+            "month": "11",
+            "day": "26",
+            "hour": null,
+            "minute": null
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41299207/",
+      "doi_url": "https://doi.org/10.1111/acel.70299"
+    },
+    {
+      "pmid": "42810392",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 6,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "42810392",
+        "title": "Direct Pharmacological Activation of AMPK Extends Lifespan in Yeast, Worms and Flies.",
+        "abstract": "AMP-activated protein kinase (AMPK) is a key evolutionarily conserved sensor of energy homeostasis and plays a central role in metabolic health and disease. AMPK has also been implicated in ageing; however, most in vivo drug studies rely on the use of indirect activators, such as metformin, which have complex modes-of-action, therefore making conclusions on the specific role of AMPK more challenging. Here, we demonstrate that direct activation of AMPK with the compound 991 extends lifespan in Drosophila melanogaster, Caenorhabditis elegans and Schizosaccharomyces pombe. In mice, 991 treatment induces a pro-longevity proteomic profile, highlighting the potential for translation to mammals. Overall, our study provides important proof-of-principle for AMPK as a pharmacological target with longevity benefits.",
+        "journal": "Aging cell",
+        "publication_year": 2026,
+        "publication_month": "Oct",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1111/acel.70721",
+        "pmcid": "PMC13623501",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Eliano Dos Santos",
+            "last_name": "Dos Santos",
+            "fore_name": "Eliano",
+            "initials": "E",
+            "affiliation": "MRC Laboratory of Medical Sciences (LMS), London, UK.",
+            "orcid": "0000-0001-7091-3647"
+          },
+          {
+            "display_name": "Marie Blickling",
+            "last_name": "Blickling",
+            "fore_name": "Marie",
+            "initials": "M",
+            "affiliation": "CECAD Research Cluster, University of Cologne, Köln, Germany.",
+            "orcid": "0000-0003-0770-3449"
+          },
+          {
+            "display_name": "Fiona C Leiper",
+            "last_name": "Leiper",
+            "fore_name": "Fiona C",
+            "initials": "FC",
+            "affiliation": "MRC Laboratory of Medical Sciences (LMS), London, UK.",
+            "orcid": "0000-0001-6681-681X"
+          },
+          {
+            "display_name": "John-Patrick Alao",
+            "last_name": "Alao",
+            "fore_name": "John-Patrick",
+            "initials": "JP",
+            "affiliation": "School of Biological and Behavioural Sciences, Queen Mary University of London, London, UK.",
+            "orcid": "0000-0002-1728-8560"
+          },
+          {
+            "display_name": "Claudia Lennicke",
+            "last_name": "Lennicke",
+            "fore_name": "Claudia",
+            "initials": "C",
+            "affiliation": "MRC Laboratory of Medical Sciences (LMS), London, UK.",
+            "orcid": "0009-0008-5304-5145"
+          },
+          {
+            "display_name": "Andrea Foley",
+            "last_name": "Foley",
+            "fore_name": "Andrea",
+            "initials": "A",
+            "affiliation": "MRC Laboratory of Medical Sciences (LMS), London, UK.",
+            "orcid": "0000-0003-0596-5533"
+          },
+          {
+            "display_name": "Jon R Wilson",
+            "last_name": "Wilson",
+            "fore_name": "Jon R",
+            "initials": "JR",
+            "affiliation": "The Francis Crick Institute, London, UK.",
+            "orcid": "0000-0002-5157-5432"
+          },
+          {
+            "display_name": "Steven J Gamblin",
+            "last_name": "Gamblin",
+            "fore_name": "Steven J",
+            "initials": "SJ",
+            "affiliation": "The Francis Crick Institute, London, UK.",
+            "orcid": "0000-0001-5331-639X"
+          },
+          {
+            "display_name": "Bénédicte Chazaud",
+            "last_name": "Chazaud",
+            "fore_name": "Bénédicte",
+            "initials": "B",
+            "affiliation": "Institut NeuroMyoGène, Physiopathologie et Génétique du Neurone et du Muscle, Université Claude Bernard Lyon 1, Inserm U1315, CNRS UMR 5261, Université de Lyon, Lyon, France.",
+            "orcid": "0000-0002-1262-502X"
+          },
+          {
+            "display_name": "Giovanna Lollo",
+            "last_name": "Lollo",
+            "fore_name": "Giovanna",
+            "initials": "G",
+            "affiliation": "Laboratoire d'Automatique, de Génie des Procédés et de Génie Pharmaceutique, Université Claude Bernard Lyon 1, CNRS UMR 5007, Villeurbanne, France.",
+            "orcid": "0000-0001-7030-3056"
+          },
+          {
+            "display_name": "Rémi Mounier",
+            "last_name": "Mounier",
+            "fore_name": "Rémi",
+            "initials": "R",
+            "affiliation": "Institut NeuroMyoGène, Physiopathologie et Génétique du Neurone et du Muscle, Université Claude Bernard Lyon 1, Inserm U1315, CNRS UMR 5261, Université de Lyon, Lyon, France.",
+            "orcid": "0000-0003-3464-3322"
+          },
+          {
+            "display_name": "Gaëtan Juban",
+            "last_name": "Juban",
+            "fore_name": "Gaëtan",
+            "initials": "G",
+            "affiliation": "Institut NeuroMyoGène, Physiopathologie et Génétique du Neurone et du Muscle, Université Claude Bernard Lyon 1, Inserm U1315, CNRS UMR 5261, Université de Lyon, Lyon, France.",
+            "orcid": "0000-0002-5845-9223"
+          },
+          {
+            "display_name": "Charalampos Rallis",
+            "last_name": "Rallis",
+            "fore_name": "Charalampos",
+            "initials": "C",
+            "affiliation": "School of Biological and Behavioural Sciences, Queen Mary University of London, London, UK.",
+            "orcid": "0000-0002-4390-0266"
+          },
+          {
+            "display_name": "David Carling",
+            "last_name": "Carling",
+            "fore_name": "David",
+            "initials": "D",
+            "affiliation": "MRC Laboratory of Medical Sciences (LMS), London, UK.",
+            "orcid": "0000-0002-2316-1830"
+          },
+          {
+            "display_name": "Filipe Cabreiro",
+            "last_name": "Cabreiro",
+            "fore_name": "Filipe",
+            "initials": "F",
+            "affiliation": "Institute of Clinical Sciences, Imperial College London, London, UK.",
+            "orcid": "0000-0002-3696-4843"
+          },
+          {
+            "display_name": "Helena M Cochemé",
+            "last_name": "Cochemé",
+            "fore_name": "Helena M",
+            "initials": "HM",
+            "affiliation": "MRC Laboratory of Medical Sciences (LMS), London, UK.",
+            "orcid": "0000-0001-8637-0042"
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print",
+        "citation_status": "MEDLINE",
+        "article_dates": [],
+        "history_dates": [
+          {
+            "pub_status": "revised",
+            "year": "2026",
+            "month": "9",
+            "day": "1",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "received",
+            "year": "2026",
+            "month": "2",
+            "day": "11",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "9",
+            "day": "4",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "9",
+            "day": "29",
+            "hour": "23",
+            "minute": "30"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "9",
+            "day": "29",
+            "hour": "23",
+            "minute": "29"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "9",
+            "day": "29",
+            "hour": "19",
+            "minute": "3"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2026",
+            "month": "9",
+            "day": "29",
+            "hour": null,
+            "minute": null
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42810392/",
+      "doi_url": "https://doi.org/10.1111/acel.70721"
+    },
+    {
+      "pmid": "42607665",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 7,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "42607665",
+        "title": "Protein restriction and the hallmarks of aging: A coordinated physiological adaptive response?",
+        "abstract": "Protein restriction extends lifespan across species and engages many hallmarks of aging. We propose that these diverse responses can be understood as components of a single coordinated physiological state. This response involves both cellular nutrient sensing and endocrine and neural coordination, with enhanced longevity emerging from this adaptive response.",
+        "journal": "Cell metabolism",
+        "publication_year": 2026,
+        "publication_month": "Sep",
+        "publication_day": 1,
+        "medline_date": null,
+        "doi": "10.1016/j.cmet.2026.08.005",
+        "pmcid": null,
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Sora Q Kim",
+            "last_name": "Kim",
+            "fore_name": "Sora Q",
+            "initials": "SQ",
+            "affiliation": "Pennington Biomedical Research Center, Baton Rouge, LA 70808, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Sangho Yu",
+            "last_name": "Yu",
+            "fore_name": "Sangho",
+            "initials": "S",
+            "affiliation": "Pennington Biomedical Research Center, Baton Rouge, LA 70808, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Christopher D Morrison",
+            "last_name": "Morrison",
+            "fore_name": "Christopher D",
+            "initials": "CD",
+            "affiliation": "Pennington Biomedical Research Center, Baton Rouge, LA 70808, USA. Electronic address: christopher.morrison@pbrc.edu.",
+            "orcid": null
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "08",
+            "day": "17"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2026",
+            "month": "8",
+            "day": "1",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "8",
+            "day": "4",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "9",
+            "day": "1",
+            "hour": "23",
+            "minute": "34"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "8",
+            "day": "17",
+            "hour": "23",
+            "minute": "39"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "8",
+            "day": "17",
+            "hour": "18",
+            "minute": "41"
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42607665/",
+      "doi_url": "https://doi.org/10.1016/j.cmet.2026.08.005"
+    },
+    {
+      "pmid": "41792328",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 8,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "41792328",
+        "title": "Dietary restriction in aging and longevity.",
+        "abstract": "Different types of dietary restriction (DR) have been practiced by humans for religious and medical purposes for millennia, but only during the past three decades has the scientific study of DR at cellular and molecular levels proliferated. Here we review the evidence testing a variety of DR paradigms in the context of aging, focusing on mammalian findings. We discuss potential DR mimetics that modulate autophagy, FGF21, AMPK, mTORC1, NAD+ metabolism, SIRTs, GLP-1R and other pathways as well as organismal and cellular adaptations to DR, including the roles of fasting, hunger, changes in body temperature and fat loss. We also consider the potential negative effects of DR such as increased vulnerability to infections and impaired wound healing. Further, we discuss preclinical evidence evaluating the potential of DR to improve healthspan and treat, prevent or delay age-related diseases including cancer, cardiovascular diseases and neurodegeneration. Finally, we consider the future opportunities for translation, and the challenges inherent to this complex research field.",
+        "journal": "Nature aging",
+        "publication_year": 2026,
+        "publication_month": "Mar",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1038/s43587-026-01091-5",
+        "pmcid": null,
+        "language": "eng",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "authors": [
+          {
+            "display_name": "Tomas Schmauck-Medina",
+            "last_name": "Schmauck-Medina",
+            "fore_name": "Tomas",
+            "initials": "T",
+            "affiliation": "Department of Clinical Molecular Biology, University of Oslo and Akershus University Hospital, Lørenskog, Norway.",
+            "orcid": "0000-0003-4618-0628"
+          },
+          {
+            "display_name": "Sofie Lautrup",
+            "last_name": "Lautrup",
+            "fore_name": "Sofie",
+            "initials": "S",
+            "affiliation": "Department of Clinical Molecular Biology, University of Oslo and Akershus University Hospital, Lørenskog, Norway.",
+            "orcid": null
+          },
+          {
+            "display_name": "Andrea Di Francesco",
+            "last_name": "Di Francesco",
+            "fore_name": "Andrea",
+            "initials": "A",
+            "affiliation": "Calico Life Sciences, South San Francisco, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Sarah J Mitchell",
+            "last_name": "Mitchell",
+            "fore_name": "Sarah J",
+            "initials": "SJ",
+            "affiliation": "Ludwig Princeton Branch, Ludwig Institute for Cancer Research, Princeton University, Princeton, NJ, USA.",
+            "orcid": "0000-0002-4027-3754"
+          },
+          {
+            "display_name": "Christoffer Clemmensen",
+            "last_name": "Clemmensen",
+            "fore_name": "Christoffer",
+            "initials": "C",
+            "affiliation": "Novo Nordisk Foundation Center for Basic Metabolic Research, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark.",
+            "orcid": null
+          },
+          {
+            "display_name": "Linda Partridge",
+            "last_name": "Partridge",
+            "fore_name": "Linda",
+            "initials": "L",
+            "affiliation": "Institute of Healthy Ageing, Department of Genetics, Evolution and Environment, University College London, London, UK.",
+            "orcid": null
+          },
+          {
+            "display_name": "George S Roth",
+            "last_name": "Roth",
+            "fore_name": "George S",
+            "initials": "GS",
+            "affiliation": "GeroScience and Prolongevity Technologies, Pylesville, MD, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Rozalyn M Anderson",
+            "last_name": "Anderson",
+            "fore_name": "Rozalyn M",
+            "initials": "RM",
+            "affiliation": "Department of Medicine, SMPH, University of Wisconsin, Madison, WI, USA.",
+            "orcid": "0000-0002-0864-7998"
+          },
+          {
+            "display_name": "Julie A Mattison",
+            "last_name": "Mattison",
+            "fore_name": "Julie A",
+            "initials": "JA",
+            "affiliation": "Translational Gerontology Branch, National Institute on Aging, National Institutes of Health, Baltimore, MD, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Rafael de Cabo",
+            "last_name": "de Cabo",
+            "fore_name": "Rafael",
+            "initials": "R",
+            "affiliation": "Translational Gerontology Branch, National Institute on Aging, National Institutes of Health, Baltimore, MD, USA.",
+            "orcid": "0000-0003-2830-5693"
+          },
+          {
+            "display_name": "John R Speakman",
+            "last_name": "Speakman",
+            "fore_name": "John R",
+            "initials": "JR",
+            "affiliation": "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, China.",
+            "orcid": "0000-0002-2457-1823"
+          },
+          {
+            "display_name": "Arlan Richardson",
+            "last_name": "Richardson",
+            "fore_name": "Arlan",
+            "initials": "A",
+            "affiliation": "Oklahoma City VA Medical Center, Oklahoma City, OK, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Donald K Ingram",
+            "last_name": "Ingram",
+            "fore_name": "Donald K",
+            "initials": "DK",
+            "affiliation": "Pennington Biomedical Research Center, Louisiana State University, Baton Rouge, LA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Richard Weindruch",
+            "last_name": "Weindruch",
+            "fore_name": "Richard",
+            "initials": "R",
+            "affiliation": "University of Wisconsin, Madison, WI, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Mark P Mattson",
+            "last_name": "Mattson",
+            "fore_name": "Mark P",
+            "initials": "MP",
+            "affiliation": "Department of Neuroscience, Johns Hopkins University School of Medicine, Baltimore, MD, USA. mmattso2@jhmi.edu.",
+            "orcid": "0009-0000-5542-5565"
+          },
+          {
+            "display_name": "Evandro F Fang",
+            "last_name": "Fang",
+            "fore_name": "Evandro F",
+            "initials": "EF",
+            "affiliation": "Department of Clinical Molecular Biology, University of Oslo and Akershus University Hospital, Lørenskog, Norway. e.f.fang@medisin.uio.no.",
+            "orcid": "0000-0003-0355-7202"
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "03",
+            "day": "06"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2025",
+            "month": "8",
+            "day": "12",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "2",
+            "day": "9",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "3",
+            "day": "21",
+            "hour": "6",
+            "minute": "30"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "3",
+            "day": "7",
+            "hour": "1",
+            "minute": "38"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "3",
+            "day": "6",
+            "hour": "23",
+            "minute": "24"
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41792328/",
+      "doi_url": "https://doi.org/10.1038/s43587-026-01091-5"
+    },
+    {
+      "pmid": "41297544",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 9,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "41297544",
+        "title": "A metabolic atlas of mouse aging.",
+        "abstract": "Humans are living longer and experiencing more age-related diseases, many of which involve metabolic dysregulation, but how metabolism changes in multiple organs during aging is not known. Answering this could reveal new mechanisms of aging and therapeutics. Here, we profile metabolic changes in 12 organs in male and female mice at 5 different ages. We also develop organ-specific metabolic aging clocks that identify metabolic drivers of aging, including alpha-ketoglutarate, previously shown to extend lifespan in mice. We also use the clocks to uncover that carglumic acid is a potential driver of aging and show that it is synthesized by human cells. Finally, we validate that hydroxyproline decreases with age in the human pancreas, emphasizing that our approach reveals insights across species. This study reveals fundamental insights into the aging process and identifies new therapeutic targets to maintain organ health.",
+        "journal": "Cell metabolism",
+        "publication_year": 2026,
+        "publication_month": "Feb",
+        "publication_day": 3,
+        "medline_date": null,
+        "doi": "10.1016/j.cmet.2025.10.016",
+        "pmcid": null,
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Steven E Pilley",
+            "last_name": "Pilley",
+            "fore_name": "Steven E",
+            "initials": "SE",
+            "affiliation": "Department of Immunology and Immune Therapeutics, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Dominik Awad",
+            "last_name": "Awad",
+            "fore_name": "Dominik",
+            "initials": "D",
+            "affiliation": "Department of Molecular and Integrative Physiology, University of Michigan, Ann Arbor, MI, USA; Rogel Cancer Center, University of Michigan, Ann Arbor, MI, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Djakim Latumalea",
+            "last_name": "Latumalea",
+            "fore_name": "Djakim",
+            "initials": "D",
+            "affiliation": "Department of Biochemistry, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore; Healthy Longevity Translational Research Programme, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore.",
+            "orcid": null
+          },
+          {
+            "display_name": "Connie New",
+            "last_name": "New",
+            "fore_name": "Connie",
+            "initials": "C",
+            "affiliation": "Department of Biology, Massachusetts Institute of Technology, Cambridge, MA, USA; Department of Biological Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Edgar Esparza",
+            "last_name": "Esparza",
+            "fore_name": "Edgar",
+            "initials": "E",
+            "affiliation": "Department of Immunology and Immune Therapeutics, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Shuo Wang",
+            "last_name": "Wang",
+            "fore_name": "Shuo",
+            "initials": "S",
+            "affiliation": "Department of Immunology and Immune Therapeutics, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA; Norris Comprehensive Cancer Center, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Xuanyi Shi",
+            "last_name": "Shi",
+            "fore_name": "Xuanyi",
+            "initials": "X",
+            "affiliation": "Department of Immunology and Immune Therapeutics, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Li Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Li",
+            "initials": "L",
+            "affiliation": "Department of Molecular and Integrative Physiology, University of Michigan, Ann Arbor, MI, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Maximilian Unfried",
+            "last_name": "Unfried",
+            "fore_name": "Maximilian",
+            "initials": "M",
+            "affiliation": "Department of Biochemistry, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore; Healthy Longevity Translational Research Programme, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore.",
+            "orcid": null
+          },
+          {
+            "display_name": "Jasinda H Lee",
+            "last_name": "Lee",
+            "fore_name": "Jasinda H",
+            "initials": "JH",
+            "affiliation": "Healthy Longevity Translational Research Programme, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore.",
+            "orcid": null
+          },
+          {
+            "display_name": "Ernst Schmid",
+            "last_name": "Schmid",
+            "fore_name": "Ernst",
+            "initials": "E",
+            "affiliation": "Department of Biological Chemistry & Molecular Pharmacology, Blavatnik Institute, Harvard Medical School, Boston, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Ipsita Mohanty",
+            "last_name": "Mohanty",
+            "fore_name": "Ipsita",
+            "initials": "I",
+            "affiliation": "Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, La Jolla, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Jenna L E Blum",
+            "last_name": "Blum",
+            "fore_name": "Jenna L E",
+            "initials": "JLE",
+            "affiliation": "Department of Medicine, Division of Pulmonary and Critical Care Medicine, Feinberg School of Medicine, Northwestern University, Chicago, IL, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Shivaanishaa Raventhiran",
+            "last_name": "Raventhiran",
+            "fore_name": "Shivaanishaa",
+            "initials": "S",
+            "affiliation": "Healthy Longevity Translational Research Programme, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore.",
+            "orcid": null
+          },
+          {
+            "display_name": "Esther Wong",
+            "last_name": "Wong",
+            "fore_name": "Esther",
+            "initials": "E",
+            "affiliation": "Healthy Longevity Translational Research Programme, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore.",
+            "orcid": null
+          },
+          {
+            "display_name": "Preeti R Iyengar",
+            "last_name": "Iyengar",
+            "fore_name": "Preeti R",
+            "initials": "PR",
+            "affiliation": "Department of Immunology and Immune Therapeutics, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Racheal Mulondo",
+            "last_name": "Mulondo",
+            "fore_name": "Racheal",
+            "initials": "R",
+            "affiliation": "Department of Immunology and Immune Therapeutics, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Sriraksha Bharadwaj Kashyap",
+            "last_name": "Kashyap",
+            "fore_name": "Sriraksha Bharadwaj",
+            "initials": "SB",
+            "affiliation": "Department of Immunology and Immune Therapeutics, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Darius Moaddeli",
+            "last_name": "Moaddeli",
+            "fore_name": "Darius",
+            "initials": "D",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, US.",
+            "orcid": null
+          },
+          {
+            "display_name": "Peter Sajjakulnukit",
+            "last_name": "Sajjakulnukit",
+            "fore_name": "Peter",
+            "initials": "P",
+            "affiliation": "Department of Molecular and Integrative Physiology, University of Michigan, Ann Arbor, MI, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Damien Sutton",
+            "last_name": "Sutton",
+            "fore_name": "Damien",
+            "initials": "D",
+            "affiliation": "Department of Molecular and Integrative Physiology, University of Michigan, Ann Arbor, MI, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Harrison K A Wong",
+            "last_name": "Wong",
+            "fore_name": "Harrison K A",
+            "initials": "HKA",
+            "affiliation": "Department of Molecular and Integrative Physiology, University of Michigan, Ann Arbor, MI, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Yaqi Gao",
+            "last_name": "Gao",
+            "fore_name": "Yaqi",
+            "initials": "Y",
+            "affiliation": "Department of Cardiology, Smidt Heart Institute, Cedars-Sinai Medical Center, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "George Wang",
+            "last_name": "Wang",
+            "fore_name": "George",
+            "initials": "G",
+            "affiliation": "Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Aeowynn J Coakley",
+            "last_name": "Coakley",
+            "fore_name": "Aeowynn J",
+            "initials": "AJ",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, US.",
+            "orcid": null
+          },
+          {
+            "display_name": "Gilberto Garcia",
+            "last_name": "Garcia",
+            "fore_name": "Gilberto",
+            "initials": "G",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, US.",
+            "orcid": null
+          },
+          {
+            "display_name": "Ryo Higuchi-Sanabria",
+            "last_name": "Higuchi-Sanabria",
+            "fore_name": "Ryo",
+            "initials": "R",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, US.",
+            "orcid": null
+          },
+          {
+            "display_name": "Anja Karlstaedt",
+            "last_name": "Karlstaedt",
+            "fore_name": "Anja",
+            "initials": "A",
+            "affiliation": "Department of Cardiology, Smidt Heart Institute, Cedars-Sinai Medical Center, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Timothy L Frankel",
+            "last_name": "Frankel",
+            "fore_name": "Timothy L",
+            "initials": "TL",
+            "affiliation": "Rogel Cancer Center, University of Michigan, Ann Arbor, MI, USA; Department of Surgery, University of Michigan, Ann Arbor, MI, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Marina Pasca di Magliano",
+            "last_name": "Pasca di Magliano",
+            "fore_name": "Marina",
+            "initials": "M",
+            "affiliation": "Rogel Cancer Center, University of Michigan, Ann Arbor, MI, USA; Department of Surgery, University of Michigan, Ann Arbor, MI, USA; Department of Cell and Developmental Biology, University of Michigan, Ann Arbor, MI, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Whitaker Cohn",
+            "last_name": "Cohn",
+            "fore_name": "Whitaker",
+            "initials": "W",
+            "affiliation": "Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Sophia Liu",
+            "last_name": "Liu",
+            "fore_name": "Sophia",
+            "initials": "S",
+            "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA, USA; Ragon Institute of MGH, MIT and Harvard, Cambridge, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Bingfei Yu",
+            "last_name": "Yu",
+            "fore_name": "Bingfei",
+            "initials": "B",
+            "affiliation": "Department of Immunology and Immune Therapeutics, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA; Norris Comprehensive Cancer Center, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA; Alfred E. Mann School of Pharmacy and Pharmaceutical Sciences, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Pieter C Dorrestein",
+            "last_name": "Dorrestein",
+            "fore_name": "Pieter C",
+            "initials": "PC",
+            "affiliation": "Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, La Jolla, CA, USA; Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, La Jolla, CA, USA; Department of Pharmacology, University of California, San Diego, La Jolla, CA 92093, USA; Center for Microbiome Innovation, University of California, San Diego, La Jolla, CA 92093, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Ernest Fraenkel",
+            "last_name": "Fraenkel",
+            "fore_name": "Ernest",
+            "initials": "E",
+            "affiliation": "Department of Biological Engineering, Massachusetts Institute of Technology, Cambridge, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Shawn M Davidson",
+            "last_name": "Davidson",
+            "fore_name": "Shawn M",
+            "initials": "SM",
+            "affiliation": "Department of Medicine, Division of Pulmonary and Critical Care Medicine, Feinberg School of Medicine, Northwestern University, Chicago, IL, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "William B Tu",
+            "last_name": "Tu",
+            "fore_name": "William B",
+            "initials": "WB",
+            "affiliation": "Department of Biological Chemistry, University of California, Los Angeles, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Brian K Kennedy",
+            "last_name": "Kennedy",
+            "fore_name": "Brian K",
+            "initials": "BK",
+            "affiliation": "Department of Biochemistry, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore; Healthy Longevity Translational Research Programme, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore; Centre for Healthy Longevity, National University Health System, Singapore, Singapore; Department of Physiology, Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore.",
+            "orcid": null
+          },
+          {
+            "display_name": "Costas A Lyssiotis",
+            "last_name": "Lyssiotis",
+            "fore_name": "Costas A",
+            "initials": "CA",
+            "affiliation": "Department of Molecular and Integrative Physiology, University of Michigan, Ann Arbor, MI, USA; Rogel Cancer Center, University of Michigan, Ann Arbor, MI, USA; Department of Internal Medicine, University of Michigan, Ann Arbor, MI, USA. Electronic address: clyssiot@umich.edu.",
+            "orcid": null
+          },
+          {
+            "display_name": "Peter J Mullen",
+            "last_name": "Mullen",
+            "fore_name": "Peter J",
+            "initials": "PJ",
+            "affiliation": "Department of Immunology and Immune Therapeutics, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA; Norris Comprehensive Cancer Center, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA; Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, US. Electronic address: petermul@usc.edu.",
+            "orcid": null
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2025",
+            "month": "11",
+            "day": "25"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2024",
+            "month": "7",
+            "day": "1",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "revised",
+            "year": "2025",
+            "month": "8",
+            "day": "21",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2025",
+            "month": "10",
+            "day": "29",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "2",
+            "day": "5",
+            "hour": "0",
+            "minute": "30"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2025",
+            "month": "11",
+            "day": "27",
+            "hour": "0",
+            "minute": "27"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2025",
+            "month": "11",
+            "day": "26",
+            "hour": "18",
+            "minute": "41"
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41297544/",
+      "doi_url": "https://doi.org/10.1016/j.cmet.2025.10.016"
+    },
+    {
+      "pmid": "40768061",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 10,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "40768061",
+        "title": "EnsembleAge: enhancing epigenetic age assessment with a multi-clock framework.",
+        "abstract": "Several widely used epigenetic clocks have been developed for mice and other species, but a persistent challenge remains: different mouse clocks often yield inconsistent results. To address this limitation in robustness, we present EnsembleAge, a suite of ensemble-based epigenetic clocks. Leveraging data from over 200 perturbation experiments across multiple tissues, EnsembleAge integrates predictions from multiple penalized models. Empirical evaluations demonstrate that EnsembleAge outperforms existing clocks in detecting both pro-aging and rejuvenating interventions. Furthermore, we introduce EnsembleAge HumanMouse, an extension that enables cross-species analyses, facilitating translational research between mouse models and human studies. Together, these advances underscore the potential of EnsembleAge as a robust tool for identifying and validating interventions that modulate biological aging.",
+        "journal": "GeroScience",
+        "publication_year": 2026,
+        "publication_month": "Apr",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1007/s11357-025-01808-1",
+        "pmcid": "PMC12972178",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "authors": [
+          {
+            "display_name": "Amin Haghani",
+            "last_name": "Haghani",
+            "fore_name": "Amin",
+            "initials": "A",
+            "affiliation": "Department of Human Genetics, David Geffen School of Medicine, University of California Los Angeles, Los Angeles, CA, USA. ahaghani@altoslabs.com.",
+            "orcid": "0000-0002-6052-8793"
+          },
+          {
+            "display_name": "Ake T Lu",
+            "last_name": "Lu",
+            "fore_name": "Ake T",
+            "initials": "AT",
+            "affiliation": "Department of Human Genetics, David Geffen School of Medicine, University of California Los Angeles, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Qi Yan",
+            "last_name": "Yan",
+            "fore_name": "Qi",
+            "initials": "Q",
+            "affiliation": "Altos Labs, San Diego, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Juan Carlos Izpisua Belmonte",
+            "last_name": "Belmonte",
+            "fore_name": "Juan Carlos Izpisua",
+            "initials": "JCI",
+            "affiliation": "Altos Labs, San Diego, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Pradeep Reddy",
+            "last_name": "Reddy",
+            "fore_name": "Pradeep",
+            "initials": "P",
+            "affiliation": "Altos Labs, San Diego, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Victor Cheng",
+            "last_name": "Cheng",
+            "fore_name": "Victor",
+            "initials": "V",
+            "affiliation": "Department of Human Genetics, David Geffen School of Medicine, University of California Los Angeles, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "X William Yang",
+            "last_name": "Yang",
+            "fore_name": "X William",
+            "initials": "XW",
+            "affiliation": "Center for Neurobehavioral Genetics, Semel Institute for Neuroscience and Human Behavior, University of California Los Angeles, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Nan Wang",
+            "last_name": "Wang",
+            "fore_name": "Nan",
+            "initials": "N",
+            "affiliation": "Center for Neurobehavioral Genetics, Semel Institute for Neuroscience and Human Behavior, University of California Los Angeles, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Khyobeni Mozhui",
+            "last_name": "Mozhui",
+            "fore_name": "Khyobeni",
+            "initials": "K",
+            "affiliation": "Department of Preventive Medicine, College of Medicine, University of Tennessee Health Science Center, Memphis, TN, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Kevin Murach",
+            "last_name": "Murach",
+            "fore_name": "Kevin",
+            "initials": "K",
+            "affiliation": "Exercise Science Research Center, Department of Health, Human Performance, and Recreation, University of Arkansas, Fayetteville, AR, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Alejandro Ocampo",
+            "last_name": "Ocampo",
+            "fore_name": "Alejandro",
+            "initials": "A",
+            "affiliation": "Department of Biomedical Sciences, Faculty of Biology and Medicine, University of Lausanne, Lausanne, Switzerland.",
+            "orcid": null
+          },
+          {
+            "display_name": "Robert W Williams",
+            "last_name": "Williams",
+            "fore_name": "Robert W",
+            "initials": "RW",
+            "affiliation": "Department of Genetics, Genomics and Informatics, University of Tennessee Health Science Center, College of Medicine, Memphis, TN, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Mathias Jucker",
+            "last_name": "Jucker",
+            "fore_name": "Mathias",
+            "initials": "M",
+            "affiliation": "Hertie Institute for Clinical Brain Research, University of Tübingen, Tübingen, Germany.",
+            "orcid": null
+          },
+          {
+            "display_name": "Carina Bergmann",
+            "last_name": "Bergmann",
+            "fore_name": "Carina",
+            "initials": "C",
+            "affiliation": "Hertie Institute for Clinical Brain Research, University of Tübingen, Tübingen, Germany.",
+            "orcid": null
+          },
+          {
+            "display_name": "Jesse R Poganik",
+            "last_name": "Poganik",
+            "fore_name": "Jesse R",
+            "initials": "JR",
+            "affiliation": "Division of Genetics, Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Bohan Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Bohan",
+            "initials": "B",
+            "affiliation": "Division of Genetics, Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Vadim N Gladyshev",
+            "last_name": "Gladyshev",
+            "fore_name": "Vadim N",
+            "initials": "VN",
+            "affiliation": "Division of Genetics, Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Steve Horvath",
+            "last_name": "Horvath",
+            "fore_name": "Steve",
+            "initials": "S",
+            "affiliation": "Department of Human Genetics, David Geffen School of Medicine, University of California Los Angeles, Los Angeles, CA, USA.",
+            "orcid": null
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2025",
+            "month": "08",
+            "day": "06"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2025",
+            "month": "6",
+            "day": "17",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2025",
+            "month": "7",
+            "day": "14",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "3",
+            "day": "9",
+            "hour": "19",
+            "minute": "0"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2025",
+            "month": "8",
+            "day": "6",
+            "hour": "12",
+            "minute": "28"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2025",
+            "month": "8",
+            "day": "6",
+            "hour": "11",
+            "minute": "20"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2025",
+            "month": "8",
+            "day": "6",
+            "hour": null,
+            "minute": null
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40768061/",
+      "doi_url": "https://doi.org/10.1007/s11357-025-01808-1"
+    },
+    {
+      "pmid": "43026299",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 11,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "43026299",
+        "title": "The aging human brain exhibits reduced hemodynamic and cerebrospinal fluid flow waves during sleep.",
+        "abstract": "Aging reduces the quality and quantity of sleep, and sleep disruption is predictive of neurodegeneration and cognitive decline. Sleep loss could affect brain health through disruption of cerebrospinal fluid (CSF) circulation, which is important for brain homeostasis. In young adults, large CSF flow waves appear during non-rapid eye movement sleep; however, whether sleep-dependent brain fluid physiology changes in aging is not known. Here we imaged large-scale CSF flow and hemodynamics in young (18-39 years) and older (60-84 years) adults during nighttime sleep. Sleep-dependent CSF flow was reduced in older adults, and was linked to reduced EEG slow wave power, decreased global hemodynamic oscillations and gray matter atrophy. Using sensory and vasoactive stimuli to drive CSF flow, we found that both neural and cerebrovascular changes contributed to this disruption. These results demonstrate reduced CSF flow during sleep in human aging, before disease onset, and identify parallel neural and hemodynamic mechanisms contributing to this decline.",
+        "journal": "Nature aging",
+        "publication_year": 2026,
+        "publication_month": "Dec",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1038/s43587-026-01270-4",
+        "pmcid": "PMC13862525",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Sydney M Bailes",
+            "last_name": "Bailes",
+            "fore_name": "Sydney M",
+            "initials": "SM",
+            "affiliation": "Department of Electrical Engineering and Computer Science, Massachusetts Institute of Technology, Cambridge, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Stephanie D Williams",
+            "last_name": "Williams",
+            "fore_name": "Stephanie D",
+            "initials": "SD",
+            "affiliation": "Department of Electrical Engineering and Computer Science, Massachusetts Institute of Technology, Cambridge, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Baarbod Ashenagar",
+            "last_name": "Ashenagar",
+            "fore_name": "Baarbod",
+            "initials": "B",
+            "affiliation": "Department of Electrical Engineering and Computer Science, Massachusetts Institute of Technology, Cambridge, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Trang L D Pham",
+            "last_name": "Pham",
+            "fore_name": "Trang L D",
+            "initials": "TLD",
+            "affiliation": "Department of Brain and Cognitive Sciences, Massachusetts Institute of Technology, Cambridge, MA, USA.",
+            "orcid": "0000-0003-0552-4914"
+          },
+          {
+            "display_name": "Zenia Valdiviezo",
+            "last_name": "Valdiviezo",
+            "fore_name": "Zenia",
+            "initials": "Z",
+            "affiliation": "Department of Biomedical Engineering, Boston University, Boston, MA, USA.",
+            "orcid": "0000-0002-7295-5485"
+          },
+          {
+            "display_name": "Joseph Licata",
+            "last_name": "Licata",
+            "fore_name": "Joseph",
+            "initials": "J",
+            "affiliation": "Department of Biomedical Engineering, Boston University, Boston, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Massinissa Y Bosli",
+            "last_name": "Bosli",
+            "fore_name": "Massinissa Y",
+            "initials": "MY",
+            "affiliation": "Department of Biomedical Engineering, Boston University, Boston, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Brandon J Dormes",
+            "last_name": "Dormes",
+            "fore_name": "Brandon J",
+            "initials": "BJ",
+            "affiliation": "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Hannah J Yun",
+            "last_name": "Yun",
+            "fore_name": "Hannah J",
+            "initials": "HJ",
+            "affiliation": "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Dabriel Zimmerman",
+            "last_name": "Zimmerman",
+            "fore_name": "Dabriel",
+            "initials": "D",
+            "affiliation": "Department of Biomedical Engineering, Boston University, Boston, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Alejandra Hernandez Moyers",
+            "last_name": "Hernandez Moyers",
+            "fore_name": "Alejandra",
+            "initials": "A",
+            "affiliation": "Research Laboratory of Electronics, Massachusetts Institute of Technology, Cambridge, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "David H Salat",
+            "last_name": "Salat",
+            "fore_name": "David H",
+            "initials": "DH",
+            "affiliation": "Athinoula A. Martinos Center for Biomedical Imaging, Department of Radiology, Massachusetts General Hospital, Boston, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Laura D Lewis",
+            "last_name": "Lewis",
+            "fore_name": "Laura D",
+            "initials": "LD",
+            "affiliation": "Department of Electrical Engineering and Computer Science, Massachusetts Institute of Technology, Cambridge, MA, USA. ldlewis@mit.edu.",
+            "orcid": "0000-0002-4003-0277"
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "11",
+            "day": "13"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2025",
+            "month": "5",
+            "day": "21",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "10",
+            "day": "15",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "12",
+            "day": "14",
+            "hour": "17",
+            "minute": "33"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "11",
+            "day": "14",
+            "hour": "5",
+            "minute": "32"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "11",
+            "day": "13",
+            "hour": "23",
+            "minute": "16"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2026",
+            "month": "11",
+            "day": "13",
+            "hour": null,
+            "minute": null
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43026299/",
+      "doi_url": "https://doi.org/10.1038/s43587-026-01270-4"
+    },
+    {
+      "pmid": "41299092",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 12,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "41299092",
+        "title": "Organ-specific proteomic aging clocks predict disease and longevity across diverse populations.",
+        "abstract": "Aging and age-related diseases share convergent pathways at the proteome level. Here, using plasma proteomics and machine learning, we developed organismal and ten organ-specific aging clocks in the UK Biobank (n = 43,616) and validated their high accuracy in cohorts from China (n = 3,977) and the USA (n = 800; cross-cohort r = 0.98 and 0.93). Accelerated organ aging predicted disease onset, progression and mortality beyond clinical and genetic risk factors, with brain aging being most strongly linked to mortality. Organ aging reflected both genetic and environmental determinants: brain aging was associated with lifestyle, the GABBR1 and ECM1 genes, and brain structure. Distinct organ-specific pathogenic pathways were identified, with the brain and artery clocks linking synaptic loss, vascular dysfunction and glial activation to cognitive decline and dementia. The brain aging clock further stratified Alzheimer's disease risk across APOE haplotypes, and a super-youthful brain appears to confer resilience to APOE4. Together, proteomic organ aging clocks provide a biologically interpretable framework for tracking aging and disease risk across diverse populations.",
+        "journal": "Nature aging",
+        "publication_year": 2026,
+        "publication_month": "Jan",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1038/s43587-025-01016-8",
+        "pmcid": "PMC12823432",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Yunhe Wang",
+            "last_name": "Wang",
+            "fore_name": "Yunhe",
+            "initials": "Y",
+            "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK. yunhe.wang@channing.harvard.edu.",
+            "orcid": "0000-0002-0923-1441"
+          },
+          {
+            "display_name": "Sihao Xiao",
+            "last_name": "Xiao",
+            "fore_name": "Sihao",
+            "initials": "S",
+            "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK.",
+            "orcid": "0000-0003-1952-6494"
+          },
+          {
+            "display_name": "Bowen Liu",
+            "last_name": "Liu",
+            "fore_name": "Bowen",
+            "initials": "B",
+            "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK.",
+            "orcid": null
+          },
+          {
+            "display_name": "Rongtao Jiang",
+            "last_name": "Jiang",
+            "fore_name": "Rongtao",
+            "initials": "R",
+            "affiliation": "State Key Laboratory of Cognitive Neuroscience and Learning, Beijing Normal University, Beijing, China.",
+            "orcid": "0000-0003-4657-0079"
+          },
+          {
+            "display_name": "Yuxi Liu",
+            "last_name": "Liu",
+            "fore_name": "Yuxi",
+            "initials": "Y",
+            "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA, USA.",
+            "orcid": "0000-0003-2484-151X"
+          },
+          {
+            "display_name": "Yian Hang",
+            "last_name": "Hang",
+            "fore_name": "Yian",
+            "initials": "Y",
+            "affiliation": "Department of Biology, University of Oxford, Oxford, UK.",
+            "orcid": null
+          },
+          {
+            "display_name": "Li Chen",
+            "last_name": "Chen",
+            "fore_name": "Li",
+            "initials": "L",
+            "affiliation": "School of Public Health, Peking University, Beijing, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Runsen Chen",
+            "last_name": "Chen",
+            "fore_name": "Runsen",
+            "initials": "R",
+            "affiliation": "Vanke School of Public Health and Institute for Healthy China, Tsinghua University, Beijing, China.",
+            "orcid": "0000-0003-3398-5750"
+          },
+          {
+            "display_name": "Michael V Vitiello",
+            "last_name": "Vitiello",
+            "fore_name": "Michael V",
+            "initials": "MV",
+            "affiliation": "Department of Psychiatry and Behavioral Sciences, University of Washington School of Medicine, Seattle, WA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Derrick Bennett",
+            "last_name": "Bennett",
+            "fore_name": "Derrick",
+            "initials": "D",
+            "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK.",
+            "orcid": null
+          },
+          {
+            "display_name": "Baihan Wang",
+            "last_name": "Wang",
+            "fore_name": "Baihan",
+            "initials": "B",
+            "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK.",
+            "orcid": null
+          },
+          {
+            "display_name": "Jun Lv",
+            "last_name": "Lv",
+            "fore_name": "Jun",
+            "initials": "J",
+            "affiliation": "School of Public Health, Peking University, Beijing, China.",
+            "orcid": "0000-0001-7916-3870"
+          },
+          {
+            "display_name": "Canqing Yu",
+            "last_name": "Yu",
+            "fore_name": "Canqing",
+            "initials": "C",
+            "affiliation": "School of Public Health, Peking University, Beijing, China.",
+            "orcid": "0000-0002-0019-0014"
+          },
+          {
+            "display_name": "Danielle E Haslam",
+            "last_name": "Haslam",
+            "fore_name": "Danielle E",
+            "initials": "DE",
+            "affiliation": "Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital and Harvard Medical School, Boston, MA, USA.",
+            "orcid": "0000-0003-0144-3287"
+          },
+          {
+            "display_name": "Qianyan Zheng",
+            "last_name": "Zheng",
+            "fore_name": "Qianyan",
+            "initials": "Q",
+            "affiliation": "Department of Nutrition, Harvard T.H. Chan School of Public Health, Boston, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Robert E Gerszten",
+            "last_name": "Gerszten",
+            "fore_name": "Robert E",
+            "initials": "RE",
+            "affiliation": "Division of Cardiovascular Medicine, Beth Israel Deaconess Medical Center, Boston, MA, USA.",
+            "orcid": "0000-0002-6767-7687"
+          },
+          {
+            "display_name": "Yanping Bao",
+            "last_name": "Bao",
+            "fore_name": "Yanping",
+            "initials": "Y",
+            "affiliation": "School of Public Health, Peking University, Beijing, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Jie Shi",
+            "last_name": "Shi",
+            "fore_name": "Jie",
+            "initials": "J",
+            "affiliation": "National Institute on Drug Dependence, Peking University, Beijing, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Junqing Xie",
+            "last_name": "Xie",
+            "fore_name": "Junqing",
+            "initials": "J",
+            "affiliation": "Centre for Statistics in Medicine and NIHR Biomedical Research Centre Oxford, NDORMS, University of Oxford, Oxford, UK.",
+            "orcid": "0000-0002-0040-0042"
+          },
+          {
+            "display_name": "Lin Lu",
+            "last_name": "Lu",
+            "fore_name": "Lin",
+            "initials": "L",
+            "affiliation": "National Institute on Drug Dependence, Peking University, Beijing, China.",
+            "orcid": "0000-0003-0742-9072"
+          },
+          {
+            "display_name": "Liming Li",
+            "last_name": "Li",
+            "fore_name": "Liming",
+            "initials": "L",
+            "affiliation": "School of Public Health, Peking University, Beijing, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Cornelia M van Duijn",
+            "last_name": "van Duijn",
+            "fore_name": "Cornelia M",
+            "initials": "CM",
+            "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK.",
+            "orcid": "0000-0002-2374-9204"
+          },
+          {
+            "display_name": "Dong D Wang",
+            "last_name": "Wang",
+            "fore_name": "Dong D",
+            "initials": "DD",
+            "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA, USA.",
+            "orcid": "0000-0002-0897-3048"
+          },
+          {
+            "display_name": "Zhengming Chen",
+            "last_name": "Chen",
+            "fore_name": "Zhengming",
+            "initials": "Z",
+            "affiliation": "Nuffield Department of Population Health, University of Oxford, Oxford, UK.",
+            "orcid": "0000-0001-6423-105X"
+          },
+          {
+            "display_name": "Andrew T Chan",
+            "last_name": "Chan",
+            "fore_name": "Andrew T",
+            "initials": "AT",
+            "affiliation": "Channing Division of Network Medicine, Department of Medicine, Brigham and Women's Hospital and Harvard Medical School, Boston, MA, USA.",
+            "orcid": null
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2025",
+            "month": "11",
+            "day": "26"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2024",
+            "month": "8",
+            "day": "20",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2025",
+            "month": "10",
+            "day": "15",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "1",
+            "day": "22",
+            "hour": "7",
+            "minute": "43"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2025",
+            "month": "11",
+            "day": "27",
+            "hour": "0",
+            "minute": "27"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2025",
+            "month": "11",
+            "day": "26",
+            "hour": "23",
+            "minute": "57"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2025",
+            "month": "11",
+            "day": "26",
+            "hour": null,
+            "minute": null
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41299092/",
+      "doi_url": "https://doi.org/10.1038/s43587-025-01016-8"
+    },
+    {
+      "pmid": "42686906",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 13,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "42686906",
+        "title": "Late-life semaglutide treatment slows ageing and extends lifespan in female mice.",
+        "abstract": "Pharmacological glucagon-like peptide-1 receptor (GLP-1R) activation reduces food intake and is an effective therapy for type 2 diabetes and obesity1. The use of GLP-1 medicines has revealed pleiotropic beneficial effects beyond glucose and weight control2-5, but little is known about the underlying basis of the pleiotropic effects. Here, treatment of 20-month-old female C57BL/6 mice with the GLP-1R agonist semaglutide for 3 months improved physiological function, attenuated hallmarks of ageing and modulated nutrient sensors and conserved genetic regulators of ageing. Continued treatment extended mouse lifespan. These effects parallel key features of calorie restriction, a dietary intervention that slows ageing, extends lifespan and alleviates a wide spectrum of ageing-associated diseases6. In a longitudinal study in direct comparison to matched calorie restriction, semaglutide treatment preserved baseline function and recapitulated many functional benefits of calorie restriction by attenuating age-associated decline, while also producing improvements above baseline and more favourable trajectories than calorie restriction in exploratory drive, spatial memory and glucose control. Together, these findings demonstrate that GLP-1R activation initiated late in life slows ageing and extends lifespan in female mice, supporting its function as a calorie restriction mimetic and providing a mechanistic framework that may help to explain its broad beneficial effects while revealing effects beyond those attributable to reduced calorie intake.",
+        "journal": "Nature",
+        "publication_year": 2026,
+        "publication_month": "Sep",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1038/s41586-026-10940-7",
+        "pmcid": "PMC13558073",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Yufan Feng",
+            "last_name": "Feng",
+            "fore_name": "Yufan",
+            "initials": "Y",
+            "affiliation": "Department of Metabolic Biology and Nutrition, University of California, Berkeley, CA, USA.",
+            "orcid": "0009-0009-5980-965X"
+          },
+          {
+            "display_name": "Marine Barthez",
+            "last_name": "Barthez",
+            "fore_name": "Marine",
+            "initials": "M",
+            "affiliation": "Department of Metabolic Biology and Nutrition, University of California, Berkeley, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Yifei Wang",
+            "last_name": "Wang",
+            "fore_name": "Yifei",
+            "initials": "Y",
+            "affiliation": "Department of Metabolic Biology and Nutrition, University of California, Berkeley, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Yibing Chen",
+            "last_name": "Chen",
+            "fore_name": "Yibing",
+            "initials": "Y",
+            "affiliation": "Department of Metabolic Biology and Nutrition, University of California, Berkeley, CA, USA.",
+            "orcid": "0009-0001-6848-2654"
+          },
+          {
+            "display_name": "Huixian Qiu",
+            "last_name": "Qiu",
+            "fore_name": "Huixian",
+            "initials": "H",
+            "affiliation": "Department of Metabolic Biology and Nutrition, University of California, Berkeley, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Chih-Ling Wang",
+            "last_name": "Wang",
+            "fore_name": "Chih-Ling",
+            "initials": "CL",
+            "affiliation": "Department of Metabolic Biology and Nutrition, University of California, Berkeley, CA, USA.",
+            "orcid": "0000-0002-0836-5026"
+          },
+          {
+            "display_name": "Kartoosh Heydari",
+            "last_name": "Heydari",
+            "fore_name": "Kartoosh",
+            "initials": "K",
+            "affiliation": "Cancer Research Laboratory, University of California, Berkeley, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Melaine Delcroix",
+            "last_name": "Delcroix",
+            "fore_name": "Melaine",
+            "initials": "M",
+            "affiliation": "Cancer Research Laboratory, University of California, Berkeley, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Lene Juel Rasmussen",
+            "last_name": "Rasmussen",
+            "fore_name": "Lene Juel",
+            "initials": "LJ",
+            "affiliation": "Department of Cellular and Molecular Medicine, University of Copenhagen, Copenhagen, Denmark.",
+            "orcid": "0000-0001-6864-963X"
+          },
+          {
+            "display_name": "Vilhelm A Bohr",
+            "last_name": "Bohr",
+            "fore_name": "Vilhelm A",
+            "initials": "VA",
+            "affiliation": "Section on DNA Repair, National Institute on Aging, Baltimore, MD, USA.",
+            "orcid": "0000-0003-4823-6429"
+          },
+          {
+            "display_name": "Danica Chen",
+            "last_name": "Chen",
+            "fore_name": "Danica",
+            "initials": "D",
+            "affiliation": "Department of Metabolic Biology and Nutrition, University of California, Berkeley, CA, USA. danicac@berkeley.edu.",
+            "orcid": "0000-0001-9169-4973"
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "09",
+            "day": "02"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2025",
+            "month": "8",
+            "day": "2",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "7",
+            "day": "23",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "9",
+            "day": "10",
+            "hour": "5",
+            "minute": "37"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "9",
+            "day": "3",
+            "hour": "5",
+            "minute": "37"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "9",
+            "day": "3",
+            "hour": "0",
+            "minute": "49"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2026",
+            "month": "9",
+            "day": "2",
+            "hour": null,
+            "minute": null
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42686906/",
+      "doi_url": "https://doi.org/10.1038/s41586-026-10940-7"
+    },
+    {
+      "pmid": "41931604",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 14,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "41931604",
+        "title": "The longevity effects of reduced IGF-1 signaling depend on the stability of the mitochondrial genome.",
+        "abstract": "Suppression of insulin-like growth factor-1 (IGF-1) signaling extends mammalian life span and protects against a range of age-related diseases. Unexpectedly, we found that reduced IGF-1 signaling fails to extend the life span of mitochondrial mutator mice. Most of the longevity pathways that are normally initiated by IGF-1 suppression were either blocked or blunted in the mutator mice. These observations suggest that the prolongevity effects of IGF-1 suppression critically depend on the integrity of the mitochondrial genome, revealing an unexpected hierarchy in the pathways that control mammalian aging. Together, these findings deepen our understanding of the interactions between the hallmarks of aging and underscore the need for interventions that preserve the integrity of the mitochondrial genome.",
+        "journal": "Science advances",
+        "publication_year": 2026,
+        "publication_month": "Apr",
+        "publication_day": 3,
+        "medline_date": null,
+        "doi": "10.1126/sciadv.aea4279",
+        "pmcid": "PMC13048258",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Sarah J Shemtov",
+            "last_name": "Shemtov",
+            "fore_name": "Sarah J",
+            "initials": "SJ",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": "0000-0002-8176-1105"
+          },
+          {
+            "display_name": "Eric McGann",
+            "last_name": "McGann",
+            "fore_name": "Eric",
+            "initials": "E",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Lucy Carrillo",
+            "last_name": "Carrillo",
+            "fore_name": "Lucy",
+            "initials": "L",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": "0009-0009-6345-5399"
+          },
+          {
+            "display_name": "Sangmin Lee",
+            "last_name": "Lee",
+            "fore_name": "Sangmin",
+            "initials": "S",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": "0000-0003-1905-1644"
+          },
+          {
+            "display_name": "Herbert Anson",
+            "last_name": "Anson",
+            "fore_name": "Herbert",
+            "initials": "H",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Eric Hwang",
+            "last_name": "Hwang",
+            "fore_name": "Eric",
+            "initials": "E",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": "0009-0007-2521-2914"
+          },
+          {
+            "display_name": "Claire S Chung",
+            "last_name": "Chung",
+            "fore_name": "Claire S",
+            "initials": "CS",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": "0009-0005-1425-3775"
+          },
+          {
+            "display_name": "Jaye L Weinert",
+            "last_name": "Weinert",
+            "fore_name": "Jaye L",
+            "initials": "JL",
+            "affiliation": "Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, USA.",
+            "orcid": "0009-0008-3939-9529"
+          },
+          {
+            "display_name": "Maria-Eleni Anagnostou",
+            "last_name": "Anagnostou",
+            "fore_name": "Maria-Eleni",
+            "initials": "ME",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Guan-Ju D Lai",
+            "last_name": "Lai",
+            "fore_name": "Guan-Ju D",
+            "initials": "GD",
+            "affiliation": "Department of Neurobiology and Behavior, Stony Brook University, Stony Brook, NY, USA.",
+            "orcid": "0009-0006-7604-4570"
+          },
+          {
+            "display_name": "Bert M Verheijen",
+            "last_name": "Verheijen",
+            "fore_name": "Bert M",
+            "initials": "BM",
+            "affiliation": "Department of Systems Biology, Harvard Medical School, Boston, MA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Junxiang Wan",
+            "last_name": "Wan",
+            "fore_name": "Junxiang",
+            "initials": "J",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Ivetta Vorobyova",
+            "last_name": "Vorobyova",
+            "fore_name": "Ivetta",
+            "initials": "I",
+            "affiliation": "Molecular Imaging Center, Department of Radiology, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Monica Sanchez-Contreras",
+            "last_name": "Sanchez-Contreras",
+            "fore_name": "Monica",
+            "initials": "M",
+            "affiliation": "Department of Laboratory Medicine and Pathology, University of Washington, Seattle, WA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Cheryl A Conover",
+            "last_name": "Conover",
+            "fore_name": "Cheryl A",
+            "initials": "CA",
+            "affiliation": "Division of Endocrinology, Metabolism and Nutrition, Endocrine Research Unit, Mayo Clinic, Rochester, MN, USA.",
+            "orcid": "0000-0002-4550-6633"
+          },
+          {
+            "display_name": "Max A Thorwald",
+            "last_name": "Thorwald",
+            "fore_name": "Max A",
+            "initials": "MA",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": "0000-0003-0095-5344"
+          },
+          {
+            "display_name": "Pinchas Cohen",
+            "last_name": "Cohen",
+            "fore_name": "Pinchas",
+            "initials": "P",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": "0000-0002-0035-8366"
+          },
+          {
+            "display_name": "Scott R Kennedy",
+            "last_name": "Kennedy",
+            "fore_name": "Scott R",
+            "initials": "SR",
+            "affiliation": "Department of Laboratory Medicine and Pathology, University of Washington, Seattle, WA, USA.",
+            "orcid": "0000-0002-4444-1145"
+          },
+          {
+            "display_name": "Jean-François Gout",
+            "last_name": "Gout",
+            "fore_name": "Jean-François",
+            "initials": "JF",
+            "affiliation": "Department of Biological Sciences, Mississippi State University, Starkville, MS, USA.",
+            "orcid": "0000-0002-4549-5647"
+          },
+          {
+            "display_name": "Suraiya Haroon",
+            "last_name": "Haroon",
+            "fore_name": "Suraiya",
+            "initials": "S",
+            "affiliation": "Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Marc Vermulst",
+            "last_name": "Vermulst",
+            "fore_name": "Marc",
+            "initials": "M",
+            "affiliation": "Leonard Davis School of Gerontology, University of Southern California, Los Angeles, CA, USA.",
+            "orcid": "0000-0003-4909-5496"
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "04",
+            "day": "03"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "4",
+            "day": "3",
+            "hour": "18",
+            "minute": "36"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "4",
+            "day": "3",
+            "hour": "18",
+            "minute": "35"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "4",
+            "day": "3",
+            "hour": "14",
+            "minute": "3"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2026",
+            "month": "4",
+            "day": "3",
+            "hour": null,
+            "minute": null
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41931604/",
+      "doi_url": "https://doi.org/10.1126/sciadv.aea4279"
+    },
+    {
+      "pmid": "43161408",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 15,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "43161408",
+        "title": "Decline of chaperone-mediated autophagy with aging contributes to the pathogenesis of osteoarthritis.",
+        "abstract": "Osteoarthritis (OA) is the most prevalent joint disease in older adults, but its underlying mechanisms have not been fully elucidated. Decreased levels of lysosome-associated membrane protein 2A (LAMP2A), a key component of chaperone-mediated autophagy (CMA), have been reported in OA chondrocytes. Here we assess CMA activity and define the contribution of reduced LAMP2A to chondrocyte aging and OA. We found lower CMA activity in chondrocytes from older donors without OA than in those from young donors. We demonstrated that genetic suppression of Lamp2a expression in mice accelerates cartilage degradation induced by aging or joint instability. Conversely, overexpressing LAMP2A protects human chondrocytes against the inflammatory cytokine interleukin-1β in vitro and reduces OA severity in old mice. Furthermore, treatment with a first-in-class small-molecule activator of CMA confers similar protection in old mice or in OA mice induced by joint instability, supporting pharmacological reactivation of CMA as a viable therapeutic strategy for OA.",
+        "journal": "Nature aging",
+        "publication_year": 2026,
+        "publication_month": "Dec",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1038/s43587-026-01279-9",
+        "pmcid": null,
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Xiurui Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Xiurui",
+            "initials": "X",
+            "affiliation": "Department of Orthopaedic Surgery, University of Pittsburgh School of Medicine, Pittsburgh, PA, USA.",
+            "orcid": "0000-0002-5033-2084"
+          },
+          {
+            "display_name": "Yiqian Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Yiqian",
+            "initials": "Y",
+            "affiliation": "Department of Orthopaedic Surgery, University of Pittsburgh School of Medicine, Pittsburgh, PA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Yuesong Yin",
+            "last_name": "Yin",
+            "fore_name": "Yuesong",
+            "initials": "Y",
+            "affiliation": "Department of Orthopaedic Surgery, University of Pittsburgh School of Medicine, Pittsburgh, PA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Inmaculada Tasset",
+            "last_name": "Tasset",
+            "fore_name": "Inmaculada",
+            "initials": "I",
+            "affiliation": "Department of Developmental and Molecular Biology, Albert Einstein College of Medicine, Bronx, NY, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Bhakti Chavda",
+            "last_name": "Chavda",
+            "fore_name": "Bhakti",
+            "initials": "B",
+            "affiliation": "Department of Developmental and Molecular Biology, Albert Einstein College of Medicine, Bronx, NY, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Marta Bonilla",
+            "last_name": "Bonilla",
+            "fore_name": "Marta",
+            "initials": "M",
+            "affiliation": "Department of Developmental and Molecular Biology, Albert Einstein College of Medicine, Bronx, NY, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Meagan Makarczyk",
+            "last_name": "Makarczyk",
+            "fore_name": "Meagan",
+            "initials": "M",
+            "affiliation": "Department of Orthopaedic Surgery, University of Pittsburgh School of Medicine, Pittsburgh, PA, USA.",
+            "orcid": "0000-0002-3444-8028"
+          },
+          {
+            "display_name": "Silvia Liu",
+            "last_name": "Liu",
+            "fore_name": "Silvia",
+            "initials": "S",
+            "affiliation": "Department of Pharmacology and Chemical Biology, University of Pittsburgh School of Medicine, Pittsburgh, PA, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Ana Maria Cuervo",
+            "last_name": "Cuervo",
+            "fore_name": "Ana Maria",
+            "initials": "AM",
+            "affiliation": "Department of Developmental and Molecular Biology, Albert Einstein College of Medicine, Bronx, NY, USA. ana-maria.cuervo@einsteinmed.edu.",
+            "orcid": "0000-0002-0771-700X"
+          },
+          {
+            "display_name": "Hang Lin",
+            "last_name": "Lin",
+            "fore_name": "Hang",
+            "initials": "H",
+            "affiliation": "Department of Orthopaedic Surgery, University of Pittsburgh School of Medicine, Pittsburgh, PA, USA. hal46@pitt.edu.",
+            "orcid": "0000-0002-0781-6630"
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "12",
+            "day": "09"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2025",
+            "month": "2",
+            "day": "19",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "10",
+            "day": "26",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "12",
+            "day": "14",
+            "hour": "17",
+            "minute": "33"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "12",
+            "day": "10",
+            "hour": "5",
+            "minute": "35"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "12",
+            "day": "9",
+            "hour": "23",
+            "minute": "21"
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43161408/",
+      "doi_url": "https://doi.org/10.1038/s43587-026-01279-9"
+    },
+    {
+      "pmid": "42525215",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 16,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "42525215",
+        "title": "Biological Versus Technical Reliability of Epigenetic Clocks and Implications for Disease Prognosis and Intervention Response.",
+        "abstract": "Epigenetic clocks are widely used to estimate biological age and predict health outcomes, but their translational value depends not only on accuracy but also on reliability. Using the TranslAGE platform, we evaluated both technical and biological reliability across 18 DNA methylation-based aging biomarkers, including chronological, mortality, and pace-of-aging clocks. Most clocks demonstrated excellent technical reproducibility across replicate assays on EPIC and 450 K arrays. However, several showed sensitivity to experimental factors such as slide position and DNA extraction protocols. In contrast, PC-based clocks, particularly PCGrimAge and SystemsAge, remained robust across conditions. Biological reliability, assessed across repeated measures collected within short intervals under varying conditions such as meals, stress, and environmental exposures, was substantially lower. Most clocks showed only low to moderate stability which further decreased when adjusting for immune composition. Notably, technical reproducibility did not predict biological reliability. We further show that reliability directly impacts downstream applications. Clocks with higher reliability produced more stable associations with cognitive outcomes and more consistent responses to interventions, while less reliable clocks yielded variable or misleading results. These findings highlight a critical limitation in current epigenetic clocks. Improving biological reliability will be essential for advancing their use in clinical and interventional settings.",
+        "journal": "Aging cell",
+        "publication_year": 2026,
+        "publication_month": "Aug",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1111/acel.70635",
+        "pmcid": "PMC13418614",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Raghav Sehgal",
+            "last_name": "Sehgal",
+            "fore_name": "Raghav",
+            "initials": "R",
+            "affiliation": "Department of Psychiatry, Yale University School of Medicine, New Haven, Connecticut, USA.",
+            "orcid": "0000-0002-9387-1758"
+          },
+          {
+            "display_name": "Daniel S Borrus",
+            "last_name": "S Borrus",
+            "fore_name": "Daniel",
+            "initials": "D",
+            "affiliation": "Department of Psychiatry, Yale University School of Medicine, New Haven, Connecticut, USA.",
+            "orcid": "0000-0002-1493-0896"
+          },
+          {
+            "display_name": "John Gonzalez",
+            "last_name": "Gonzalez",
+            "fore_name": "John",
+            "initials": "J",
+            "affiliation": "Department of Pathology, Yale University School of Medicine, New Haven, Connecticut, USA.",
+            "orcid": "0000-0002-1020-8783"
+          },
+          {
+            "display_name": "Yaroslav Markov",
+            "last_name": "Markov",
+            "fore_name": "Yaroslav",
+            "initials": "Y",
+            "affiliation": "Department of Psychiatry, Yale University School of Medicine, New Haven, Connecticut, USA.",
+            "orcid": "0000-0001-8778-4909"
+          },
+          {
+            "display_name": "Albert Higgins-Chen",
+            "last_name": "Higgins-Chen",
+            "fore_name": "Albert",
+            "initials": "A",
+            "affiliation": "Department of Psychiatry, Yale University School of Medicine, New Haven, Connecticut, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Alzheimer's Disease Neuroimaging Initiative",
+            "last_name": null,
+            "fore_name": null,
+            "initials": null,
+            "affiliation": null,
+            "orcid": null
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print",
+        "citation_status": "MEDLINE",
+        "article_dates": [],
+        "history_dates": [
+          {
+            "pub_status": "revised",
+            "year": "2026",
+            "month": "6",
+            "day": "27",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "received",
+            "year": "2026",
+            "month": "5",
+            "day": "12",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "7",
+            "day": "10",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "7",
+            "day": "29",
+            "hour": "13",
+            "minute": "55"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "7",
+            "day": "29",
+            "hour": "13",
+            "minute": "54"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "7",
+            "day": "29",
+            "hour": "11",
+            "minute": "9"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2026",
+            "month": "7",
+            "day": "29",
+            "hour": null,
+            "minute": null
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42525215/",
+      "doi_url": "https://doi.org/10.1111/acel.70635"
+    },
+    {
+      "pmid": "42053420",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 17,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "42053420",
+        "title": "Replacement-Based Ageing Interventions for Systemic Rejuvenation: Shaping Longevity Science and Clinical Directions.",
+        "abstract": "Biological and synthetic replacement-based ageing interventions hold substantial potential to reverse many forms of age-related damage simultaneously and extend healthy lifespan beyond what can be achieved with conventional therapeutics. In this Perspective, we discuss recent insights, unmet needs, and emerging trajectories that are catalysing research and clinical development of replacement-based treatments and synergistic strategies for multi-targeted damage removal and export at the molecular, organellar, and cellular levels. The first workshop dedicated to replacement as an ageing intervention at the Aging Research & Drug Discovery 2025 conference helped prioritise key challenges, opportunities, and future directions to address the need for preventive replacement and bioengineering technologies capable of inducing systemic and sustained rejuvenation across cells, tissues, and regulatory networks. We propose a roadmap to guide research and innovation integrating replacement and next-generation damage-removal therapeutics to modulate the ageing process in the whole body, restore biological function, and extend healthy lifespan.",
+        "journal": "Aging cell",
+        "publication_year": 2026,
+        "publication_month": "May",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1111/acel.70516",
+        "pmcid": "PMC13127223",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Bjorn Fraser Olaisen",
+            "last_name": "Olaisen",
+            "fore_name": "Bjorn Fraser",
+            "initials": "BF",
+            "affiliation": "University of Cambridge, Cambridge, UK.",
+            "orcid": "0009-0000-4121-5989"
+          },
+          {
+            "display_name": "Vadim N Gladyshev",
+            "last_name": "Gladyshev",
+            "fore_name": "Vadim N",
+            "initials": "VN",
+            "affiliation": "Brigham and Women's Hospital, Harvard Medical School, Boston, Massachusetts, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Bohan Zhang",
+            "last_name": "Zhang",
+            "fore_name": "Bohan",
+            "initials": "B",
+            "affiliation": "Brigham and Women's Hospital, Harvard Medical School, Boston, Massachusetts, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Anthony Atala",
+            "last_name": "Atala",
+            "fore_name": "Anthony",
+            "initials": "A",
+            "affiliation": "Wake Forest Institute for Regenerative Medicine, Winston-Salem, North Carolina, USA.",
+            "orcid": "0000-0001-8186-2160"
+          },
+          {
+            "display_name": "Kyle M Loh",
+            "last_name": "Loh",
+            "fore_name": "Kyle M",
+            "initials": "KM",
+            "affiliation": "Stanford University, Stanford, California, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Vera Gorbunova",
+            "last_name": "Gorbunova",
+            "fore_name": "Vera",
+            "initials": "V",
+            "affiliation": "University of Rochester, Rochester, New York, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Thomas A Rando",
+            "last_name": "Rando",
+            "fore_name": "Thomas A",
+            "initials": "TA",
+            "affiliation": "University of California, Los Angeles, California, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Tony Wyss-Coray",
+            "last_name": "Wyss-Coray",
+            "fore_name": "Tony",
+            "initials": "T",
+            "affiliation": "Stanford University, Stanford, California, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Eric Verdin",
+            "last_name": "Verdin",
+            "fore_name": "Eric",
+            "initials": "E",
+            "affiliation": "Buck Institute for Research on Aging, Novato, California, USA.",
+            "orcid": "0000-0003-3703-3183"
+          },
+          {
+            "display_name": "Alexander Zhavoronkov",
+            "last_name": "Zhavoronkov",
+            "fore_name": "Alexander",
+            "initials": "A",
+            "affiliation": "Insilico Medicine US Inc, Boston, Massachusetts, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Morten Scheibye-Knudsen",
+            "last_name": "Scheibye-Knudsen",
+            "fore_name": "Morten",
+            "initials": "M",
+            "affiliation": "University of Copenhagen, Copenhagen, Denmark.",
+            "orcid": null
+          },
+          {
+            "display_name": "Sierra Lore",
+            "last_name": "Lore",
+            "fore_name": "Sierra",
+            "initials": "S",
+            "affiliation": "Buck Institute for Research on Aging, Novato, California, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Daniela Bakula",
+            "last_name": "Bakula",
+            "fore_name": "Daniela",
+            "initials": "D",
+            "affiliation": "University of Copenhagen, Copenhagen, Denmark.",
+            "orcid": null
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print",
+        "citation_status": "MEDLINE",
+        "article_dates": [],
+        "history_dates": [
+          {
+            "pub_status": "revised",
+            "year": "2026",
+            "month": "4",
+            "day": "9",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "received",
+            "year": "2026",
+            "month": "1",
+            "day": "29",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "4",
+            "day": "15",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "4",
+            "day": "29",
+            "hour": "12",
+            "minute": "44"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "4",
+            "day": "29",
+            "hour": "12",
+            "minute": "43"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "4",
+            "day": "29",
+            "hour": "9",
+            "minute": "53"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2026",
+            "month": "4",
+            "day": "29",
+            "hour": null,
+            "minute": null
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42053420/",
+      "doi_url": "https://doi.org/10.1111/acel.70516"
+    },
+    {
+      "pmid": "42062799",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 18,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "42062799",
+        "title": "A Decline in Follicle Cell Function Is a Major Driver of Drosophila Ovarian Aging.",
+        "abstract": "The ovary is one of the first organs to lose functionality with age. We found that aging of the Drosophila ovary is characterized by an accumulation of phenotypes in the somatic compartment, including failure of the follicle cells to encapsulate germ-cell cysts, an extended S phase, and increased DNA damage. In aged ovaries, follicle encapsulation defects are associated with the lack of a germ-cell cyst checkpoint in early oogenesis. Single-cell RNA sequencing revealed that, across all cell types in the ovary, cells in the follicle lineage have the highest number of differentially expressed genes. Overexpression of Atg8a, a key autophagy machinery gene homologous to mammalian LC3, specifically in follicle cells prevents age-associated decline in the follicle epithelium and loss of reproductive capacity. Collectively, these findings demonstrate that genetic manipulation of a small population of ovarian somatic cells is sufficient to improve both cell-autonomous and non-autonomous features of reproductive aging.",
+        "journal": "Aging cell",
+        "publication_year": 2026,
+        "publication_month": "May",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1111/acel.70529",
+        "pmcid": "PMC13132801",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Emily A Wolfgram",
+            "last_name": "Wolfgram",
+            "fore_name": "Emily A",
+            "initials": "EA",
+            "affiliation": "Department of Anatomy, UCSF, San Francisco, California, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Todd G Nystul",
+            "last_name": "Nystul",
+            "fore_name": "Todd G",
+            "initials": "TG",
+            "affiliation": "Department of Anatomy, UCSF, San Francisco, California, USA.",
+            "orcid": "0000-0002-6250-2394"
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print",
+        "citation_status": "MEDLINE",
+        "article_dates": [],
+        "history_dates": [
+          {
+            "pub_status": "revised",
+            "year": "2026",
+            "month": "4",
+            "day": "13",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "received",
+            "year": "2026",
+            "month": "2",
+            "day": "16",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "4",
+            "day": "22",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "5",
+            "day": "1",
+            "hour": "6",
+            "minute": "34"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "5",
+            "day": "1",
+            "hour": "0",
+            "minute": "32"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "4",
+            "day": "30",
+            "hour": "23",
+            "minute": "53"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2026",
+            "month": "4",
+            "day": "30",
+            "hour": null,
+            "minute": null
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42062799/",
+      "doi_url": "https://doi.org/10.1111/acel.70529"
+    },
+    {
+      "pmid": "42839094",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 19,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "42839094",
+        "title": "Longer lipids mark aging and constrain lifespan.",
+        "abstract": "Aging drives molecular changes that impair cellular and tissue function. Lipids are central to membrane structure, signaling and energy storage, yet their remodeling during aging remains unclear. Here, using cross-species, multi-tissue lipidomics, we identify elongation of lipid acyl chains as a conserved hallmark of aging across mice, Caenorhabditis elegans, Drosophila and humans. Similar lengthening occurs during the progression of human heart disease, whereas dietary restriction shortens cardiac lipids in mice. Integrated analyses reveal that aging is characterized by a shift toward longer lipids accompanied by depletion of shorter species, indicating ratiometric remodeling. Following this, we identify the lipid remodeler Plb1 as a regulator of this process, with expression correlating with lifespan in mice and genetic analyses supporting a causal role in human frailty. In C. elegans, Plb1 knockdown reverses lipid elongation and extends lifespan in a lipid-length-dependent manner. Together, these findings establish lipid chain length remodeling as a conserved, actionable hallmark of aging.",
+        "journal": "Nature aging",
+        "publication_year": 2026,
+        "publication_month": "Oct",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1038/s43587-026-01223-x",
+        "pmcid": null,
+        "language": "eng",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "authors": [
+          {
+            "display_name": "Weisha Li",
+            "last_name": "Li",
+            "fore_name": "Weisha",
+            "initials": "W",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Bauke V Schomakers",
+            "last_name": "Schomakers",
+            "fore_name": "Bauke V",
+            "initials": "BV",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Maria M Trętowicz",
+            "last_name": "Trętowicz",
+            "fore_name": "Maria M",
+            "initials": "MM",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Laura Hartshorne",
+            "last_name": "Hartshorne",
+            "fore_name": "Laura",
+            "initials": "L",
+            "affiliation": "School of Biosciences, University of Sheffield, Sheffield, UK.",
+            "orcid": null
+          },
+          {
+            "display_name": "Jonathan Sulc",
+            "last_name": "Sulc",
+            "fore_name": "Jonathan",
+            "initials": "J",
+            "affiliation": "Laboratory of Integrative Systems Physiology, Interfaculty Institute of Bioengineering, École Polytechnique Fédérale de Lausanne, Lausanne, Switzerland.",
+            "orcid": null
+          },
+          {
+            "display_name": "Helgi I Ingólfsson",
+            "last_name": "Ingólfsson",
+            "fore_name": "Helgi I",
+            "initials": "HI",
+            "affiliation": "Biosciences and Biotechnology Division, Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, Livermore, CA, USA.",
+            "orcid": "0000-0002-7613-9143"
+          },
+          {
+            "display_name": "Tugba N Ozturk",
+            "last_name": "Ozturk",
+            "fore_name": "Tugba N",
+            "initials": "TN",
+            "affiliation": "Biosciences and Biotechnology Division, Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, Livermore, CA, USA.",
+            "orcid": "0000-0001-7225-9546"
+          },
+          {
+            "display_name": "Rob Ofman",
+            "last_name": "Ofman",
+            "fore_name": "Rob",
+            "initials": "R",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Luc Legon",
+            "last_name": "Legon",
+            "fore_name": "Luc",
+            "initials": "L",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Kasandra Ippel",
+            "last_name": "Ippel",
+            "fore_name": "Kasandra",
+            "initials": "K",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Michel van Weeghel",
+            "last_name": "van Weeghel",
+            "fore_name": "Michel",
+            "initials": "M",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": "0000-0002-4916-2866"
+          },
+          {
+            "display_name": "Martin A T Vervaart",
+            "last_name": "Vervaart",
+            "fore_name": "Martin A T",
+            "initials": "MAT",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Eric J M Wever",
+            "last_name": "Wever",
+            "fore_name": "Eric J M",
+            "initials": "EJM",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": "0000-0002-2116-507X"
+          },
+          {
+            "display_name": "Simone W Denis",
+            "last_name": "Denis",
+            "fore_name": "Simone W",
+            "initials": "SW",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Signe Mosegaard",
+            "last_name": "Mosegaard",
+            "fore_name": "Signe",
+            "initials": "S",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Adriana S Passadouro",
+            "last_name": "Passadouro",
+            "fore_name": "Adriana S",
+            "initials": "AS",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Arwen W Gao",
+            "last_name": "Gao",
+            "fore_name": "Arwen W",
+            "initials": "AW",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": "0000-0001-7687-8926"
+          },
+          {
+            "display_name": "Hans R Waterham",
+            "last_name": "Waterham",
+            "fore_name": "Hans R",
+            "initials": "HR",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Joris Hoeks",
+            "last_name": "Hoeks",
+            "fore_name": "Joris",
+            "initials": "J",
+            "affiliation": "Department of Nutrition and Movement Sciences, NUTRIM Institute of Nutrition and Translational Research in Metabolism, Maastricht University, Maastricht, The Netherlands.",
+            "orcid": "0000-0002-0265-0870"
+          },
+          {
+            "display_name": "Patrick Schrauwen",
+            "last_name": "Schrauwen",
+            "fore_name": "Patrick",
+            "initials": "P",
+            "affiliation": "Institute of Clinical Diabetology, German Diabetes Center, Leibniz Institute for Diabetes Research at Heinrich Heine University, Düsseldorf, Germany.",
+            "orcid": "0000-0002-0973-847X"
+          },
+          {
+            "display_name": "Gajja S Salomons",
+            "last_name": "Salomons",
+            "fore_name": "Gajja S",
+            "initials": "GS",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Evan G Wiliams",
+            "last_name": "Wiliams",
+            "fore_name": "Evan G",
+            "initials": "EG",
+            "affiliation": "Luxembourg Centre for Systems Biomedicine, University of Luxembourg, Esch-sur-Alzette, Luxembourg.",
+            "orcid": null
+          },
+          {
+            "display_name": "Paul M L Janssen",
+            "last_name": "Janssen",
+            "fore_name": "Paul M L",
+            "initials": "PML",
+            "affiliation": "Department of Physiology and Cell Biology, Dorothy M. Davis Heart and Lung Research Institute, The Ohio State University Wexner Medical Center, Columbus, OH, USA.",
+            "orcid": null
+          },
+          {
+            "display_name": "Vincent A J Warnaar",
+            "last_name": "Warnaar",
+            "fore_name": "Vincent A J",
+            "initials": "VAJ",
+            "affiliation": "Amsterdam Cardiovascular Sciences Institute, Amsterdam, The Netherlands.",
+            "orcid": "0009-0008-3997-241X"
+          },
+          {
+            "display_name": "Linda Partridge",
+            "last_name": "Partridge",
+            "fore_name": "Linda",
+            "initials": "L",
+            "affiliation": "Max Planck Institute for Biology of Ageing, Cologne, Germany.",
+            "orcid": null
+          },
+          {
+            "display_name": "Johan Auwerx",
+            "last_name": "Auwerx",
+            "fore_name": "Johan",
+            "initials": "J",
+            "affiliation": "Laboratory of Integrative Systems Physiology, Interfaculty Institute of Bioengineering, École Polytechnique Fédérale de Lausanne, Lausanne, Switzerland.",
+            "orcid": "0000-0002-5065-5393"
+          },
+          {
+            "display_name": "Sebastian Grönke",
+            "last_name": "Grönke",
+            "fore_name": "Sebastian",
+            "initials": "S",
+            "affiliation": "Max Planck Institute for Biology of Ageing, Cologne, Germany.",
+            "orcid": "0000-0002-1539-5346"
+          },
+          {
+            "display_name": "Mirre J P Simons",
+            "last_name": "Simons",
+            "fore_name": "Mirre J P",
+            "initials": "MJP",
+            "affiliation": "School of Biosciences, University of Sheffield, Sheffield, UK.",
+            "orcid": "0000-0001-7406-7708"
+          },
+          {
+            "display_name": "Jolanda van der Velden",
+            "last_name": "van der Velden",
+            "fore_name": "Jolanda",
+            "initials": "J",
+            "affiliation": "Amsterdam Cardiovascular Sciences Institute, Amsterdam, The Netherlands.",
+            "orcid": null
+          },
+          {
+            "display_name": "Frédéric M Vaz",
+            "last_name": "Vaz",
+            "fore_name": "Frédéric M",
+            "initials": "FM",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": "0000-0002-9048-1041"
+          },
+          {
+            "display_name": "Riekelt H Houtkooper",
+            "last_name": "Houtkooper",
+            "fore_name": "Riekelt H",
+            "initials": "RH",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands.",
+            "orcid": "0000-0001-9961-0842"
+          },
+          {
+            "display_name": "Georges E Janssens",
+            "last_name": "Janssens",
+            "fore_name": "Georges E",
+            "initials": "GE",
+            "affiliation": "Laboratory Genetic Metabolic Diseases, Department of Laboratory Medicine, Amsterdam UMC Location University of Amsterdam, Amsterdam, The Netherlands. g.e.janssens@amsterdamumc.nl.",
+            "orcid": "0000-0003-2104-8145"
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print-Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "10",
+            "day": "06"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2025",
+            "month": "7",
+            "day": "9",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "8",
+            "day": "21",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "10",
+            "day": "14",
+            "hour": "5",
+            "minute": "33"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "10",
+            "day": "7",
+            "hour": "5",
+            "minute": "31"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "10",
+            "day": "6",
+            "hour": "23",
+            "minute": "49"
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42839094/",
+      "doi_url": "https://doi.org/10.1038/s43587-026-01223-x"
+    },
+    {
+      "pmid": "41527327",
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "domain_signals": {
+        "healthy_aging": {
+          "rank": 20,
+          "route_score": 0,
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      },
+      "record": {
+        "pmid": "41527327",
+        "title": "Lifespan-Extending Endogenous Metabolites.",
+        "abstract": "Aging is a multifactorial process influenced by genetic, environmental, and metabolic factors. Dysregulated nutrient sensing and metabolic dysfunction are hallmarks of aging, and reduction of insulin/IGF-1 signaling or metabolic interventions such as caloric restriction extend lifespan across species. Endogenous metabolites reflect and mediate these metabolic cues, linking nutrient status to epigenetic and transcriptional programs by serving as cofactors for chromatin-modifying enzymes or as allosteric modulators of transcription factors. Some metabolites have emerged as key regulators of longevity, integrating into networks to concurrently influence multiple aging-related pathways. In this review, we summarize evidence supporting the lifespan-extending effects of key endogenous metabolites across diverse model organisms and discuss their mechanisms of action. These insights underscore the potential of targeting metabolic networks as a multifaceted strategy to delay aging. Finally, we consider the translational promise of metabolite-based interventions to extend healthspan while minimizing adverse effects, and we note remaining challenges such as optimal dosing, context-specific effects, and demonstrating efficacy in humans.",
+        "journal": "Aging cell",
+        "publication_year": 2026,
+        "publication_month": "Feb",
+        "publication_day": null,
+        "medline_date": null,
+        "doi": "10.1111/acel.70371",
+        "pmcid": "PMC12796513",
+        "language": "eng",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "authors": [
+          {
+            "display_name": "Yizhou Jiang",
+            "last_name": "Jiang",
+            "fore_name": "Yizhou",
+            "initials": "Y",
+            "affiliation": "Key Laboratory of Reproductive Health Diseases Research and Translation of Ministry of Education, International Center for Aging and Cancer, Hainan Medical University, Haikou, China.",
+            "orcid": null
+          },
+          {
+            "display_name": "Jing-Dong J Han",
+            "last_name": "Han",
+            "fore_name": "Jing-Dong J",
+            "initials": "JJ",
+            "affiliation": "Peking-Tsinghua Center for Life Sciences, Academy for Advanced Interdisciplinary Studies, Center for Quantitative Biology (CQB), Peking University, Beijing, China.",
+            "orcid": null
+          }
+        ],
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_model": "Print",
+        "citation_status": "MEDLINE",
+        "article_dates": [],
+        "history_dates": [
+          {
+            "pub_status": "revised",
+            "year": "2025",
+            "month": "12",
+            "day": "24",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "received",
+            "year": "2025",
+            "month": "11",
+            "day": "11",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2025",
+            "month": "12",
+            "day": "29",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "1",
+            "day": "13",
+            "hour": "7",
+            "minute": "43"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "1",
+            "day": "13",
+            "hour": "7",
+            "minute": "42"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "1",
+            "day": "13",
+            "hour": "1",
+            "minute": "23"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2026",
+            "month": "1",
+            "day": "12",
+            "hour": null,
+            "minute": null
+          }
+        ]
+      },
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41527327/",
+      "doi_url": "https://doi.org/10.1111/acel.70371"
+    }
+  ]
+}

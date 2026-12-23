@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "source_document": "文献速递工具检索策略说明文档_新增延衰入口三四.md",
+  "entries": [
+    {
+      "domain_code": "healthy_aging",
+      "domain_name": "延衰",
+      "route": "entry_3_natural_nutrition",
+      "name": "衰老主题 × 中药、天然产物及营养相关研究",
+      "limit": 50,
+      "query": "(aging[tiab] OR ageing[tiab] OR senescence[tiab] OR longevity[tiab] OR \"Aging\"[mh]) AND (\"Chinese herbal medicine\"[tiab] OR \"traditional Chinese medicine\"[tiab] OR \"natural products\"[tiab] OR phytochemical*[tiab] OR \"bioactive compounds\"[tiab] OR nutraceutical*[tiab] OR \"dietary supplements\"[tiab] OR nutrition[tiab] OR \"functional food\"[tiab] OR \"functional ingredients\"[tiab])"
+    },
+    {
+      "domain_code": "healthy_aging",
+      "domain_name": "延衰",
+      "route": "entry_4_priority_journals",
+      "name": "重点期刊 × 衰老主题",
+      "limit": 50,
+      "query": "(\"Nat Aging\"[jour] OR \"Nature\"[jour] OR \"Science\"[jour] OR \"Cell\"[jour] OR \"Nat Metab\"[jour] OR \"Nat Commun\"[jour] OR \"Cell Metab\"[jour] OR \"Cell Stem Cell\"[jour] OR \"Nat Cell Biol\"[jour] OR \"Sci Adv\"[jour] OR \"Aging Cell\"[jour] OR \"GeroScience\"[jour] OR \"Nat Med\"[jour] OR \"Nat Biotechnol\"[jour] OR \"Nat Genet\"[jour] OR \"Nat Neurosci\"[jour] OR \"Nat Immunol\"[jour] OR \"Nat Microbiol\"[jour] OR \"Nat Chem Biol\"[jour] OR \"Sci Transl Med\"[jour] OR \"Sci Immunol\"[jour] OR \"Cell Rep\"[jour]) AND (\"Aging\"[mh] OR \"Longevity\"[mh] OR aging[tiab] OR ageing[tiab] OR longevity[tiab] OR lifespan[tiab] OR healthspan[tiab] OR \"cellular senescence\"[tiab] OR senolytic*[tiab] OR senomorphic*[tiab] OR \"biological age\"[tiab] OR \"epigenetic aging\"[tiab] OR \"aging biomarker*\"[tiab] OR \"brain aging\"[tiab] OR \"muscle aging\"[tiab] OR \"ovarian aging\"[tiab] OR \"skin aging\"[tiab] OR \"eye aging\"[tiab] OR \"ocular aging\"[tiab] OR \"immune aging\"[tiab] OR \"female aging\"[tiab] OR \"male aging\"[tiab] OR \"aging clock\"[tiab] OR \"epigenetic clock\"[tiab])"
+    }
+  ]
+}

@@ -1,0 +1,794 @@
+{
+  "schema_version": "0.1",
+  "run_type": "pubmed_candidate_dry_run",
+  "generated_at": "2026-12-23T19:39:45.832696+00:00",
+  "write_policy": "no_database_writes",
+  "date_window": {
+    "start": "2025-12-24",
+    "end": "2026-12-23",
+    "pubmed_date_field": "pdat"
+  },
+  "deduplication": {
+    "within_domain": "PMID union across candidate routes",
+    "historical_at_search_stage": "PMID exact match",
+    "doi": "deferred to EFetch/normalization stage",
+    "cross_domain": "retained as multi-domain membership",
+    "historical_pmid_count_loaded": 12
+  },
+  "summary": {
+    "query_count": 2,
+    "domain_count": 1,
+    "route_hit_count_sum": 4165,
+    "route_returned_count_sum": 100,
+    "historical_duplicate_memberships": 0,
+    "capped_domain_candidates": 0,
+    "selected_domain_memberships": 100,
+    "global_unique_new_pmids": 100,
+    "cross_domain_pmid_count": 0
+  },
+  "cross_domain_candidates": [],
+  "domains": [
+    {
+      "domain_code": "healthy_aging",
+      "domain_name": "延衰",
+      "route_results": [
+        {
+          "route": "entry_3_natural_nutrition",
+          "query": "((aging[tiab] OR ageing[tiab] OR senescence[tiab] OR longevity[tiab] OR \"Aging\"[mh]) AND (\"Chinese herbal medicine\"[tiab] OR \"traditional Chinese medicine\"[tiab] OR \"natural products\"[tiab] OR phytochemical*[tiab] OR \"bioactive compounds\"[tiab] OR nutraceutical*[tiab] OR \"dietary supplements\"[tiab] OR nutrition[tiab] OR \"functional food\"[tiab] OR \"functional ingredients\"[tiab])) AND hasabstract NOT (editorial[pt] OR comment[pt] OR letter[pt] OR news[pt] OR retracted-publication[pt])",
+          "date_parameters": {
+            "mindate": "2025/12/24",
+            "maxdate": "2026/12/23",
+            "datetype": "pdat",
+            "sort": "relevance"
+          },
+          "configured_limit": 50,
+          "pubmed_total_count": 2122,
+          "returned_count": 50,
+          "pmids": [
+            "42419810",
+            "41618331",
+            "40971619",
+            "41943508",
+            "41707922",
+            "41371352",
+            "41389615",
+            "41720002",
+            "41620147",
+            "43045248",
+            "41360552",
+            "42265977",
+            "41572242",
+            "41144719",
+            "41677077",
+            "42702600",
+            "42679454",
+            "42919143",
+            "42550905",
+            "42069158",
+            "42393351",
+            "41963296",
+            "41596597",
+            "42218728",
+            "40972672",
+            "43082772",
+            "41456481",
+            "41905342",
+            "42797060",
+            "42601407",
+            "42537461",
+            "41804763",
+            "41285226",
+            "41574471",
+            "43122378",
+            "42971933",
+            "42518302",
+            "41986601",
+            "42263654",
+            "42048182",
+            "42196384",
+            "42709727",
+            "42544466",
+            "41543447",
+            "40931290",
+            "41453792",
+            "41525849",
+            "42372633",
+            "42263789",
+            "41462482"
+          ]
+        },
+        {
+          "route": "entry_4_priority_journals",
+          "query": "((\"Nat Aging\"[jour] OR \"Nature\"[jour] OR \"Science\"[jour] OR \"Cell\"[jour] OR \"Nat Metab\"[jour] OR \"Nat Commun\"[jour] OR \"Cell Metab\"[jour] OR \"Cell Stem Cell\"[jour] OR \"Nat Cell Biol\"[jour] OR \"Sci Adv\"[jour] OR \"Aging Cell\"[jour] OR \"GeroScience\"[jour] OR \"Nat Med\"[jour] OR \"Nat Biotechnol\"[jour] OR \"Nat Genet\"[jour] OR \"Nat Neurosci\"[jour] OR \"Nat Immunol\"[jour] OR \"Nat Microbiol\"[jour] OR \"Nat Chem Biol\"[jour] OR \"Sci Transl Med\"[jour] OR \"Sci Immunol\"[jour] OR \"Cell Rep\"[jour]) AND (\"Aging\"[mh] OR \"Longevity\"[mh] OR aging[tiab] OR ageing[tiab] OR longevity[tiab] OR lifespan[tiab] OR healthspan[tiab] OR \"cellular senescence\"[tiab] OR senolytic*[tiab] OR senomorphic*[tiab] OR \"biological age\"[tiab] OR \"epigenetic aging\"[tiab] OR \"aging biomarker*\"[tiab] OR \"brain aging\"[tiab] OR \"muscle aging\"[tiab] OR \"ovarian aging\"[tiab] OR \"skin aging\"[tiab] OR \"eye aging\"[tiab] OR \"ocular aging\"[tiab] OR \"immune aging\"[tiab] OR \"female aging\"[tiab] OR \"male aging\"[tiab] OR \"aging clock\"[tiab] OR \"epigenetic clock\"[tiab])) AND hasabstract NOT (editorial[pt] OR comment[pt] OR letter[pt] OR news[pt] OR retracted-publication[pt])",
+          "date_parameters": {
+            "mindate": "2025/12/24",
+            "maxdate": "2026/12/23",
+            "datetype": "pdat",
+            "sort": "relevance"
+          },
+          "configured_limit": 50,
+          "pubmed_total_count": 2043,
+          "returned_count": 50,
+          "pmids": [
+            "42842650",
+            "41610247",
+            "42875584",
+            "41819088",
+            "41299207",
+            "42810392",
+            "42607665",
+            "41792328",
+            "41297544",
+            "40768061",
+            "43026299",
+            "41299092",
+            "42686906",
+            "41931604",
+            "43161408",
+            "42525215",
+            "42053420",
+            "42062799",
+            "42839094",
+            "41527327",
+            "41482519",
+            "41372417",
+            "42203874",
+            "42726884",
+            "42581103",
+            "42335894",
+            "41991686",
+            "42448700",
+            "41571992",
+            "41087621",
+            "43015490",
+            "43063303",
+            "41616067",
+            "42607669",
+            "41862756",
+            "41851466",
+            "41491871",
+            "41665740",
+            "41747733",
+            "41906348",
+            "42393307",
+            "42399371",
+            "41785851",
+            "41714834",
+            "41243550",
+            "42135539",
+            "42423157",
+            "42612631",
+            "40526250",
+            "41963713"
+          ]
+        }
+      ],
+      "summary": {
+        "route_hit_count_sum": 4165,
+        "route_returned_count_sum": 100,
+        "unique_returned_before_history_dedupe": 100,
+        "cross_route_overlap_count": 0,
+        "historical_duplicate_count": 0,
+        "eligible_new_before_cap": 100,
+        "selected_new_after_cap": 100,
+        "capped_count": 0
+      },
+      "historical_duplicate_pmids": [],
+      "candidates": [
+        {
+          "pmid": "42419810",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41618331",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "40971619",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41943508",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41707922",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41371352",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41389615",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41720002",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41620147",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "43045248",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41360552",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42265977",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41572242",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41144719",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41677077",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42702600",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42679454",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42919143",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42550905",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42069158",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42393351",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41963296",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41596597",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42218728",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "40972672",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "43082772",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41456481",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41905342",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42797060",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42601407",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42537461",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41804763",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41285226",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41574471",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "43122378",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42971933",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42518302",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41986601",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42263654",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42048182",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42196384",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42709727",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42544466",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41543447",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "40931290",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41453792",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41525849",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42372633",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42263789",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41462482",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42842650",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41610247",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42875584",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41819088",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41299207",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42810392",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42607665",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41792328",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41297544",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "40768061",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "43026299",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41299092",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42686906",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41931604",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "43161408",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42525215",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42053420",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42062799",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42839094",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41527327",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41482519",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41372417",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42203874",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42726884",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42581103",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42335894",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41991686",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42448700",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41571992",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41087621",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "43015490",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "43063303",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41616067",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42607669",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41862756",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41851466",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41491871",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41665740",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41747733",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41906348",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42393307",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42399371",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41785851",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41714834",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41243550",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42135539",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42423157",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42612631",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "40526250",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41963713",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      ]
+    }
+  ],
+  "entry_configuration": {
+    "path": "config/domain_entry_queries.v1.json",
+    "entries": [
+      {
+        "route": "entry_3_natural_nutrition",
+        "name": "衰老主题 × 中药、天然产物及营养相关研究"
+      },
+      {
+        "route": "entry_4_priority_journals",
+        "name": "重点期刊 × 衰老主题"
+      }
+    ]
+  }
+}

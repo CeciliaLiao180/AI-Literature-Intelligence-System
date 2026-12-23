@@ -28,6 +28,7 @@ literature-pubmed-candidate-dry-run = "literature_intelligence.pipeline.pubmed_c
 literature-pubmed-candidate-metadata = "literature_intelligence.pipeline.pubmed_candidate_metadata:main"
 literature-ingest-selection = "literature_intelligence.pipeline.selected_candidate_ingestion:main"
 literature-check-europe-pmc = "literature_intelligence.pipeline.europe_pmc_connection:main"
+literature-run-domain-entries = "literature_intelligence.pipeline.domain_entry_query_run:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

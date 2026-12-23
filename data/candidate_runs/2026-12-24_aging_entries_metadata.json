@@ -1,0 +1,3220 @@
+{
+  "generated_at": "2026-12-23T19:39:51.269304+00:00",
+  "items": [
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.3121/cmr.2026.2111",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 1,
+          "route_score": 0
+        }
+      },
+      "pmid": "42419810",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42419810/",
+      "record": {
+        "abstract": "Longevity is defined as living a longer and healthier life. Longevity contributes to the vitality of a community, which is crucial for improving societal well-being and healthcare outcomes. In this narrative review, we report on the accepted guidelines for preventive medical management, adopting general measures of a healthy lifestyle, and discussing suggested potential therapy for improving a long healthy life. Many studies on aging revealed that longevity is multifactorial and includes telomere attrition, mitochondrial dysfunction, and loss of intercellular communication. The first steps to achieving a long and healthy life include lifestyle modification and appropriate medical care and follow up to achieve a lifelong normal blood pressure, low low-density lipoprotein, avoid smoking, manage diabetes, and follow up of all accepted medical guidelines. This should include maintaining good physical activity, appropriate nutrition, healthy sleep patterns, and managing various life stressors. There is a suggestion that intermittent fasting in humans may reduce the risk of some age-related diseases and improve longevity. In this report we will discuss these factors as well as some medications that are linked to longevity, such as metformin, rapamycin, lithium, and certain vitamins. In the absence of clear guidelines for longevity, and in the current environment of primary care shortage, we hope this report will assist primary care providers in focusing on this challenge.",
+        "article_dates": [],
+        "authors": [
+          {
+            "affiliation": "Emeritus Physician, Marshfield Clinic Research Institute, 1000 North Oak Avenue, Marshfield, Wisconsin, USA. E-mail: rezkalla.shereif@marshfieldclinic.org rezkalla.shereif@marshfieldresearch.org.",
+            "display_name": "Shereif H Rezkalla",
+            "fore_name": "Shereif H",
+            "initials": "SH",
+            "last_name": "Rezkalla",
+            "orcid": null
+          },
+          {
+            "affiliation": "Chief Science Officer, Scientific Director of Cardiovascular Research Institute, Huntington Medical Research Institutes, Pasadena, California, USA; Professor of Medicine (Clinical Scholar), Cardiovascular Division, Dept. of Medicine, Keck School of Medicine of University of Southern California, Los Angeles, California, USA.",
+            "display_name": "Robert A Kloner",
+            "fore_name": "Robert A",
+            "initials": "RA",
+            "last_name": "Kloner",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.3121/cmr.2026.2111",
+        "history_dates": [
+          {
+            "day": "3",
+            "hour": null,
+            "minute": null,
+            "month": "2",
+            "pub_status": "received",
+            "year": "2026"
+          },
+          {
+            "day": "23",
+            "hour": null,
+            "minute": null,
+            "month": "4",
+            "pub_status": "revised",
+            "year": "2026"
+          },
+          {
+            "day": "14",
+            "hour": null,
+            "minute": null,
+            "month": "5",
+            "pub_status": "accepted",
+            "year": "2026"
+          },
+          {
+            "day": "9",
+            "hour": "0",
+            "minute": "41",
+            "month": "7",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "9",
+            "hour": "0",
+            "minute": "40",
+            "month": "7",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "8",
+            "hour": "20",
+            "minute": "53",
+            "month": "7",
+            "pub_status": "entrez",
+            "year": "2026"
+          },
+          {
+            "day": "1",
+            "hour": null,
+            "minute": null,
+            "month": "6",
+            "pub_status": "pmc-release",
+            "year": "2026"
+          }
+        ],
+        "journal": "Clinical medicine & research",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": "PMC13343780",
+        "pmid": "42419810",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": null,
+        "publication_model": "Print",
+        "publication_month": "Jun",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "publication_year": 2026,
+        "title": "Longevity."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1186/s12967-026-07691-4",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 2,
+          "route_score": 0
+        }
+      },
+      "pmid": "41618331",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41618331/",
+      "record": {
+        "abstract": "BACKGROUND: Nutrition plays a central role in the biological mechanisms that shape aging, health span, and longevity. Micronutrients—including vitamins, trace elements, and polyphenols—support genomic stability, mitochondrial integrity, and antioxidant defense, while dietary patterns rich in plant-based foods modulate inflammation, metabolic regulation, and epigenetic processes. Centenarian populations consuming Mediterranean, Okinawan, Nordic, and Nicoyan diets offer a natural model for understanding how nutrient-rich, minimally processed foods, moderate caloric intake, and balanced lifestyles interact with molecular pathways to extend functional life. MAIN BODY: This review synthesizes current evidence on how micronutrients influence DNA repair, oxidative stress reduction, and mitochondrial protection, particularly through the actions of vitamins C and E, niacin-dependent PARP activity, folate-mediated methylation, and metal cofactors involved in antioxidant enzymes. Plant-based diets rich in fiber and polyphenols enhance microbial diversity and promote beneficial taxa such as Akkermansia and Bifidobacterium, supporting gut barrier integrity and immune balance. Caloric restriction and intermittent fasting activate nutrient-sensing pathways, including AMPK and sirtuins, reduce mTOR activity, and stimulate autophagy, collectively improving cellular resilience. Findings from centenarian regions highlight the convergence of lifestyle, nutrition, and cultural practices that reduce systemic inflammation, maintain metabolic flexibility, and support healthy aging trajectories. CONCLUSIONS: Diet emerges as a decisive modifiable determinant of lifespan and health span. The convergence of molecular nutrition, microbiome composition, and traditional dietary habits underlies the exceptional longevity observed in centenarian populations. Future research should integrate nutrigenomics, metabolomics, and microbiome profiling to clarify causal mechanisms and guide precision nutrition strategies for aging societies.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "30",
+            "month": "01",
+            "year": "2026"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "Escuela de Medicina, Universidad Espíritu Santo, Samborondón, 0901952, Ecuador.",
+            "display_name": "Evelyn Frias-Toral",
+            "fore_name": "Evelyn",
+            "initials": "E",
+            "last_name": "Frias-Toral",
+            "orcid": null
+          },
+          {
+            "affiliation": "Facultad de Ciencias de la Salud y Bienestar Humano, Universidad Tecnológica Indoamérica, Ambato, 180150, Ecuador.",
+            "display_name": "Claudia Reytor-González",
+            "fore_name": "Claudia",
+            "initials": "C",
+            "last_name": "Reytor-González",
+            "orcid": null
+          },
+          {
+            "affiliation": "Facoltà di Scienze Umane, della Formazione e dello Sport, Università Telematica Pegaso, Via Porzio, Centro Direzionale, Isola F2, Naples, 80143, Italy.",
+            "display_name": "Giuseppe Annunziata",
+            "fore_name": "Giuseppe",
+            "initials": "G",
+            "last_name": "Annunziata",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Public Health, University of Naples Federico II, Via Sergio Pansini 5, Naples, Italy.",
+            "display_name": "Ludovica Verde",
+            "fore_name": "Ludovica",
+            "initials": "L",
+            "last_name": "Verde",
+            "orcid": null
+          },
+          {
+            "affiliation": "Universidad UTE, Facultad de Ciencias de la Salud Eugenio Espejo, Centro de Investigación en Salud Pública y Epidemiología Clínica (CISPEC), Quito, 170527, Ecuador.",
+            "display_name": "Emilia Jimenez-Flores",
+            "fore_name": "Emilia",
+            "initials": "E",
+            "last_name": "Jimenez-Flores",
+            "orcid": null
+          },
+          {
+            "affiliation": "School of Health Administration, Texas State University, 601 University Dr, San Marcos, TX, 78666, USA.",
+            "display_name": "Keya Sen",
+            "fore_name": "Keya",
+            "initials": "K",
+            "last_name": "Sen",
+            "orcid": null
+          },
+          {
+            "affiliation": "Unità Di Endocrinologia, Dipartimento Di Medicina Clinica E Chirurgia Università degli Studi di Napoli Federico II, Naples, 80131, Italy.",
+            "display_name": "Martina Galasso",
+            "fore_name": "Martina",
+            "initials": "M",
+            "last_name": "Galasso",
+            "orcid": null
+          },
+          {
+            "affiliation": "Dipartimento di Medicina Clinica e Chirurgia, Unità di Endocrinologia Diabetologia, Andrologia e Nutrizione, Università degli Studi di Napoli Federico II, Naples, Italy.",
+            "display_name": "Giovanna Muscogiuri",
+            "fore_name": "Giovanna",
+            "initials": "G",
+            "last_name": "Muscogiuri",
+            "orcid": null
+          },
+          {
+            "affiliation": "Facultad de Ciencias de la Salud y Bienestar Humano, Universidad Tecnológica Indoamérica, Ambato, 180150, Ecuador. danielsimancas@uti.edu.ec.",
+            "display_name": "Daniel Simancas-Racines",
+            "fore_name": "Daniel",
+            "initials": "D",
+            "last_name": "Simancas-Racines",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Biological Chemistry, School of Medicine, National and Kapodistrian University of Athens, Mikras Asias 75, Athens, 11527, Greece.",
+            "display_name": "Maria Dalamaga",
+            "fore_name": "Maria",
+            "initials": "M",
+            "last_name": "Dalamaga",
+            "orcid": null
+          },
+          {
+            "affiliation": "Dipartimento di Psicologia e Scienze della Salute, Centro Direzionale, Università Telematica Pegaso, Via Porzio, Isola F2, 80143, Naples, Italy.",
+            "display_name": "Luigi Barrea",
+            "fore_name": "Luigi",
+            "initials": "L",
+            "last_name": "Barrea",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1186/s12967-026-07691-4",
+        "history_dates": [
+          {
+            "day": "1",
+            "hour": null,
+            "minute": null,
+            "month": "12",
+            "pub_status": "received",
+            "year": "2025"
+          },
+          {
+            "day": "5",
+            "hour": null,
+            "minute": null,
+            "month": "1",
+            "pub_status": "accepted",
+            "year": "2026"
+          },
+          {
+            "day": "27",
+            "hour": "18",
+            "minute": "37",
+            "month": "6",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "31",
+            "hour": "6",
+            "minute": "30",
+            "month": "1",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "31",
+            "hour": "0",
+            "minute": "4",
+            "month": "1",
+            "pub_status": "entrez",
+            "year": "2026"
+          },
+          {
+            "day": "30",
+            "hour": null,
+            "minute": null,
+            "month": "1",
+            "pub_status": "pmc-release",
+            "year": "2026"
+          }
+        ],
+        "journal": "Journal of translational medicine",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": "PMC12930775",
+        "pmid": "41618331",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": 30,
+        "publication_model": "Electronic",
+        "publication_month": "Jan",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "publication_year": 2026,
+        "title": "Nutrition and longevity - diet in centenarians."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1093/nutrit/nuaf135",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 3,
+          "route_score": 0
+        }
+      },
+      "pmid": "40971619",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40971619/",
+      "record": {
+        "abstract": "CONTEXT: Creatine is a well-studied dietary supplement that is known to benefit aging muscle and bone, especially when combined with resistance training. Some studies suggest that creatine may also be favorable for cognitive function, yet these independent effects have not been thoroughly reviewed in older adults.\nOBJECTIVE: The objective of this study was to systematically examine the current literature on creatine and cognition in older adults.\nDATA SOURCES: A comprehensive search was conducted across eight electronic databases.\nDATA EXTRACTION: Original peer-reviewed studies investigating creatine supplementation and/or estimations of dietary creatine intake in older adults (aged 55+ years) with cognition assessed as an outcome were included. Studies not examining creatine and cognition exclusively, only in combination with another intervention (e.g., resistance training), were excluded. The methodological quality of each study was evaluated using a modified version of the Downs and Black (1998) checklist.\nDATA ANALYSIS: Six studies were included, with a total of 1542 participants (55.7% female). Most participant samples included healthy community-dwelling older adults, with the exception of one study examining overweight older women. Two studies were double-blind interventions in which participants were supplemented with creatine monohydrate. Four studies were cross-sectional and estimated creatine consumption through dietary recall. Five of the six (83.3%) studies reported a positive relationship between creatine and cognition in older adults, particularly in the domains of memory and attention. One study achieved a methodological quality rating of \"good\", two \"fair\", and three \"poor\".\nCONCLUSION: The current limited evidence suggests that creatine may be associated with benefits for cognition in generally healthy older adults. However, high-quality clinical trials are warranted to further validate this relationship. Future research should investigate creatine supplementation in older clinical populations with notable cognitive deficits, objectively measure creatine concentrations, and consider additional factors that may influence creatine levels in the body and brain (e.g., body weight, muscle mass, dietary intake, physical activity levels).\nSYSTEMATIC REVIEW REGISTRATION: PROSPERO No. CRD42025643617.",
+        "article_dates": [],
+        "authors": [
+          {
+            "affiliation": "Faculty of Health Sciences, School of Kinesiology, Western University, London, ON N6A 3K7, Canada.",
+            "display_name": "Samantha Marshall",
+            "fore_name": "Samantha",
+            "initials": "S",
+            "last_name": "Marshall",
+            "orcid": "0000-0002-1100-7350"
+          },
+          {
+            "affiliation": "Faculty of Health Sciences, School of Kinesiology, Western University, London, ON N6A 3K7, Canada.",
+            "display_name": "Alexandra Kitzan",
+            "fore_name": "Alexandra",
+            "initials": "A",
+            "last_name": "Kitzan",
+            "orcid": null
+          },
+          {
+            "affiliation": "Schulich School of Medicine and Dentistry, Western University, London, ON N6A 3K7, Canada.",
+            "display_name": "Jasmine Wright",
+            "fore_name": "Jasmine",
+            "initials": "J",
+            "last_name": "Wright",
+            "orcid": null
+          },
+          {
+            "affiliation": "Faculty of Health Sciences, School of Kinesiology, Western University, London, ON N6A 3K7, Canada.",
+            "display_name": "Laura Bocicariu",
+            "fore_name": "Laura",
+            "initials": "L",
+            "last_name": "Bocicariu",
+            "orcid": null
+          },
+          {
+            "affiliation": "Faculty of Health Sciences, School of Kinesiology, Western University, London, ON N6A 3K7, Canada.",
+            "display_name": "Lindsay S Nagamatsu",
+            "fore_name": "Lindsay S",
+            "initials": "LS",
+            "last_name": "Nagamatsu",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1093/nutrit/nuaf135",
+        "history_dates": [
+          {
+            "day": "12",
+            "hour": "6",
+            "minute": "29",
+            "month": "1",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "19",
+            "hour": "18",
+            "minute": "31",
+            "month": "9",
+            "pub_status": "pubmed",
+            "year": "2025"
+          },
+          {
+            "day": "19",
+            "hour": "15",
+            "minute": "7",
+            "month": "9",
+            "pub_status": "entrez",
+            "year": "2025"
+          },
+          {
+            "day": "13",
+            "hour": null,
+            "minute": null,
+            "month": "9",
+            "pub_status": "pmc-release",
+            "year": "2025"
+          }
+        ],
+        "journal": "Nutrition reviews",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": "PMC12793482",
+        "pmid": "40971619",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": 1,
+        "publication_model": "Print",
+        "publication_month": "Feb",
+        "publication_types": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "publication_year": 2026,
+        "title": "Creatine and Cognition in Aging: A Systematic Review of Evidence in Older Adults."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1002/alz.71349",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 4,
+          "route_score": 0
+        }
+      },
+      "pmid": "41943508",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41943508/",
+      "record": {
+        "abstract": "INTRODUCTION: Hyperhomocysteinemia represents a modifiable risk factor for cognitive decline and dementia, yet the role of epigenetic aging mechanisms in mediating this association remain poorly characterized, limiting development of targeted interventions.\nMETHODS: We analyzed 1343 National Health and Nutrition Examination Survey participants aged ≥ 60 years using weighted regression, cubic splines, and mediation analyses. An independent cohort of 2073 participants validated findings.\nRESULTS: Elevated homocysteine concentrations were significantly associated with reduced cognitive processing speed. GrimAge2 epigenetic age acceleration significantly mediated this association, accounting for 33.3% of the total effect. β2-microglobulin emerged as the strongest mediating component, explaining 38.8% of the homocysteine-cognition relationship. Folate demonstrated cognitive protection through homocysteine reduction (18.7% of total effect) without modulating downstream pathological cascades.\nCONCLUSION: Epigenetic aging-associated neuroinflammation serves as a key mechanistic link between hyperhomocysteinemia and cognitive decline. The neuroprotective effects of folate are mediated specifically through homocysteine reduction, providing novel mechanistic insights for precision prevention strategies in cognitive aging.",
+        "article_dates": [],
+        "authors": [
+          {
+            "affiliation": "Grade 2023, Clinical Medicine, Hebei Medical University, Shijiazhuang, China.",
+            "display_name": "Haoxuan Li",
+            "fore_name": "Haoxuan",
+            "initials": "H",
+            "last_name": "Li",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Human Anatomy, Neuroscience Research Center, Hebei Medical University, Shijiazhuang, China.",
+            "display_name": "Yuhan Chen",
+            "fore_name": "Yuhan",
+            "initials": "Y",
+            "last_name": "Chen",
+            "orcid": null
+          },
+          {
+            "affiliation": "Grade 2024, Clinical Medicine, Hebei Medical University, Shijiazhuang, China.",
+            "display_name": "Zhe Wang",
+            "fore_name": "Zhe",
+            "initials": "Z",
+            "last_name": "Wang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Grade 2024, Clinical Medicine, Hebei Medical University, Shijiazhuang, China.",
+            "display_name": "Yankun Wang",
+            "fore_name": "Yankun",
+            "initials": "Y",
+            "last_name": "Wang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Grade 2024, Integrated Traditional Chinese and Western Medicine, Hebei Medical University, Shijiazhuang, China.",
+            "display_name": "Ran Bi",
+            "fore_name": "Ran",
+            "initials": "R",
+            "last_name": "Bi",
+            "orcid": null
+          },
+          {
+            "affiliation": "Grade 2023, Clinical Medicine, Hebei Medical University, Shijiazhuang, China.",
+            "display_name": "Jiayu Hou",
+            "fore_name": "Jiayu",
+            "initials": "J",
+            "last_name": "Hou",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Human Anatomy, Neuroscience Research Center, Hebei Medical University, Shijiazhuang, China.",
+            "display_name": "Huan Chen",
+            "fore_name": "Huan",
+            "initials": "H",
+            "last_name": "Chen",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Human Anatomy, Neuroscience Research Center, Hebei Medical University, Shijiazhuang, China.",
+            "display_name": "Zixuan Zhang",
+            "fore_name": "Zixuan",
+            "initials": "Z",
+            "last_name": "Zhang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Grade 2022, Basic Medicine, Hebei Medical University, Shijiazhuang, China.",
+            "display_name": "Zhenhao Guo",
+            "fore_name": "Zhenhao",
+            "initials": "Z",
+            "last_name": "Guo",
+            "orcid": null
+          },
+          {
+            "affiliation": "Grade 2023, Clinical Medicine, Hebei Medical University, Shijiazhuang, China.",
+            "display_name": "Zhuo Chen",
+            "fore_name": "Zhuo",
+            "initials": "Z",
+            "last_name": "Chen",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Human Anatomy, Neuroscience Research Center, Hebei Medical University, Shijiazhuang, China.",
+            "display_name": "Huixian Cui",
+            "fore_name": "Huixian",
+            "initials": "H",
+            "last_name": "Cui",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Human Anatomy, Neuroscience Research Center, Hebei Medical University, Shijiazhuang, China.",
+            "display_name": "Sha Li",
+            "fore_name": "Sha",
+            "initials": "S",
+            "last_name": "Li",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1002/alz.71349",
+        "history_dates": [
+          {
+            "day": "5",
+            "hour": null,
+            "minute": null,
+            "month": "2",
+            "pub_status": "revised",
+            "year": "2026"
+          },
+          {
+            "day": "12",
+            "hour": null,
+            "minute": null,
+            "month": "11",
+            "pub_status": "received",
+            "year": "2025"
+          },
+          {
+            "day": "22",
+            "hour": null,
+            "minute": null,
+            "month": "2",
+            "pub_status": "accepted",
+            "year": "2026"
+          },
+          {
+            "day": "7",
+            "hour": "6",
+            "minute": "32",
+            "month": "4",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "7",
+            "hour": "6",
+            "minute": "31",
+            "month": "4",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "7",
+            "hour": "2",
+            "minute": "13",
+            "month": "4",
+            "pub_status": "entrez",
+            "year": "2026"
+          },
+          {
+            "day": "6",
+            "hour": null,
+            "minute": null,
+            "month": "4",
+            "pub_status": "pmc-release",
+            "year": "2026"
+          }
+        ],
+        "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": "PMC13053932",
+        "pmid": "41943508",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": null,
+        "publication_model": "Print",
+        "publication_month": "Apr",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_year": 2026,
+        "title": "Accelerated epigenetic aging as a modifier of homocysteine-associated cognitive decline: Findings from NHANES."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1016/j.jnutbio.2026.110313",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 5,
+          "route_score": 0
+        }
+      },
+      "pmid": "41707922",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41707922/",
+      "record": {
+        "abstract": "Fucoxanthin, a well-known xanthophyll obtained from marine algae, has been documented to exhibit multiple physiological and health-promoting effects. In this study, we investigated the impact of dietary administration with fucoxanthin (0.01 and 0.1%) on skin aging in 80-week-old C57BL/6J mice and examined its effects on age-related alterations in other organs. The findings revealed that both concentrations of fucoxanthin attenuated the age-dependent elevation of trans-epidermal water loss (TEWL) and the wrinkle formation. These improvements were accompanied by a reduced expression of senescence-related genes Cdkn2a (p16) and Cdkn1a (p21), and inflammation-associated genes (Il1rn, Il18, Ccl11, and Ccl22). However, the expression of genes involved in epidermal barrier formation, ceramide biosynthesis, and collagen synthesis remained largely unchanged. Moreover, dietary 0.01% fucoxanthin diminished the hepatic, renal, and muscular expression of the aging marker Cdkn1a (p21). Taken together, these results highlight the potential of fucoxanthin as an anti-aging compound and underscore its value for future development as a functional food component.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "16",
+            "month": "02",
+            "year": "2026"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "Division of Applied Biosciences, Graduate School of Agriculture, Kyoto University, Kyoto, Japan.",
+            "display_name": "Jiyao Fei",
+            "fore_name": "Jiyao",
+            "initials": "J",
+            "last_name": "Fei",
+            "orcid": null
+          },
+          {
+            "affiliation": "ALNUR Co., Ltd., Tokyo, Japan.",
+            "display_name": "Yu Yanai",
+            "fore_name": "Yu",
+            "initials": "Y",
+            "last_name": "Yanai",
+            "orcid": null
+          },
+          {
+            "affiliation": "Division of Applied Biosciences, Graduate School of Agriculture, Kyoto University, Kyoto, Japan; Department of Diabetes, Endocrinology and Nutrition, Kyoto University Hospital, Kyoto University, Kyoto, Japan.",
+            "display_name": "Shuyu Liu",
+            "fore_name": "Shuyu",
+            "initials": "S",
+            "last_name": "Liu",
+            "orcid": null
+          },
+          {
+            "affiliation": "Division of Applied Biosciences, Graduate School of Agriculture, Kyoto University, Kyoto, Japan.",
+            "display_name": "Yuki Manabe",
+            "fore_name": "Yuki",
+            "initials": "Y",
+            "last_name": "Manabe",
+            "orcid": null
+          },
+          {
+            "affiliation": "Division of Applied Biosciences, Graduate School of Agriculture, Kyoto University, Kyoto, Japan. Electronic address: sugawara.tatsuya.6v@kyoto-u.ac.jp.",
+            "display_name": "Tatsuya Sugawara",
+            "fore_name": "Tatsuya",
+            "initials": "T",
+            "last_name": "Sugawara",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1016/j.jnutbio.2026.110313",
+        "history_dates": [
+          {
+            "day": "23",
+            "hour": null,
+            "minute": null,
+            "month": "10",
+            "pub_status": "received",
+            "year": "2025"
+          },
+          {
+            "day": "13",
+            "hour": null,
+            "minute": null,
+            "month": "1",
+            "pub_status": "revised",
+            "year": "2026"
+          },
+          {
+            "day": "15",
+            "hour": null,
+            "minute": null,
+            "month": "2",
+            "pub_status": "accepted",
+            "year": "2026"
+          },
+          {
+            "day": "11",
+            "hour": "0",
+            "minute": "32",
+            "month": "4",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "19",
+            "hour": "1",
+            "minute": "35",
+            "month": "2",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "18",
+            "hour": "19",
+            "minute": "28",
+            "month": "2",
+            "pub_status": "entrez",
+            "year": "2026"
+          }
+        ],
+        "journal": "The Journal of nutritional biochemistry",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": null,
+        "pmid": "41707922",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": null,
+        "publication_model": "Print-Electronic",
+        "publication_month": "Jul",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_year": 2026,
+        "title": "Dietary fucoxanthin alleviates skin aging and modulates systemic aging markers in naturally aged C57BL/6J mice."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1016/j.arr.2025.102988",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 6,
+          "route_score": 0
+        }
+      },
+      "pmid": "41371352",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41371352/",
+      "record": {
+        "abstract": "Biological ageing is a systemic, multifactorial process driven by progressive molecular and cellular alterations whose complexity necessitates systems-level approaches. Advances in high-throughput omics technologies now allow simultaneous quantification of millions of biomolecules from a single specimen, enabling longitudinal, integrative profiling across multiple molecular layers. This review synthesizes recent progress in applying genomics, epigenomics, metabolomics and microbiomics to ageing research, highlighting their contributions to biomarker discovery, mechanistic insight, and translational opportunities. Genomic studies reveal genetic variants that promote extreme longevity, while epigenetic clocks provide robust predictors of biological age. The blood proteome can be used to calculate proteome-based scores and evaluate temporal changes in ageing trajectories in an organ- and sex-specific manner. Metabolomic signatures identify key metabolites reflecting ageing trajectories, and microbiome research demonstrates that gut microbial composition mirrors and modulates biological ageing, with microbiome clocks emerging. The omics approaches have further elucidated the impact of exercise and diet providing evidence that interventions can reduce biological age. The integration of multi-omics with clinical and lifestyle data, powered by machine learning and artificial intelligence, is paving the way for a holistic definition of biological age and the development of personalized healthy ageing strategies. This review highlights how the omics technologies and computational modelling are transforming ageing biology into strategies for personalized healthy ageing.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "08",
+            "month": "12",
+            "year": "2025"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "University of Ljubljana, Faculty of Medicine, Institute of Biochemistry and Molecular Genetics, Centre for Functional Genomics and Bio-Chips, Ljubljana 1000, Slovenia.",
+            "display_name": "Eva Kočar",
+            "fore_name": "Eva",
+            "initials": "E",
+            "last_name": "Kočar",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Medicine, Department of Paediatrics, Ljubljana 1000, Slovenia; University Medical Centre Ljubljana, University Children's Hospital, Ljubljana 1000, Slovenia.",
+            "display_name": "Robert Šket",
+            "fore_name": "Robert",
+            "initials": "R",
+            "last_name": "Šket",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Computer and Information Science, Ljubljana 1000, Slovenia.",
+            "display_name": "Ana Halužan Vasle",
+            "fore_name": "Ana Halužan",
+            "initials": "AH",
+            "last_name": "Vasle",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Biotechnical Faculty, Department of Microbiology, Domžale 1230, Slovenia.",
+            "display_name": "Gorazd Avguštin",
+            "fore_name": "Gorazd",
+            "initials": "G",
+            "last_name": "Avguštin",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Biotechnical Faculty, Department of Food Science and Technology, Ljubljana 1000, Slovenia.",
+            "display_name": "Evgen Benedik",
+            "fore_name": "Evgen",
+            "initials": "E",
+            "last_name": "Benedik",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Medicine, Institute of Biochemistry and Molecular Genetics, Centre for Functional Genomics and Bio-Chips, Ljubljana 1000, Slovenia; Jožef Stefan Institute, Computer Systems Department, Ljubljana 1000, Slovenia.",
+            "display_name": "Barbara Koroušić Seljak",
+            "fore_name": "Barbara Koroušić",
+            "initials": "BK",
+            "last_name": "Seljak",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Biotechnical Faculty, Department of Food Science and Technology, Ljubljana 1000, Slovenia.",
+            "display_name": "Pavle Simić",
+            "fore_name": "Pavle",
+            "initials": "P",
+            "last_name": "Simić",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Sports, Ljubljana 1000, Slovenia.",
+            "display_name": "Antonio Martinko",
+            "fore_name": "Antonio",
+            "initials": "A",
+            "last_name": "Martinko",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Sports, Ljubljana 1000, Slovenia.",
+            "display_name": "Shawnda A Morrison",
+            "fore_name": "Shawnda A",
+            "initials": "SA",
+            "last_name": "Morrison",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Sports, Ljubljana 1000, Slovenia.",
+            "display_name": "Maroje Sorić",
+            "fore_name": "Maroje",
+            "initials": "M",
+            "last_name": "Sorić",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Biotechnical Faculty, Department of Food Science and Technology, Ljubljana 1000, Slovenia.",
+            "display_name": "Mihaela Skrt",
+            "fore_name": "Mihaela",
+            "initials": "M",
+            "last_name": "Skrt",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Biotechnical Faculty, Department of Food Science and Technology, Ljubljana 1000, Slovenia.",
+            "display_name": "Tomaž Polak",
+            "fore_name": "Tomaž",
+            "initials": "T",
+            "last_name": "Polak",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Medicine, Department of Paediatrics, Ljubljana 1000, Slovenia; University Medical Centre Ljubljana, University Children's Hospital, Ljubljana 1000, Slovenia.",
+            "display_name": "Tine Tesovnik",
+            "fore_name": "Tine",
+            "initials": "T",
+            "last_name": "Tesovnik",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Medicine, Department of Paediatrics, Ljubljana 1000, Slovenia; University Medical Centre Ljubljana, University Children's Hospital, Ljubljana 1000, Slovenia.",
+            "display_name": "Barbara Jenko Bizjan",
+            "fore_name": "Barbara Jenko",
+            "initials": "BJ",
+            "last_name": "Bizjan",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Medicine, Department of Paediatrics, Ljubljana 1000, Slovenia; University Medical Centre Ljubljana, University Children's Hospital, Ljubljana 1000, Slovenia.",
+            "display_name": "Jernej Kovač",
+            "fore_name": "Jernej",
+            "initials": "J",
+            "last_name": "Kovač",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Medicine, Department of Paediatrics, Ljubljana 1000, Slovenia; University Medical Centre Ljubljana, University Children's Hospital, Ljubljana 1000, Slovenia.",
+            "display_name": "Tadej Battelino",
+            "fore_name": "Tadej",
+            "initials": "T",
+            "last_name": "Battelino",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Medicine, Institute of Biochemistry and Molecular Genetics, Centre for Functional Genomics and Bio-Chips, Ljubljana 1000, Slovenia.",
+            "display_name": "Damjana Rozman",
+            "fore_name": "Damjana",
+            "initials": "D",
+            "last_name": "Rozman",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Biotechnical Faculty, Department of Food Science and Technology, Ljubljana 1000, Slovenia.",
+            "display_name": "Nataša Poklar Ulrih",
+            "fore_name": "Nataša Poklar",
+            "initials": "NP",
+            "last_name": "Ulrih",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Biotechnical Faculty, Department of Animal Science, Domžale 1230, Slovenia.",
+            "display_name": "Bojana Bogovič Matijašić",
+            "fore_name": "Bojana Bogovič",
+            "initials": "BB",
+            "last_name": "Matijašić",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Sports, Ljubljana 1000, Slovenia.",
+            "display_name": "Gregor Jurak",
+            "fore_name": "Gregor",
+            "initials": "G",
+            "last_name": "Jurak",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Computer and Information Science, Ljubljana 1000, Slovenia.",
+            "display_name": "Miha Moškon",
+            "fore_name": "Miha",
+            "initials": "M",
+            "last_name": "Moškon",
+            "orcid": null
+          },
+          {
+            "affiliation": "University of Ljubljana, Faculty of Medicine, Institute of Biochemistry and Molecular Genetics, Centre for Functional Genomics and Bio-Chips, Ljubljana 1000, Slovenia. Electronic address: tadeja.rezen@mf.uni-lj.si.",
+            "display_name": "Tadeja Režen",
+            "fore_name": "Tadeja",
+            "initials": "T",
+            "last_name": "Režen",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1016/j.arr.2025.102988",
+        "history_dates": [
+          {
+            "day": "12",
+            "hour": null,
+            "minute": null,
+            "month": "9",
+            "pub_status": "received",
+            "year": "2025"
+          },
+          {
+            "day": "21",
+            "hour": null,
+            "minute": null,
+            "month": "11",
+            "pub_status": "revised",
+            "year": "2025"
+          },
+          {
+            "day": "6",
+            "hour": null,
+            "minute": null,
+            "month": "12",
+            "pub_status": "accepted",
+            "year": "2025"
+          },
+          {
+            "day": "10",
+            "hour": "0",
+            "minute": "34",
+            "month": "1",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "11",
+            "hour": "1",
+            "minute": "22",
+            "month": "12",
+            "pub_status": "pubmed",
+            "year": "2025"
+          },
+          {
+            "day": "10",
+            "hour": "19",
+            "minute": "31",
+            "month": "12",
+            "pub_status": "entrez",
+            "year": "2025"
+          }
+        ],
+        "journal": "Ageing research reviews",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": null,
+        "pmid": "41371352",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": null,
+        "publication_model": "Print-Electronic",
+        "publication_month": "Jan",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "publication_year": 2026,
+        "title": "Measuring biological age: Insights from omics studies."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1016/j.bbrc.2025.153128",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 7,
+          "route_score": 0
+        }
+      },
+      "pmid": "41389615",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41389615/",
+      "record": {
+        "abstract": "BACKGROUND: Cellular aging is characterized by oxidative stress and mitochondrial dysfunction. Pharmacological inhibition of cellular aging holds significant promise. Ginkgo biloba extract (GBE), a crude extract rich in bioactive natural products, has shown potential in mitigating age-related pathologies pharmacologically, However, its anti-aging effects, active components, and underlying mechanisms remain unclear.\nMETHODS: Using Saccharomyces cerevisiae (BY4741/BY4742), a well-established model for studying cellular aging, we assessed GBE's effects on chronological lifespan, stress resistance, and reactive oxygen species (ROS). Active compounds in GBE aqueous solution were identified via LC-MS/MS and network pharmacology. A four-compound cocktail (G4C: quercetin, rutin, ginkgolide B, and isorhamnetin) was formulated based on pathway enrichment analysis. Mitochondrial function was evaluated via RNA-seq, oxygen consumption rate (OCR), membrane potential (ΔΨm), and mitochondrial ROS levels.\nRESULTS: GBE extended chronological lifespan in BY4741 by up to 73 %, enhanced oxidative and thermal stress resistance, and reduced ROS by 66 % in BY4741 and by 44 % in BY4742 strains. LC/MS analysis combining network pharmacology identified G4C components targeting longevity-related pathways. While individual compounds lacked efficacy, addition of G4C into medium improved oxidative stress resistance synergistically. G4C also extended lifespan by 40 % and reduced ROS by 46 % in yeast. RNA-seq revealed G4C downregulated oxidative phosphorylation genes. Functionally, G4C reduced mitochondrial ROS, preserved ΔΨm during aging, boosted OCR (basal/maximal respiration, ATP production), and modulated mitochondrial calcium, indicating enhanced mitochondrial function.\nCONCLUSION: GBE's anti-aging effects stem from synergistic actions of quercetin, rutin, ginkgolide B, and isorhamnetin. This multi-compound cocktail enhances mitochondrial function, offering a novel strategy for combating cellular aging. Our findings support network pharmacology-guided design of multi-component anti-aging therapeutics.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "11",
+            "month": "12",
+            "year": "2025"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, 610065, China.",
+            "display_name": "Yi Ding",
+            "fore_name": "Yi",
+            "initials": "Y",
+            "last_name": "Ding",
+            "orcid": null
+          },
+          {
+            "affiliation": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, 610065, China.",
+            "display_name": "Jingjing Li",
+            "fore_name": "Jingjing",
+            "initials": "J",
+            "last_name": "Li",
+            "orcid": null
+          },
+          {
+            "affiliation": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, 610065, China.",
+            "display_name": "Junlin Li",
+            "fore_name": "Junlin",
+            "initials": "J",
+            "last_name": "Li",
+            "orcid": null
+          },
+          {
+            "affiliation": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, 610065, China.",
+            "display_name": "Dengke Chen",
+            "fore_name": "Dengke",
+            "initials": "D",
+            "last_name": "Chen",
+            "orcid": null
+          },
+          {
+            "affiliation": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, 610065, China.",
+            "display_name": "Feifan Yu",
+            "fore_name": "Feifan",
+            "initials": "F",
+            "last_name": "Yu",
+            "orcid": null
+          },
+          {
+            "affiliation": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, 610065, China.",
+            "display_name": "Zhiyi Liu",
+            "fore_name": "Zhiyi",
+            "initials": "Z",
+            "last_name": "Liu",
+            "orcid": null
+          },
+          {
+            "affiliation": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, 610065, China.",
+            "display_name": "Yu Zhang",
+            "fore_name": "Yu",
+            "initials": "Y",
+            "last_name": "Zhang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, 610065, China.",
+            "display_name": "Yali Dai",
+            "fore_name": "Yali",
+            "initials": "Y",
+            "last_name": "Dai",
+            "orcid": null
+          },
+          {
+            "affiliation": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, 610065, China.",
+            "display_name": "Yating Huang",
+            "fore_name": "Yating",
+            "initials": "Y",
+            "last_name": "Huang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Key Laboratory of Bio-Resource and Eco-Environment of Ministry of Education, College of Life Sciences, Sichuan University, Chengdu, 610065, China. Electronic address: dangjinye@scu.edu.cn.",
+            "display_name": "Jinye Dang",
+            "fore_name": "Jinye",
+            "initials": "J",
+            "last_name": "Dang",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1016/j.bbrc.2025.153128",
+        "history_dates": [
+          {
+            "day": "1",
+            "hour": null,
+            "minute": null,
+            "month": "8",
+            "pub_status": "received",
+            "year": "2025"
+          },
+          {
+            "day": "7",
+            "hour": null,
+            "minute": null,
+            "month": "12",
+            "pub_status": "revised",
+            "year": "2025"
+          },
+          {
+            "day": "10",
+            "hour": null,
+            "minute": null,
+            "month": "12",
+            "pub_status": "accepted",
+            "year": "2025"
+          },
+          {
+            "day": "27",
+            "hour": "0",
+            "minute": "54",
+            "month": "12",
+            "pub_status": "medline",
+            "year": "2025"
+          },
+          {
+            "day": "14",
+            "hour": "0",
+            "minute": "39",
+            "month": "12",
+            "pub_status": "pubmed",
+            "year": "2025"
+          },
+          {
+            "day": "13",
+            "hour": "18",
+            "minute": "9",
+            "month": "12",
+            "pub_status": "entrez",
+            "year": "2025"
+          }
+        ],
+        "journal": "Biochemical and biophysical research communications",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": null,
+        "pmid": "41389615",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": 8,
+        "publication_model": "Print-Electronic",
+        "publication_month": "Jan",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "publication_year": 2026,
+        "title": "Network pharmacology-based cocktail of four Ginkgo biloba compounds enhances yeast mitochondrial function and longevity."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1016/j.phymed.2026.157941",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 8,
+          "route_score": 0
+        }
+      },
+      "pmid": "41720002",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41720002/",
+      "record": {
+        "abstract": "BACKGROUND: Liver fibrosis and acute myocardial infarction (AMI) tended to co-occur. Cellular senescence and an imbalanced immune microenvironment were reported to serve as shared pathological hallmarks. However, the key driver genes remained unelucidated and lacked common therapies. The traditional Chinese medicine Gualou (Trichosanthes kirilowii, TK) used for related symptoms, hinted at a dual-organ protective role, but its mechanism was unestablished.\nMETHODS: This study integrated bioinformatics analyses with experimental validation. First, differential-expression analysis, weighted gene co-expression network analysis and machine-learning algorithms were applied to publicly available transcriptomic datasets of liver fibrosis and AMI to identity hub genes. Subsequent immune infiltration analysis revealed immunological correlations between the two conditions. Single-cell RNA-seq data were interrogated to pinpoint a key gene. The coremine database was utilized to identify traditional Chinese medicines. In vivo, CCl₄-induced liver fibrosis and left-anterior-descending coronary-ligation-induced AMI mouse models were established. Low-, medium- and high-dose TK extract were administered orally. Interventions were assessed using histopathological staining, Western blot, ELISA, and flow cytometry to evaluate organ function, pathological changes, infarct size, fibrosis degree, inflammatory infiltration, and cellular senescence.\nRESULTS: Versican (VCAN) was identified as a key shared gene; its expression level correlated strongly with monocyte senescence signatures. In vivo experiments demonstrated that TK extract markedly ameliorated liver fibrosis and improved cardiac function, while simultaneously down-regulating VCAN expression. Mechanistic investigations revealed that TK extract, via VCAN suppression, modulated the senescence-associated secretory phenotype and decreased canonical senescence markers, thereby retarding monocyte senescence and concomitantly attenuating tissue injury and fibrotic deposition in both liver and heart.\nCONCLUSION: TK exerts bifunctional protection against liver fibrosis and AMI by targeting VCAN-mediated monocyte senescence.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "09",
+            "month": "02",
+            "year": "2026"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "Department of Gastroenterology, Chengdu University of Traditional Chinese Medicine Affiliated Hospital of Integrated Traditional Chinese and Western Medicine, Chengdu 610032, China; Department of Gastroenterology, Chengdu Integrated TCM & Western Medicine Hospital, Chengdu University of Traditional Chinese Medicine, Chengdu 610059, China.",
+            "display_name": "Zhengjie Li",
+            "fore_name": "Zhengjie",
+            "initials": "Z",
+            "last_name": "Li",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Gastroenterology, Chengdu University of Traditional Chinese Medicine Affiliated Hospital of Integrated Traditional Chinese and Western Medicine, Chengdu 610032, China; Department of Gastroenterology, Chengdu Integrated TCM & Western Medicine Hospital, Chengdu University of Traditional Chinese Medicine, Chengdu 610059, China.",
+            "display_name": "Siyu Wei",
+            "fore_name": "Siyu",
+            "initials": "S",
+            "last_name": "Wei",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Gastroenterology, Chengdu Integrated TCM & Western Medicine Hospital, Chengdu University of Traditional Chinese Medicine, Chengdu 610059, China.",
+            "display_name": "Guochuan Fu",
+            "fore_name": "Guochuan",
+            "initials": "G",
+            "last_name": "Fu",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Gastroenterology, Chengdu Integrated TCM & Western Medicine Hospital, Chengdu University of Traditional Chinese Medicine, Chengdu 610059, China.",
+            "display_name": "Rui Liu",
+            "fore_name": "Rui",
+            "initials": "R",
+            "last_name": "Liu",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Gastroenterology, Chengdu University of Traditional Chinese Medicine Affiliated Hospital of Integrated Traditional Chinese and Western Medicine, Chengdu 610032, China; Department of Gastroenterology, Chengdu Integrated TCM & Western Medicine Hospital, Chengdu University of Traditional Chinese Medicine, Chengdu 610059, China.",
+            "display_name": "Shun Zhang",
+            "fore_name": "Shun",
+            "initials": "S",
+            "last_name": "Zhang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Gastroenterology and Hepatology, Sichuan Provincial People's Hospital, School of Medicine, University of Electronic Science and Technology of China, Chengdu 610072, China. Electronic address: audiliu@163.com.",
+            "display_name": "Weihui Liu",
+            "fore_name": "Weihui",
+            "initials": "W",
+            "last_name": "Liu",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Gastroenterology, Chengdu Integrated TCM & Western Medicine Hospital, Chengdu University of Traditional Chinese Medicine, Chengdu 610059, China. Electronic address: pant414@163.com.",
+            "display_name": "Tao Pan",
+            "fore_name": "Tao",
+            "initials": "T",
+            "last_name": "Pan",
+            "orcid": null
+          },
+          {
+            "affiliation": "Clinical Biobank Center, General Hospital of Western Theater Command, Chengdu 610016, China. Electronic address: yaoleiz1978@163.com.",
+            "display_name": "Yaolei Zhang",
+            "fore_name": "Yaolei",
+            "initials": "Y",
+            "last_name": "Zhang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Gastroenterology, Chengdu Integrated TCM & Western Medicine Hospital, Chengdu University of Traditional Chinese Medicine, Chengdu 610059, China. Electronic address: xudongwen@cdutcm.edu.cn.",
+            "display_name": "Xudong Wen",
+            "fore_name": "Xudong",
+            "initials": "X",
+            "last_name": "Wen",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1016/j.phymed.2026.157941",
+        "history_dates": [
+          {
+            "day": "4",
+            "hour": null,
+            "minute": null,
+            "month": "11",
+            "pub_status": "received",
+            "year": "2025"
+          },
+          {
+            "day": "3",
+            "hour": null,
+            "minute": null,
+            "month": "2",
+            "pub_status": "revised",
+            "year": "2026"
+          },
+          {
+            "day": "7",
+            "hour": null,
+            "minute": null,
+            "month": "2",
+            "pub_status": "accepted",
+            "year": "2026"
+          },
+          {
+            "day": "13",
+            "hour": "6",
+            "minute": "52",
+            "month": "3",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "21",
+            "hour": "0",
+            "minute": "40",
+            "month": "2",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "20",
+            "hour": "18",
+            "minute": "12",
+            "month": "2",
+            "pub_status": "entrez",
+            "year": "2026"
+          }
+        ],
+        "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": null,
+        "pmid": "41720002",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": null,
+        "publication_model": "Print-Electronic",
+        "publication_month": "Apr",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_year": 2026,
+        "title": "Trichosanthes kirilowii extract alleviated liver fibrosis and acute myocardial infarction by inhibiting VCAN to restrain monocyte senescence: Insights from bioinformatic analyses and experimental validation."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1016/j.toxlet.2026.111849",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 9,
+          "route_score": 0
+        }
+      },
+      "pmid": "41620147",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41620147/",
+      "record": {
+        "abstract": "Wide exposure to perfluoroalkyl and polyfluoroalkyl substances (PFAS) poses a great risk to human reproductive health. Reproductive longevity is a major factor influencing the female reproductive cycle and affects women's healthy ageing. However, few studies have comprehensively evaluated the correlation between serum PFAS concentrations and female reproductive age, including menarche, reproductive longevity, and menopause. The purpose of this research is to investigate the correlation between serum PFAS levels and female reproductive age using linear regression models based on the National Health and Nutrition Examination Survey (NHANES) database. A total of 4743 participants were included in this analysis, and the results showed that age at menopause was inversely associated with perfluorooctanoic acid (PFOA) (β = -0.77, 95 % CI = -1.36, -0.18, P = 0.01), perfluorohexane sulfonic acid (PFHxS) (β = -1.07, 95 % CI = -1.53, -0.60, P < 0.001) and perfluorooctane sulfonic acid (PFOS) (β = -0.84, 95 % CI = -1.30, -0.38, P < 0.001). Moreover, the results showed that PFOS (β = -0.89, 95 % CI = -1.36, -0.42, P < 0.001), PFHxS (β = -1.08, 95 % CI = -1.55, -0.60, P < 0.001), and PFOA (β = -0.68, 95 % CI = -1.28, -0.08, P = 0.03) exposure were inversely related to reproductive longevity in women, exhibiting a strong dose-response trend. Evidence from the study indicates that exposure to PFAS may raise the risk of shortened reproductive longevity in women.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "29",
+            "month": "01",
+            "year": "2026"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "Department of Epidemiology, Institute for Applied Research in Public Health, School of Public Health, Nantong University, Nantong 226019, China.",
+            "display_name": "Anhui Ning",
+            "fore_name": "Anhui",
+            "initials": "A",
+            "last_name": "Ning",
+            "orcid": null
+          },
+          {
+            "affiliation": "Critical Care Medicine, Nantong Third People`s Hospital, Affiliated Nantong Hospital 3 of Nantong University, Nantong 226001, China; Department of Emergency, Nantong Third People`s Hospital, Affiliated Nantong Hospital 3 of Nantong University, Nantong 226001, China.",
+            "display_name": "Feng Shao",
+            "fore_name": "Feng",
+            "initials": "F",
+            "last_name": "Shao",
+            "orcid": null
+          },
+          {
+            "affiliation": "The First Medical Center, Chinese PLA General Hospital, Beijing 100853, China; Department of Internal Medicine, Chinese PLA No. 66325 Army Health Company, Beijing 102202, China.",
+            "display_name": "Qingzheng Yang",
+            "fore_name": "Qingzheng",
+            "initials": "Q",
+            "last_name": "Yang",
+            "orcid": null
+          },
+          {
+            "affiliation": "School of Public, Nantong University, Nantong 226019, China.",
+            "display_name": "Yiqian Ren",
+            "fore_name": "Yiqian",
+            "initials": "Y",
+            "last_name": "Ren",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, Institute for Applied Research in Public Health, School of Public Health, Nantong University, Nantong 226019, China.",
+            "display_name": "Shenxuan Zhou",
+            "fore_name": "Shenxuan",
+            "initials": "S",
+            "last_name": "Zhou",
+            "orcid": null
+          },
+          {
+            "affiliation": "Critical Care Medicine, Nantong Third People`s Hospital, Affiliated Nantong Hospital 3 of Nantong University, Nantong 226001, China; Department of Emergency, Nantong Third People`s Hospital, Affiliated Nantong Hospital 3 of Nantong University, Nantong 226001, China. Electronic address: ntlinfen@163.com.",
+            "display_name": "Jinfeng Lin",
+            "fore_name": "Jinfeng",
+            "initials": "J",
+            "last_name": "Lin",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, Institute for Applied Research in Public Health, School of Public Health, Nantong University, Nantong 226019, China. Electronic address: chuminjie@ntu.edu.cn.",
+            "display_name": "Minjie Chu",
+            "fore_name": "Minjie",
+            "initials": "M",
+            "last_name": "Chu",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, Institute for Applied Research in Public Health, School of Public Health, Nantong University, Nantong 226019, China. Electronic address: yan_zhang@ntu.edu.cn.",
+            "display_name": "Yan Zhang",
+            "fore_name": "Yan",
+            "initials": "Y",
+            "last_name": "Zhang",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1016/j.toxlet.2026.111849",
+        "history_dates": [
+          {
+            "day": "24",
+            "hour": null,
+            "minute": null,
+            "month": "7",
+            "pub_status": "received",
+            "year": "2025"
+          },
+          {
+            "day": "5",
+            "hour": null,
+            "minute": null,
+            "month": "1",
+            "pub_status": "revised",
+            "year": "2026"
+          },
+          {
+            "day": "28",
+            "hour": null,
+            "minute": null,
+            "month": "1",
+            "pub_status": "accepted",
+            "year": "2026"
+          },
+          {
+            "day": "7",
+            "hour": "1",
+            "minute": "37",
+            "month": "3",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "1",
+            "hour": "0",
+            "minute": "44",
+            "month": "2",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "31",
+            "hour": "19",
+            "minute": "16",
+            "month": "1",
+            "pub_status": "entrez",
+            "year": "2026"
+          }
+        ],
+        "journal": "Toxicology letters",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": null,
+        "pmid": "41620147",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": null,
+        "publication_model": "Print-Electronic",
+        "publication_month": "Mar",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_year": 2026,
+        "title": "Association between perfluoroalkyl and polyfluoroalkyl substances exposure and reproductive longevity for female in the United States: A population-based study."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1016/j.cger.2026.09.001",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 10,
+          "route_score": 0
+        }
+      },
+      "pmid": "43045248",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43045248/",
+      "record": {
+        "abstract": "Obesity in older adults is a complex, multifactorial condition requiring a comprehensive approach. Standard body mass index thresholds are less reliable in this population due to the obesity paradox, where moderate overweight may be protective. The coexistence of obesity and sarcopenia worsens frailty and mortality, making lean mass preservation essential. Lifestyle interventions like quality nutrition, resistance exercise, sleep, and stress management remain the foundation of care. Weight loss medications offer significant weight loss but risk accelerating muscle loss if used without structured support. Social determinants, including food access, income, and isolation, must be addressed for treatment to be truly effective.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "21",
+            "month": "10",
+            "year": "2026"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "Department of Internal Medicine, Herbert Wertheim FIU College of Medicine, Florida International University, 11200 SW, 8th Street, AHC2, Miami, FL 33199, USA. Electronic address: jcmora@fiu.edu.",
+            "display_name": "Jorge Camilo Mora",
+            "fore_name": "Jorge Camilo",
+            "initials": "JC",
+            "last_name": "Mora",
+            "orcid": null
+          },
+          {
+            "affiliation": "Medical Specialty Institute Department of Endocrinology, Primary Care Institute Center for Geriatric Medicine, Cleveland Clinic, Cleveland, OH, USA.",
+            "display_name": "Willy Marcos Valencia",
+            "fore_name": "Willy Marcos",
+            "initials": "WM",
+            "last_name": "Valencia",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1016/j.cger.2026.09.001",
+        "history_dates": [
+          {
+            "day": "18",
+            "hour": "17",
+            "minute": "32",
+            "month": "11",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "17",
+            "hour": "23",
+            "minute": "30",
+            "month": "11",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "17",
+            "hour": "20",
+            "minute": "55",
+            "month": "11",
+            "pub_status": "entrez",
+            "year": "2026"
+          }
+        ],
+        "journal": "Clinics in geriatric medicine",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": null,
+        "pmid": "43045248",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": null,
+        "publication_model": "Print-Electronic",
+        "publication_month": "Feb",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "publication_year": 2027,
+        "title": "Obesity in Aging."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1016/j.foodres.2025.117863",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 11,
+          "route_score": 0
+        }
+      },
+      "pmid": "41360552",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41360552/",
+      "record": {
+        "abstract": "Sugarcane, rich in bioactive phenolics, offers significant health benefits. This study isolated a phenolic extract from sugarcane (ESM) and characterized its composition via HPLC and NMR spectroscopy. ESM and five major constituent phenolics (gallic acid, epigallocatechin, quercitrin, catechol, and rutin) exhibited potent in vitro radical scavenging activities. In Caenorhabditis elegans, ESM extended oxidative stress lifespan by up to 29.24 %, reduced reactive oxygen species (ROS) accumulation by 39.94 %, and elevated antioxidant enzymes activities. Transcriptomics revealed ESM modulated longevity-related genes (e.g., hsp-70, gst-20, akt-1) and enriched pathways including longevity regulation, cytochrome P450 metabolism, lysosomal function, and glutathione metabolism. Additionally, ESM regulated the mRNA levels of daf-2 and daf-16 and their downstream genes without significant positive effect on the survival rates in daf-16 (mu86) null mutant worms. These findings demonstrated the potential of ESM as a functional food ingredient for mitigating oxidative stress and aging.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "11",
+            "month": "11",
+            "year": "2025"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "School of Food Science and Engineering, South China University of Technology, 381 Wushan Road, Guangzhou 510640, China; SCUT-Zhuhai Institute of Modern Industrial Innovation, Zhuhai 519175, China.",
+            "display_name": "Dong Yu-Hao",
+            "fore_name": "Dong",
+            "initials": "D",
+            "last_name": "Yu-Hao",
+            "orcid": null
+          },
+          {
+            "affiliation": "School of Food Science and Engineering, South China University of Technology, 381 Wushan Road, Guangzhou 510640, China; SCUT-Zhuhai Institute of Modern Industrial Innovation, Zhuhai 519175, China. Electronic address: chenc@scut.edu.cn.",
+            "display_name": "Chen Chun",
+            "fore_name": "Chen",
+            "initials": "C",
+            "last_name": "Chun",
+            "orcid": null
+          },
+          {
+            "affiliation": "School of Chemical Engineering and Light Industry, Guangdong University of Technology, Guangzhou 510006, China.",
+            "display_name": "Wang Ping-Ping",
+            "fore_name": "Wang",
+            "initials": "W",
+            "last_name": "Ping-Ping",
+            "orcid": null
+          },
+          {
+            "affiliation": "College of Biology and Food Engineering, Guangdong University of Petrochemical Technology, No. 1, Kechuang Road, Maonan District, Maoming 525000, China.",
+            "display_name": "Wang Chun",
+            "fore_name": "Wang",
+            "initials": "W",
+            "last_name": "Chun",
+            "orcid": null
+          },
+          {
+            "affiliation": "School of Food Science and Engineering, South China University of Technology, 381 Wushan Road, Guangzhou 510640, China; SCUT-Zhuhai Institute of Modern Industrial Innovation, Zhuhai 519175, China; Guangdong Province Key Laboratory for Green Processing of Natural Products and Product Safety, Engineering Research Center of Starch and Vegetable Protein Processing Ministry of Education, South China University of Technology, Guangzhou 510640, China; Overseas Expertise Introduction Center for Discipline Innovation of Food Nutrition and Human Health (111 Center), Guangzhou 510640, China. Electronic address: lfxfu@scut.edu.cn.",
+            "display_name": "Fu Xiong",
+            "fore_name": "Fu",
+            "initials": "F",
+            "last_name": "Xiong",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1016/j.foodres.2025.117863",
+        "history_dates": [
+          {
+            "day": "29",
+            "hour": null,
+            "minute": null,
+            "month": "7",
+            "pub_status": "received",
+            "year": "2025"
+          },
+          {
+            "day": "19",
+            "hour": null,
+            "minute": null,
+            "month": "10",
+            "pub_status": "revised",
+            "year": "2025"
+          },
+          {
+            "day": "10",
+            "hour": null,
+            "minute": null,
+            "month": "11",
+            "pub_status": "accepted",
+            "year": "2025"
+          },
+          {
+            "day": "9",
+            "hour": "0",
+            "minute": "32",
+            "month": "12",
+            "pub_status": "medline",
+            "year": "2025"
+          },
+          {
+            "day": "9",
+            "hour": "0",
+            "minute": "31",
+            "month": "12",
+            "pub_status": "pubmed",
+            "year": "2025"
+          },
+          {
+            "day": "8",
+            "hour": "20",
+            "minute": "55",
+            "month": "12",
+            "pub_status": "entrez",
+            "year": "2025"
+          }
+        ],
+        "journal": "Food research international (Ottawa, Ont.)",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": null,
+        "pmid": "41360552",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": 15,
+        "publication_model": "Print-Electronic",
+        "publication_month": "Jan",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_year": 2026,
+        "title": "Sugarcane extract enhances stress resilience and longevity in Caenorhabditis elegans: NMR structural elucidation and transcriptomic mechanisms."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1080/08037051.2026.2687984",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 12,
+          "route_score": 0
+        }
+      },
+      "pmid": "42265977",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42265977/",
+      "record": {
+        "abstract": "BACKGROUND: The global demographic shift has highlighted the co-occurrence of hypertension (HTN) and physical frailty, both of which severely impact the health outcomes and quality of life of middle-aged and older adults. This relationship remains underexplored in India's rapidly ageing population.\nMETHODS: We conducted a cross-sectional analysis using data from the Longitudinal Ageing Study in India (Wave 1), comprising a nationally representative sample of 66,606 participants. Physical frailty was assessed using a modified Fried phenotype. Multivariable logistic regression and the Karlson-Holm-Breen method were utilised to evaluate associations and quantify the mediating effect of additional comorbidities.\nRESULTS: The weighted prevalence of physical frailty among participants with HTN was 19.26% (95% CI: 18.43, 20.11). Multivariable analysis revealed that advanced age, lack of education, non-working status, underweight BMI, and presence of additional comorbidities were significantly associated with higher odds of frailty in HTN patients. Mediation analysis showed that additional comorbidities accounted for 21.31% of the total effect of HTN on frailty for all HTN cases, and 38.36% for previously diagnosed cases.\nCONCLUSION: Treating HTN in isolation might be insufficient for addressing functional decline. Healthcare policies and clinical practices must adopt comprehensive geriatric assessments that target patients' entire comorbid profiles, while prioritising interventions that address the modifiable risk factors.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "21",
+            "month": "06",
+            "year": "2026"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "Population Health Sciences Institute, Newcastle University, Newcastle upon Tyne, UK.",
+            "display_name": "Vansh Maheshwari",
+            "fore_name": "Vansh",
+            "initials": "V",
+            "last_name": "Maheshwari",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Community Medicine, ESI-PGIMSR & ESIC Medical College, Joka, Kolkata, India.",
+            "display_name": "Saurav Basu",
+            "fore_name": "Saurav",
+            "initials": "S",
+            "last_name": "Basu",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1080/08037051.2026.2687984",
+        "history_dates": [
+          {
+            "day": "22",
+            "hour": "13",
+            "minute": "43",
+            "month": "6",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "10",
+            "hour": "6",
+            "minute": "53",
+            "month": "6",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "10",
+            "hour": "2",
+            "minute": "13",
+            "month": "6",
+            "pub_status": "entrez",
+            "year": "2026"
+          }
+        ],
+        "journal": "Blood pressure",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": null,
+        "pmid": "42265977",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": null,
+        "publication_model": "Print-Electronic",
+        "publication_month": "Dec",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_year": 2026,
+        "title": "Associations between hypertension and frailty among middle-aged and older adults: evidence from the longitudinal ageing study in India."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1186/s12903-026-07737-5",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 13,
+          "route_score": 0
+        }
+      },
+      "pmid": "41572242",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41572242/",
+      "record": {
+        "abstract": "BACKGROUND: Oral health decline in later life is linked to poor nutrition, lower quality of life, and higher morbidity. Frailty, operationalized by the Frailty Index (FI), summarizes cumulative health deficits. Whether frailty predicts subsequent deterioration in oral health remains uncertain. METHODS: We analyzed data from the English Longitudinal Study of Ageing (ELSA). Participants aged ≥ 50 years who rated their oral health as “good” at wave 8 and had follow-up at wave 9 were included (n = 5,526). Oral-health decline was defined as a transition from “good” at baseline to “not good” at follow-up. FI was examined continuously and by quartiles. Cox proportional hazards models with progressive adjustment estimated hazard ratios (HRs) and 95% CIs. Linear trend across FI quartiles, restricted cubic splines, and prespecified subgroup/interaction analyses were conducted. RESULTS: Higher frailty predicted faster oral-health deterioration. In the fully adjusted model, each 1-point increase in FI was associated with a 3% higher hazard (HR = 1.03, 95% CI: 1.02–1.04; P < 0.001). Compared with the lowest FI quartile, HRs were 1.33 (95% CI: 1.00–1.77), 1.58 (1.16–2.14), and 2.26 (2.02–3.70) for quartiles 2–4, respectively (P-trend < 0.001). Spline analyses supported an approximately linear dose–response. Associations were broadly consistent across subgroups defined by age, sex, smoking, drinking, marital status, hypertension, diabetes, COPD, cancer, and depression, with no material effect modification. CONCLUSION: In a national cohort of older adults in England, greater frailty was independently associated with higher risk of oral-health decline over two years. Integrating oral-health assessment and prevention into frailty screening and management may help mitigate deterioration.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "23",
+            "month": "01",
+            "year": "2026"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "Department of Oral Implantology, The Affiliated Stomatological Hospital of Xuzhou Medical University, Xuzhou, Jiangsu, 221003, China.",
+            "display_name": "Huiyin Guo",
+            "fore_name": "Huiyin",
+            "initials": "H",
+            "last_name": "Guo",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Internal Medicine, Erasmus MC University Medical Center Rotterdam, Rotterdam, 3015GD, the Netherlands.",
+            "display_name": "Mengyuan Cai",
+            "fore_name": "Mengyuan",
+            "initials": "M",
+            "last_name": "Cai",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Oral Implantology, The Affiliated Stomatological Hospital of Xuzhou Medical University, Xuzhou, Jiangsu, 221003, China.",
+            "display_name": "Qixin Chen",
+            "fore_name": "Qixin",
+            "initials": "Q",
+            "last_name": "Chen",
+            "orcid": null
+          },
+          {
+            "affiliation": "School of Public Health, Ningxia Medical University, Yinchuan, Ningxia, 750004, China.",
+            "display_name": "Huqiang Dong",
+            "fore_name": "Huqiang",
+            "initials": "H",
+            "last_name": "Dong",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Digital Oral Diagnosis and Treatment Center, The Affiliated Stomatological Hospital of Xuzhou Medical University, Xuzhou, Jiangsu, 221003, China. 312131337@qq.com.",
+            "display_name": "Luming Wei",
+            "fore_name": "Luming",
+            "initials": "L",
+            "last_name": "Wei",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Oral Implantology, The Affiliated Stomatological Hospital of Xuzhou Medical University, Xuzhou, Jiangsu, 221003, China. shuiming99@126.com.",
+            "display_name": "Xiaoming Li",
+            "fore_name": "Xiaoming",
+            "initials": "X",
+            "last_name": "Li",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1186/s12903-026-07737-5",
+        "history_dates": [
+          {
+            "day": "1",
+            "hour": null,
+            "minute": null,
+            "month": "10",
+            "pub_status": "received",
+            "year": "2025"
+          },
+          {
+            "day": "14",
+            "hour": null,
+            "minute": null,
+            "month": "1",
+            "pub_status": "accepted",
+            "year": "2026"
+          },
+          {
+            "day": "27",
+            "hour": "12",
+            "minute": "36",
+            "month": "6",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "23",
+            "hour": "0",
+            "minute": "26",
+            "month": "1",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "22",
+            "hour": "23",
+            "minute": "48",
+            "month": "1",
+            "pub_status": "entrez",
+            "year": "2026"
+          },
+          {
+            "day": "23",
+            "hour": null,
+            "minute": null,
+            "month": "1",
+            "pub_status": "pmc-release",
+            "year": "2026"
+          }
+        ],
+        "journal": "BMC oral health",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": "PMC12911177",
+        "pmid": "41572242",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": 23,
+        "publication_model": "Electronic",
+        "publication_month": "Jan",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_year": 2026,
+        "title": "Frailty and oral health among middle-aged and older adults: findings from the English longitudinal study of ageing."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1002/advs.202515370",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 14,
+          "route_score": 0
+        }
+      },
+      "pmid": "41144719",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41144719/",
+      "record": {
+        "abstract": "Aging is recognized as a significant risk factor for chronic diseases. The decline in intestinal stem cells function is a critical contributor to intestinal aging, resulting in impaired intestinal homeostasis and increased vulnerability to age-related diseases. Medicago sativa L. (alfalfa) saponin are plant-derived bioactive compounds that are shown to have benefits in regulating oxidative stress and gut microbiota. However, the potential of alfalfa saponin (AS) to modulate intestinal aging and enhance intestinal stemness to maintain homeostasis remains insufficiently explored. In this study, the effects of AS on intestinal stemness in naturally aged mice and its underlying mechanisms involving gut microbiota regulation are examined. Antibiotic-mediated depletion of intestinal bacteria and fecal microbiota transplantation are employed to determine the specific role of the gut microbiota in mediating the effects of AS. Comprehensive multi-omics analyses revealed that AS significantly increased the abundance of Lactobacillus intestinalis (L. intestinalis). Notably, L. intestinalis is found to possess bile acids metabolic capabilities, producing ursodeoxycholic acid, which functions as an FXR antagonist to activate the Wnt signaling pathway and enhance intestinal stemness, thereby supporting intestinal homeostasis. These findings are validated in both intestinal organoids and naturally aged mice models. This study provides the first identification of a complete functional axis by which the metabolites of AS and L. intestinalis modulate intestinal stemness to mitigate intestinal aging, offering insights for the development of innovative natural product-based therapeutic strategies to promote healthy aging.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "27",
+            "month": "10",
+            "year": "2025"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "College of Animal Science and Technology, Henan Agricultural University, Zhengzhou, Henan, 450046, China.",
+            "display_name": "Mengqi Liu",
+            "fore_name": "Mengqi",
+            "initials": "M",
+            "last_name": "Liu",
+            "orcid": "0000-0002-9881-404X"
+          },
+          {
+            "affiliation": "College of Animal Science and Technology, Henan Agricultural University, Zhengzhou, Henan, 450046, China.",
+            "display_name": "Jiamin Sun",
+            "fore_name": "Jiamin",
+            "initials": "J",
+            "last_name": "Sun",
+            "orcid": null
+          },
+          {
+            "affiliation": "College of Animal Science and Technology, Henan Agricultural University, Zhengzhou, Henan, 450046, China.",
+            "display_name": "Zuyang Jia",
+            "fore_name": "Zuyang",
+            "initials": "Z",
+            "last_name": "Jia",
+            "orcid": null
+          },
+          {
+            "affiliation": "College of Animal Science and Technology, Henan Agricultural University, Zhengzhou, Henan, 450046, China.",
+            "display_name": "Yalei Cui",
+            "fore_name": "Yalei",
+            "initials": "Y",
+            "last_name": "Cui",
+            "orcid": null
+          },
+          {
+            "affiliation": "College of Animal Science and Technology, Henan Agricultural University, Zhengzhou, Henan, 450046, China.",
+            "display_name": "Xiaoyan Zhu",
+            "fore_name": "Xiaoyan",
+            "initials": "X",
+            "last_name": "Zhu",
+            "orcid": null
+          },
+          {
+            "affiliation": "College of Animal Science and Technology, Henan Agricultural University, Zhengzhou, Henan, 450046, China.",
+            "display_name": "Zhichang Wang",
+            "fore_name": "Zhichang",
+            "initials": "Z",
+            "last_name": "Wang",
+            "orcid": null
+          },
+          {
+            "affiliation": "College of Animal Science and Technology, Henan Agricultural University, Zhengzhou, Henan, 450046, China.",
+            "display_name": "Hao Sun",
+            "fore_name": "Hao",
+            "initials": "H",
+            "last_name": "Sun",
+            "orcid": null
+          },
+          {
+            "affiliation": "College of Animal Science and Technology, Henan Agricultural University, Zhengzhou, Henan, 450046, China.",
+            "display_name": "Boshuai Liu",
+            "fore_name": "Boshuai",
+            "initials": "B",
+            "last_name": "Liu",
+            "orcid": null
+          },
+          {
+            "affiliation": "College of Animal Science and Technology, Henan Agricultural University, Zhengzhou, Henan, 450046, China.",
+            "display_name": "Yinghua Shi",
+            "fore_name": "Yinghua",
+            "initials": "Y",
+            "last_name": "Shi",
+            "orcid": "0000-0003-0516-4234"
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1002/advs.202515370",
+        "history_dates": [
+          {
+            "day": "29",
+            "hour": null,
+            "minute": null,
+            "month": "9",
+            "pub_status": "revised",
+            "year": "2025"
+          },
+          {
+            "day": "12",
+            "hour": null,
+            "minute": null,
+            "month": "8",
+            "pub_status": "received",
+            "year": "2025"
+          },
+          {
+            "day": "19",
+            "hour": "18",
+            "minute": "33",
+            "month": "1",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "27",
+            "hour": "18",
+            "minute": "25",
+            "month": "10",
+            "pub_status": "pubmed",
+            "year": "2025"
+          },
+          {
+            "day": "27",
+            "hour": "15",
+            "minute": "33",
+            "month": "10",
+            "pub_status": "entrez",
+            "year": "2025"
+          },
+          {
+            "day": "27",
+            "hour": null,
+            "minute": null,
+            "month": "10",
+            "pub_status": "pmc-release",
+            "year": "2025"
+          }
+        ],
+        "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": "PMC12822443",
+        "pmid": "41144719",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": null,
+        "publication_model": "Print-Electronic",
+        "publication_month": "Jan",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_year": 2026,
+        "title": "Medicago Sativa L. Saponin-Driven Lactobacillus Intestinalis Restores Intestinal Stemness in Naturally Aged Mice via the Bile Acid-FXR-Wnt Signaling Axis."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1111/acel.70376",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 15,
+          "route_score": 0
+        }
+      },
+      "pmid": "41677077",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41677077/",
+      "record": {
+        "abstract": "Frailty emerges as the intermediate stage preceding disability, but there is a gap in molecular signatures for early detection of subclinical cellular changes, which could help predict frailty onset or the effectiveness of interventions. In this randomized, controlled study, we assessed phenotypical and functional changes in frail individuals before and after a 6-month multidomain lifestyle intervention (nutritional supplement and supervised exercise) vs habitual care. We also analyzed whole-blood methylome, including five epigenetic clocks, a DNA methylation-based telomere length estimator, and the Rate of Epigenetic Aging (REA). Between October 2019 and July 2022, we recruited 47 frail, community-dwelling individuals in Spain. Mean age was 80.2 years (SD 3.1) in the control group (CG; n = 19) and 80.5 years (4.3) in the intervention group (IG; n = 28). Compared with the CG, a significant reduction in frailty, assessed by the SHARE-FI score, was observed in the IG (p < 0.0001). The IG also showed improved grip strength (p = 0.0053), gait speed (p = 0.0125), the Tinetti score (p = 0.0031), and Barthel Index (p = 0.0484). The intervention was also associated with statistically significant improvements in nutritional blood markers, indicators of biological aging, including reduced DNAm PhenoAge (p = 0.0253) and preserved telomere length (p = 0.0246). REA using DNAm PhenoAge indicated an acceleration of epigenetic aging in the CG (p = 0.0300). Other epigenetic clocks showed nonsignificant changes. Our findings suggest potential geroprotective effects of a multidomain intervention and indicate that DNAm PhenoAge and methylation-based telomere length may serve as complementary markers for assessing health span-related changes in frail older adults. Trial Registration: This trial was retrospectively registered: NCT06975540.",
+        "article_dates": [],
+        "authors": [
+          {
+            "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain.",
+            "display_name": "Gloria Olaso-Gonzalez",
+            "fore_name": "Gloria",
+            "initials": "G",
+            "last_name": "Olaso-Gonzalez",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain.",
+            "display_name": "Fernando Millan-Domingo",
+            "fore_name": "Fernando",
+            "initials": "F",
+            "last_name": "Millan-Domingo",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Geriatric Medicine, Hospital Universitario de la Ribera, Valencia, Spain.",
+            "display_name": "Luis Garcia-Fernandez",
+            "fore_name": "Luis",
+            "initials": "L",
+            "last_name": "Garcia-Fernandez",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Geriatric Medicine, Hospital Universitario de la Ribera, Valencia, Spain.",
+            "display_name": "Elisa Garcia-Tercero",
+            "fore_name": "Elisa",
+            "initials": "E",
+            "last_name": "Garcia-Tercero",
+            "orcid": null
+          },
+          {
+            "affiliation": "Instituto de, Investigación Sanitaria La Fe, Valencia, Spain.",
+            "display_name": "Monica Cebrian",
+            "fore_name": "Monica",
+            "initials": "M",
+            "last_name": "Cebrian",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain.",
+            "display_name": "Cristina Garcia-Dominguez",
+            "fore_name": "Cristina",
+            "initials": "C",
+            "last_name": "Garcia-Dominguez",
+            "orcid": null
+          },
+          {
+            "affiliation": "INCLIVA, Health Research Institute, Valencia, Spain.",
+            "display_name": "Juan Antonio Carbonell",
+            "fore_name": "Juan Antonio",
+            "initials": "JA",
+            "last_name": "Carbonell",
+            "orcid": null
+          },
+          {
+            "affiliation": "EpiDisease S.L., Scientific Park, University of Valencia, Paterna, Spain.",
+            "display_name": "German Casabo-Valles",
+            "fore_name": "German",
+            "initials": "G",
+            "last_name": "Casabo-Valles",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain.",
+            "display_name": "Jose Luis Garcia-Gimenez",
+            "fore_name": "Jose Luis",
+            "initials": "JL",
+            "last_name": "Garcia-Gimenez",
+            "orcid": "0000-0001-7547-7872"
+          },
+          {
+            "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain.",
+            "display_name": "Eva Tamayo-Torres",
+            "fore_name": "Eva",
+            "initials": "E",
+            "last_name": "Tamayo-Torres",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain.",
+            "display_name": "Juan Gambini",
+            "fore_name": "Juan",
+            "initials": "J",
+            "last_name": "Gambini",
+            "orcid": null
+          },
+          {
+            "affiliation": "CIBER de Fragilidad y Envejecimiento Saludable (CIBERFES) ISCIII, Madrid, Spain.",
+            "display_name": "Francisco Jose Tarazona-Santabalbina",
+            "fore_name": "Francisco Jose",
+            "initials": "FJ",
+            "last_name": "Tarazona-Santabalbina",
+            "orcid": "0000-0003-4531-1446"
+          },
+          {
+            "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain.",
+            "display_name": "Jose Vina",
+            "fore_name": "Jose",
+            "initials": "J",
+            "last_name": "Vina",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Physiology, Faculty of Medicine, University of Valencia, Valencia, Spain.",
+            "display_name": "Maria Carmen Gomez-Cabrera",
+            "fore_name": "Maria Carmen",
+            "initials": "MC",
+            "last_name": "Gomez-Cabrera",
+            "orcid": "0000-0003-4000-1684"
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1111/acel.70376",
+        "history_dates": [
+          {
+            "day": "30",
+            "hour": null,
+            "minute": null,
+            "month": "12",
+            "pub_status": "revised",
+            "year": "2025"
+          },
+          {
+            "day": "5",
+            "hour": null,
+            "minute": null,
+            "month": "6",
+            "pub_status": "received",
+            "year": "2025"
+          },
+          {
+            "day": "3",
+            "hour": null,
+            "minute": null,
+            "month": "1",
+            "pub_status": "accepted",
+            "year": "2026"
+          },
+          {
+            "day": "12",
+            "hour": "12",
+            "minute": "50",
+            "month": "2",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "12",
+            "hour": "12",
+            "minute": "49",
+            "month": "2",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "12",
+            "hour": "7",
+            "minute": "44",
+            "month": "2",
+            "pub_status": "entrez",
+            "year": "2026"
+          },
+          {
+            "day": "12",
+            "hour": null,
+            "minute": null,
+            "month": "2",
+            "pub_status": "pmc-release",
+            "year": "2026"
+          }
+        ],
+        "journal": "Aging cell",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": "PMC12895478",
+        "pmid": "41677077",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": null,
+        "publication_model": "Print",
+        "publication_month": "Feb",
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "publication_year": 2026,
+        "title": "A Multidomain Lifestyle Intervention Is Associated With Improved Functional Trajectories and Favorable Changes in Epigenetic Aging Markers in Frail Older Adults: A Randomized Controlled Trial."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1038/s41467-026-76257-1",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 16,
+          "route_score": 0
+        }
+      },
+      "pmid": "42702600",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42702600/",
+      "record": {
+        "abstract": "Early-life nutrition may influence lifelong ageing, yet human evidence is scarce. Using Britain's postwar sugar rationing as a natural experiment, we examine its long-term effects in 64,809 United Kingdom Biobank participants. Exposure to sugar rationing during the first 1,000 days of life is associated with a 9% lower incidence of hallmark-related disease, with a hazard ratio of 0.91 and a 95% confidence interval of 0.88-0.94, and a 19% lower risk of all-cause mortality, with a hazard ratio of 0.81 and a 95% confidence interval of 0.69-0.93. Mediation analysis indicates that the survival association is statistically mediated, by approximately 60%, through differences in incident hallmark-related disease. Rationed individuals show 1.0-1.2-year younger biological ages across multiple clocks and lower organ ages, particularly in the lung, heart, and liver. Proteomic profiling identifies 47 altered proteins, with enrichment of adenosine monophosphate-activated protein kinase and longevity pathways and suppression of mechanistic target of rapamycin signaling. These findings are consistent with international recommendations to limit free or added sugars from the World Health Organization, United States Dietary Guidelines, and American Heart Association, and may inform policy discussions related to sugar taxation and infant food and marketing policies under the United Nations 2030 Agenda.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "31",
+            "month": "07",
+            "year": "2026"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "Bioscience and Biomedical Engineering Thrust, Systems Hub, The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, Guangdong, China. jzheng492@connect.hkust-gz.edu.cn.",
+            "display_name": "Jiazhen Zheng",
+            "fore_name": "Jiazhen",
+            "initials": "J",
+            "last_name": "Zheng",
+            "orcid": "0000-0003-0163-9175"
+          },
+          {
+            "affiliation": "School of Public Health and Preventive Medicine, Monash University, 553 St Kilda Rd, Melbourne, Australia.",
+            "display_name": "Zhen Zhou",
+            "fore_name": "Zhen",
+            "initials": "Z",
+            "last_name": "Zhou",
+            "orcid": null
+          },
+          {
+            "affiliation": "Biomedical Genetics Section, School of Medicine, Boston University, One Silber Way, Boston, MA, USA.",
+            "display_name": "Jinghan Huang",
+            "fore_name": "Jinghan",
+            "initials": "J",
+            "last_name": "Huang",
+            "orcid": "0000-0003-0628-6022"
+          },
+          {
+            "affiliation": "Faculty of Medicine and Health, The University of Sydney, Sydney, NSW, Australia.",
+            "display_name": "Qiang Tu",
+            "fore_name": "Qiang",
+            "initials": "Q",
+            "last_name": "Tu",
+            "orcid": null
+          },
+          {
+            "affiliation": "School of Public Health, LKS Faculty of Medicine, The University of Hong Kong, Hong Kong, China.",
+            "display_name": "Haisheng Wu",
+            "fore_name": "Haisheng",
+            "initials": "H",
+            "last_name": "Wu",
+            "orcid": "0009-0000-4011-0704"
+          },
+          {
+            "affiliation": "Cardiac and Vascular Center, The University of Hong Kong-Shenzhen Hospital, Shenzhen, China.",
+            "display_name": "Quan Yang",
+            "fore_name": "Quan",
+            "initials": "Q",
+            "last_name": "Yang",
+            "orcid": null
+          },
+          {
+            "affiliation": "School of Public Health, Brown University, Providence, Rhode Island, USA.",
+            "display_name": "Qi Qi",
+            "fore_name": "Qi",
+            "initials": "Q",
+            "last_name": "Qi",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Clinical Epidemiology and Health Economics, The University of Tokyo, Tokyo, Japan.",
+            "display_name": "Wenbo Huang",
+            "fore_name": "Wenbo",
+            "initials": "W",
+            "last_name": "Huang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Cardiology Division, Department of Medicine, The University of Hong Kong, Queen Mary Hospital, Hong Kong, China.",
+            "display_name": "Qingwen Ren",
+            "fore_name": "Qingwen",
+            "initials": "Q",
+            "last_name": "Ren",
+            "orcid": null
+          },
+          {
+            "affiliation": "Bioscience and Biomedical Engineering Thrust, Systems Hub, The Hong Kong University of Science and Technology (Guangzhou), Guangzhou, Guangdong, China.",
+            "display_name": "Junchun Shen",
+            "fore_name": "Junchun",
+            "initials": "J",
+            "last_name": "Shen",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Medicine, Friedrich-Alexander University (FAU) Erlangen-Nürnberg and Universitätsklinikum Erlangen, Erlangen, Germany.",
+            "display_name": "Xinlong Shi",
+            "fore_name": "Xinlong",
+            "initials": "X",
+            "last_name": "Shi",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Emergency Medicine, Second Affiliated Hospital, Zhejiang University School of Medicine, Hangzhou, China.",
+            "display_name": "Can Chen",
+            "fore_name": "Can",
+            "initials": "C",
+            "last_name": "Chen",
+            "orcid": "0009-0004-3703-1764"
+          },
+          {
+            "affiliation": "Department of Thyroid Surgery, The First Affiliated Hospital of Anhui Medical University, Hefei, Anhui, China. yangchuang_leipzig@outlook.com.",
+            "display_name": "Chuang Yang",
+            "fore_name": "Chuang",
+            "initials": "C",
+            "last_name": "Yang",
+            "orcid": "0000-0002-1405-0960"
+          },
+          {
+            "affiliation": "Department of Cardiovascular and Metabolic Medicine, University of Liverpool, Liverpool, Merseyside, UK.",
+            "display_name": "Daniel J Cuthbertson",
+            "fore_name": "Daniel J",
+            "initials": "DJ",
+            "last_name": "Cuthbertson",
+            "orcid": "0000-0002-6128-0822"
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1038/s41467-026-76257-1",
+        "history_dates": [
+          {
+            "day": "20",
+            "hour": null,
+            "minute": null,
+            "month": "9",
+            "pub_status": "received",
+            "year": "2025"
+          },
+          {
+            "day": "24",
+            "hour": null,
+            "minute": null,
+            "month": "7",
+            "pub_status": "accepted",
+            "year": "2026"
+          },
+          {
+            "day": "7",
+            "hour": "5",
+            "minute": "36",
+            "month": "9",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "7",
+            "hour": "5",
+            "minute": "35",
+            "month": "9",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "6",
+            "hour": "23",
+            "minute": "24",
+            "month": "9",
+            "pub_status": "entrez",
+            "year": "2026"
+          },
+          {
+            "day": "31",
+            "hour": null,
+            "minute": null,
+            "month": "7",
+            "pub_status": "pmc-release",
+            "year": "2026"
+          }
+        ],
+        "journal": "Nature communications",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": "PMC13547371",
+        "pmid": "42702600",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": 31,
+        "publication_model": "Electronic",
+        "publication_month": "Jul",
+        "publication_types": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "publication_year": 2026,
+        "title": "Early life sugar rationing and ageing related diseases, biological ageing and mortality."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1016/j.maturitas.2026.109092",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 17,
+          "route_score": 0
+        }
+      },
+      "pmid": "42679454",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42679454/",
+      "record": {
+        "abstract": "OBJECTIVES: To investigate associations between the use of dietary supplements and diabetes status, and to examine whether epigenetic aging biomarkers derived from DNA methylation statistically mediates these associations.\nSTUDY DESIGN: Cross-sectional analysis of adults participating in the National Health and Nutrition Examination Survey 1999-2002 with available data on use of dietary supplements, diabetes, and DNA methylation.\nMAIN OUTCOME MEASURES: Diabetes status was defined using self-reported diagnosis, use of glucose-lowering medication, fasting glucose, or hemoglobin A1c. Use of particular dietary supplements during the previous 30 days was analyzed as use versus non-use. Twelve epigenetic aging biomarkers derived from DNA methylation were evaluated. Survey-weighted logistic regression estimated associations with diabetes prevalence, and mediation analyses assessed indirect effects. Subgroup analyses were conducted across demographic, lifestyle, and clinical strata.\nRESULTS: Among 2381 participants, lycopene was the only supplement that remained associated with lower diabetes prevalence after full covariate adjustment and false discovery rate correction (odds ratio 0.092; 95% confidence interval 0.033-0.256; false discovery rate-adjusted P value = 0.003). Calcium, iodine, and molybdenum showed inverse associations before false discovery rate correction, but these associations were no longer significant after correction. Epigenetic aging biomarkers explained only a small proportion of the lycopene-diabetes association, with the largest mediation signals observed for GrimAgeMort, DunedinPoAm, and HorvathTelo. Several corrected indirect effects were also observed for calcium, iodine, and molybdenum, particularly through GrimAgeMort, but these findings were exploratory.\nCONCLUSIONS: The most robust supplement-related finding was that concerning the use of lycopene. Longitudinal studies with detailed exposure assessment and repeated DNA methylation measurements are needed.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "25",
+            "month": "08",
+            "year": "2026"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China.",
+            "display_name": "Jianping Wang",
+            "fore_name": "Jianping",
+            "initials": "J",
+            "last_name": "Wang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China.",
+            "display_name": "Changyue Lv",
+            "fore_name": "Changyue",
+            "initials": "C",
+            "last_name": "Lv",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China.",
+            "display_name": "Bing Pei",
+            "fore_name": "Bing",
+            "initials": "B",
+            "last_name": "Pei",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China.",
+            "display_name": "Ying Shi",
+            "fore_name": "Ying",
+            "initials": "Y",
+            "last_name": "Shi",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China.",
+            "display_name": "Yue Yu",
+            "fore_name": "Yue",
+            "initials": "Y",
+            "last_name": "Yu",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China.",
+            "display_name": "Yanjie Jia",
+            "fore_name": "Yanjie",
+            "initials": "Y",
+            "last_name": "Jia",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China.",
+            "display_name": "Yue Su",
+            "fore_name": "Yue",
+            "initials": "Y",
+            "last_name": "Su",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China.",
+            "display_name": "Yihan Zhang",
+            "fore_name": "Yihan",
+            "initials": "Y",
+            "last_name": "Zhang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China.",
+            "display_name": "Wenjing Wang",
+            "fore_name": "Wenjing",
+            "initials": "W",
+            "last_name": "Wang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China.",
+            "display_name": "Xinyuan Shen",
+            "fore_name": "Xinyuan",
+            "initials": "X",
+            "last_name": "Shen",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China.",
+            "display_name": "Siyi Li",
+            "fore_name": "Siyi",
+            "initials": "S",
+            "last_name": "Li",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China.",
+            "display_name": "Wenzhuo Zhu",
+            "fore_name": "Wenzhuo",
+            "initials": "W",
+            "last_name": "Zhu",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Endocrinology and Metabolic Diseases, Pingshan District People's Hospital of Shenzhen, Shenzhen, Guangdong, PR China.",
+            "display_name": "Lin Wang",
+            "fore_name": "Lin",
+            "initials": "L",
+            "last_name": "Wang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Endocrinology and Metabolic Diseases, Pingshan District People's Hospital of Shenzhen, Shenzhen, Guangdong, PR China.",
+            "display_name": "Cong Wang",
+            "fore_name": "Cong",
+            "initials": "C",
+            "last_name": "Wang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Endocrinology, Heilongjiang Provincial Hospital, Harbin, Heilongjiang, PR China.",
+            "display_name": "Lei Fan",
+            "fore_name": "Lei",
+            "initials": "L",
+            "last_name": "Fan",
+            "orcid": null
+          },
+          {
+            "affiliation": "School of Global Health, Chinese Center for Tropical Diseases Research, Shanghai Jiao Tong University School of Medicine, Shanghai, PR China. Electronic address: li.xiangwei@sjtu.edu.cn.",
+            "display_name": "Xiangwei Li",
+            "fore_name": "Xiangwei",
+            "initials": "X",
+            "last_name": "Li",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Endocrinology and Metabolic Diseases, Pingshan District People's Hospital of Shenzhen, Shenzhen, Guangdong, PR China. Electronic address: fengkunsz@163.com.",
+            "display_name": "Kun Feng",
+            "fore_name": "Kun",
+            "initials": "K",
+            "last_name": "Feng",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Epidemiology, School of Public Health, Harbin Medical University, Harbin, Heilongjiang, PR China. Electronic address: yifan.701@163.com.",
+            "display_name": "Fan Wang",
+            "fore_name": "Fan",
+            "initials": "F",
+            "last_name": "Wang",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1016/j.maturitas.2026.109092",
+        "history_dates": [
+          {
+            "day": "8",
+            "hour": null,
+            "minute": null,
+            "month": "5",
+            "pub_status": "received",
+            "year": "2026"
+          },
+          {
+            "day": "30",
+            "hour": null,
+            "minute": null,
+            "month": "7",
+            "pub_status": "revised",
+            "year": "2026"
+          },
+          {
+            "day": "19",
+            "hour": null,
+            "minute": null,
+            "month": "8",
+            "pub_status": "accepted",
+            "year": "2026"
+          },
+          {
+            "day": "15",
+            "hour": "23",
+            "minute": "34",
+            "month": "9",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "1",
+            "hour": "23",
+            "minute": "34",
+            "month": "9",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "1",
+            "hour": "18",
+            "minute": "1",
+            "month": "9",
+            "pub_status": "entrez",
+            "year": "2026"
+          }
+        ],
+        "journal": "Maturitas",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": null,
+        "pmid": "42679454",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": null,
+        "publication_model": "Print-Electronic",
+        "publication_month": "Oct",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_year": 2026,
+        "title": "Dietary supplements, epigenetic aging, and diabetes status: A cross-sectional NHANES study."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1186/s12872-026-06366-8",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 18,
+          "route_score": 0
+        }
+      },
+      "pmid": "42919143",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42919143/",
+      "record": {
+        "abstract": "BACKGROUND: Adults with prediabetes or diabetes and cardiovascular disease (CVD) face a substantial burden of premature mortality. Chronic inflammation, malnutrition and vascular aging are key pathways linking dysglycaemia and CVD to adverse outcomes. The Advanced Lung Cancer Inflammation Index (ALI) reflects systemic inflammation and nutritional status, while estimated pulse wave velocity (ePWV) serves as a surrogate of vascular aging. However, their independent and joint associations with mortality in dysglycemic adults with CVD remain unclear.\nMETHODS: NHANES 1999-2018 data comprising 101,316 participants were analyzed. After exclusions, adults ≥ 20 years with prediabetes/diabetes and CVD were included (n = 1,992). ALI and ePWV were analysed as continuous variables and cross-classified using maximally selected cut-points. Survey-weighted Cox models, restricted cubic splines and subgroup/sensitivity analyses were applied. Time-dependent receiver operating characteristic curves and C-indices were used to compare prognostic discrimination.\nRESULTS: Higher ALI was inversely associated with all-cause, cardiovascular, and premature mortality, whereas higher ePWV was positively associated with all-cause and cardiovascular mortality. Per 10-unit increment in ALI, fully adjusted hazard ratios (HRs) were 0.899 (95% CI 0.872-0.928) for all-cause mortality, 0.938 (0.885-0.995) for cardiovascular mortality, and 0.889 (0.837-0.945) for premature mortality. For ePWV, the corresponding HRs per 1 m/s increment were 1.139 (1.072-1.211) for all-cause mortality and 1.216 (1.102-1.341) for cardiovascular mortality. In joint analyses, combined ALI-ePWV categories showed a risk gradient: participants with high ALI/low ePWV had the lowest risks of all-cause mortality (HR 0.382, 95% CI 0.280-0.520), cardiovascular mortality (HR 0.379, 95% CI 0.228-0.630), and premature mortality (HR 0.402, 95% CI 0.245-0.659) compared with those with low ALI/high ePWV.\nCONCLUSIONS: ALI and ePWV provide complementary information on systemic inflammation-nutrition status and vascular ageing, and their combined categories define distinct risk strata for mortality in adults with dysglycaemia and CVD. Their combined categories may help characterize mortality-risk heterogeneity and inform future risk-assessment studies in this high-risk population.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "28",
+            "month": "07",
+            "year": "2026"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "Department of Cardiology, Quanzhou First Hospital Affiliated to Fujian Medical University, Quanzhou, 362000, China.",
+            "display_name": "Xicheng Zhang",
+            "fore_name": "Xicheng",
+            "initials": "X",
+            "last_name": "Zhang",
+            "orcid": null
+          },
+          {
+            "affiliation": "The Second School of Clinical Medicine, Guangzhou Medical University, Guangzhou, 511436, China.",
+            "display_name": "Jiajie Guo",
+            "fore_name": "Jiajie",
+            "initials": "J",
+            "last_name": "Guo",
+            "orcid": null
+          },
+          {
+            "affiliation": "Guizhou University of Traditional Chinese Medicine, Guiyang, 550025, China.",
+            "display_name": "Feng Luo",
+            "fore_name": "Feng",
+            "initials": "F",
+            "last_name": "Luo",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Emergency Medicine, Shanghai Sixth People's Hospital, Luoshan Section, Quanzhou, 362200, China.",
+            "display_name": "Danhua Zheng",
+            "fore_name": "Danhua",
+            "initials": "D",
+            "last_name": "Zheng",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Cardiology, The First Affiliated Hospital of Wannan Medical College, Wuhu, Anhui, 241001, China.",
+            "display_name": "Yuqing Zhang",
+            "fore_name": "Yuqing",
+            "initials": "Y",
+            "last_name": "Zhang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Cardiology, Quanzhou First Hospital Affiliated to Fujian Medical University, Quanzhou, 362000, China. chentianbao1010@163.com.",
+            "display_name": "Tianbao Chen",
+            "fore_name": "Tianbao",
+            "initials": "T",
+            "last_name": "Chen",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1186/s12872-026-06366-8",
+        "history_dates": [
+          {
+            "day": "5",
+            "hour": null,
+            "minute": null,
+            "month": "1",
+            "pub_status": "received",
+            "year": "2026"
+          },
+          {
+            "day": "24",
+            "hour": null,
+            "minute": null,
+            "month": "7",
+            "pub_status": "accepted",
+            "year": "2026"
+          },
+          {
+            "day": "24",
+            "hour": "5",
+            "minute": "35",
+            "month": "10",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "23",
+            "hour": "23",
+            "minute": "32",
+            "month": "10",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "23",
+            "hour": "20",
+            "minute": "39",
+            "month": "10",
+            "pub_status": "entrez",
+            "year": "2026"
+          },
+          {
+            "day": "28",
+            "hour": null,
+            "minute": null,
+            "month": "7",
+            "pub_status": "pmc-release",
+            "year": "2026"
+          }
+        ],
+        "journal": "BMC cardiovascular disorders",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": "PMC13692866",
+        "pmid": "42919143",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": 28,
+        "publication_model": "Electronic",
+        "publication_month": "Jul",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_year": 2026,
+        "title": "Associations of a nutrition-inflammation index and vascular aging with mortality in adults with diabetes or prediabetes and cardiovascular disease."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1073/pnas.2610287123",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 19,
+          "route_score": 0
+        }
+      },
+      "pmid": "42550905",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42550905/",
+      "record": {
+        "abstract": "Excess sugar consumption is implicated in multiple cancers through insulin resistance, chronic inflammation, and metabolic reprogramming, yet whether early-life sugar exposure causally shapes long-term cancer risk remains an open question. We exploit the abrupt end of United Kingdom sugar rationing in September 1953 as a natural experiment, analyzing 64,761 UK Biobank participants born 1951-1956. Cohorts whose first 1,000 d of life fell under rationing exhibit dose-dependent reductions in adult cancer incidence: liver/intrahepatic bile duct (IHBD) (hazard ratio 0.31), rectum (HR 0.60), lung (HR 0.59), prostate (HR 0.48), and breast (HR 0.64). We uncover two pathways through which this early-life exposure propagates across the life course. First, a behavioral pathway: Rationed cohorts consume less sugar, eat smaller quantities, and maintain healthier, more diverse diets five decades later, consistent with persistent taste preferences shaped during a critical developmental window. Second, a biological pathway: Rationed cohorts exhibit longer leukocyte telomere length ([Formula: see text]0.05 SD, approximately 2.2 fewer years of biological aging) and lower Granzyme B, indicating reduced chronic immune activation. These findings provide causal evidence linking early-life sugar intake to cancer and identify a behavioral pathway, consistent with persistent taste preferences, through which early nutritional environments may shape lifelong disease risk. The results carry direct implications for early-life nutrition and added-sugar policy.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "04",
+            "month": "08",
+            "year": "2026"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "College of Economics and Management, China Agricultural University, Beijing, China, 100083.",
+            "display_name": "Chen Zhu",
+            "fore_name": "Chen",
+            "initials": "C",
+            "last_name": "Zhu",
+            "orcid": "0000-0003-3582-9022"
+          },
+          {
+            "affiliation": "Faculty of Economics, University of Cambridge, Cambridge CB3 9DD, United Kingdom.",
+            "display_name": "Weilong Zhang",
+            "fore_name": "Weilong",
+            "initials": "W",
+            "last_name": "Zhang",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1073/pnas.2610287123",
+        "history_dates": [
+          {
+            "day": "9",
+            "hour": "15",
+            "minute": "22",
+            "month": "8",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "9",
+            "hour": "15",
+            "minute": "21",
+            "month": "8",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "4",
+            "hour": "14",
+            "minute": "2",
+            "month": "8",
+            "pub_status": "entrez",
+            "year": "2026"
+          },
+          {
+            "day": "4",
+            "hour": null,
+            "minute": null,
+            "month": "2",
+            "pub_status": "pmc-release",
+            "year": "2027"
+          }
+        ],
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": "PMC13462712",
+        "pmid": "42550905",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": 11,
+        "publication_model": "Print-Electronic",
+        "publication_month": "Aug",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_year": 2026,
+        "title": "Early-life sugar restriction causally reduces adult cancer incidence and slows biological aging."
+      }
+    },
+    {
+      "candidate_domains": [
+        "healthy_aging"
+      ],
+      "doi_url": "https://doi.org/10.1016/j.jep.2026.121777",
+      "domain_signals": {
+        "healthy_aging": {
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ],
+          "rank": 20,
+          "route_score": 0
+        }
+      },
+      "pmid": "42069158",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42069158/",
+      "record": {
+        "abstract": "ETHNOPHARMACOLOGICAL RELEVANCE: Dendrobium officinale Kimura et Migo (Tiepi Shihu), a yin-nourishing tonic in traditional Chinese medicine, has been historically used for health maintenance and longevity promotion.\nAIM OF THE STUDY: We evaluated the anti-aging effects of D. officinale whole powder (DOP) and a non-polysaccharide fraction (DOE) and explored underlying mechanisms focusing on conserved PI3K-AKT signaling.\nMATERIALS AND METHODS: Network pharmacology was applied to predict aging-related targets and enriched pathways. Anti-aging activity was assessed in yeast (Saccharomyces cerevisiae) and female flies (Drosophila melanogaster) using lifespan and healthspan assays, a high-sugar diet challenge, and pathway readouts via qRT-PCR and Western blotting. In RAW264.7 macrophages, the PI3K inhibitor LY294002 and the AKT inhibitor MK-2206 were used to evaluate pathway dependence.\nRESULTS: Network pharmacology identified 355 overlapping targets, enriched in PI3K-AKT, MAPK, Ras, and HIF-1 pathways. We found that dihydroconiferyl alcohol, homovanillyl alcohol, and taxifolin extended yeast lifespan, and these effects were abolished in yeast mutants defective in key aging-related genes. In flies, DOP extended female lifespan, improved climbing performance, and mitigated high-sugar diet-induced lifespan loss and hyperglycemia, accompanied by reduced AKT phosphorylation under dietary stress and enhanced FOXO-associated responses. DOE also extended lifespan, increased AKT/S6K phosphorylation and reduced FOXO in flies. D. officinale was associated with context-dependent modulation of innate immune-related gene expression. However, DOE suppressed AKT activity and increased FOXO in RAW264.7 cells; co-treatment with MK-2206 abolished DOE-induced changes.\nCONCLUSIONS: D. officinale exerts anti-aging effects in yeast and Drosophila models, while mammalian macrophages support a mechanistic role for context-dependent PI3K-AKT signaling regulation. Its distinct fractions act in a context-dependent manner, with AKT serving as a central regulatory node and FOXO-associated responses, supporting its ethnopharmacological use as a longevity-promoting herb.",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "day": "30",
+            "month": "04",
+            "year": "2026"
+          }
+        ],
+        "authors": [
+          {
+            "affiliation": "Institute of Interdisciplinary Integrative Medicine Research, Medical College of Nantong University, Nantong, 226019, China; Department of Pharmaceutical Botany, School of Pharmacy, Naval Medical University, Shanghai, 200433, China.",
+            "display_name": "Zhengqiong Sun",
+            "fore_name": "Zhengqiong",
+            "initials": "Z",
+            "last_name": "Sun",
+            "orcid": null
+          },
+          {
+            "affiliation": "Key Laboratory of Ethnic Medicine Resource Development and Utilization in Guizhou Province, School of Chinese Ethnic Medicine, Guizhou Minzu University, Guiyang, 550025, China.",
+            "display_name": "Min Jiang",
+            "fore_name": "Min",
+            "initials": "M",
+            "last_name": "Jiang",
+            "orcid": null
+          },
+          {
+            "affiliation": "Department of Pharmaceutical Botany, School of Pharmacy, Naval Medical University, Shanghai, 200433, China.",
+            "display_name": "Lei Li",
+            "fore_name": "Lei",
+            "initials": "L",
+            "last_name": "Li",
+            "orcid": null
+          },
+          {
+            "affiliation": "College of Pharmacy, Fujian University of Traditional Chinese Medicine, Fuzhou, 350122, China.",
+            "display_name": "Yongxing Chen",
+            "fore_name": "Yongxing",
+            "initials": "Y",
+            "last_name": "Chen",
+            "orcid": null
+          },
+          {
+            "affiliation": "College of Pharmaceutical Sciences, Guizhou University of Traditional Chinese Medicine. Guiyang, 550025, China. Electronic address: hyzlc@126.com.",
+            "display_name": "Lichun Zhao",
+            "fore_name": "Lichun",
+            "initials": "L",
+            "last_name": "Zhao",
+            "orcid": null
+          },
+          {
+            "affiliation": "Institute of Interdisciplinary Integrative Medicine Research, Medical College of Nantong University, Nantong, 226019, China; Department of Pharmaceutical Botany, School of Pharmacy, Naval Medical University, Shanghai, 200433, China. Electronic address: leizhang100@163.com.",
+            "display_name": "Lei Zhang",
+            "fore_name": "Lei",
+            "initials": "L",
+            "last_name": "Zhang",
+            "orcid": null
+          }
+        ],
+        "citation_status": "MEDLINE",
+        "doi": "10.1016/j.jep.2026.121777",
+        "history_dates": [
+          {
+            "day": "25",
+            "hour": null,
+            "minute": null,
+            "month": "1",
+            "pub_status": "received",
+            "year": "2026"
+          },
+          {
+            "day": "21",
+            "hour": null,
+            "minute": null,
+            "month": "4",
+            "pub_status": "revised",
+            "year": "2026"
+          },
+          {
+            "day": "24",
+            "hour": null,
+            "minute": null,
+            "month": "4",
+            "pub_status": "accepted",
+            "year": "2026"
+          },
+          {
+            "day": "30",
+            "hour": "0",
+            "minute": "33",
+            "month": "5",
+            "pub_status": "medline",
+            "year": "2026"
+          },
+          {
+            "day": "3",
+            "hour": "5",
+            "minute": "27",
+            "month": "5",
+            "pub_status": "pubmed",
+            "year": "2026"
+          },
+          {
+            "day": "2",
+            "hour": "19",
+            "minute": "13",
+            "month": "5",
+            "pub_status": "entrez",
+            "year": "2026"
+          }
+        ],
+        "journal": "Journal of ethnopharmacology",
+        "language": "eng",
+        "medline_date": null,
+        "pmcid": null,
+        "pmid": "42069158",
+        "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+        "publication_day": 15,
+        "publication_model": "Print-Electronic",
+        "publication_month": "Sep",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_year": 2026,
+        "title": "Dendrobium officinale extends lifespan in yeast and Drosophila via context-dependent PI3K-AKT modulation."
+      }
+    }
+  ],
+  "missing_pmids": [],
+  "package_type": "pubmed_candidate_metadata_shortlist",
+  "schema_version": "0.1",
+  "selection_policy": {
+    "cross_route_overlap_bonus_per_extra_route": 2,
+    "database_writes": false,
+    "per_domain_limit": 20,
+    "route_points": {
+      "business_relevance_radar": 1,
+      "clinical_radar": 2,
+      "frontier_radar": 3,
+      "journal_radar": 4
+    }
+  },
+  "source_dry_run": {
+    "date_window": {
+      "end": "2026-12-23",
+      "pubmed_date_field": "pdat",
+      "start": "2025-12-24"
+    },
+    "run_type": "pubmed_candidate_dry_run"
+  },
+  "summary": {
+    "fetched_records": 20,
+    "missing_records": 0,
+    "requested_unique_pmids": 20
+  }
+}

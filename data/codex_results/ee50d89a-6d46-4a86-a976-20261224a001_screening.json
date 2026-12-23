@@ -1,0 +1,106 @@
+{
+  "result_package_version": "1.0",
+  "generated_at": "2026-12-23T19:47:46.208684Z",
+  "execution_mode": "kimi_manual",
+  "source_task_package": {
+    "path": "D:/KimiData/kimi/Workspaces/文献速递工具/AI-Literature-Intelligence-System/data/codex_tasks/ee50d89a-6d46-4a86-a976-20261224a001_aging.json",
+    "sha256": "0099251f8da4c5a9eef7d7087e0f107b321b2d2f65a58e5c2cfb22ac28267034",
+    "batch_id": "ee50d89a-6d46-4a86-a976-20261224a001"
+  },
+  "prompt": {
+    "key": "paper_relevance",
+    "version": "1.0.0",
+    "output_schema_version": "1.0",
+    "prompt_spec_path": "D:/KimiData/kimi/Workspaces/文献速递工具/AI-Literature-Intelligence-System/config/prompts.v1.yaml",
+    "prompt_spec_sha256": "aeeec236b5c63df916c1925a40e51f8b93a1c1a3d606a9febf84fb6476f3fc61"
+  },
+  "summary": {
+    "total": 4,
+    "relevant": 4,
+    "irrelevant": 0,
+    "uncertain": 0,
+    "needs_human_review": 0
+  },
+  "results": [
+    {
+      "paper_id": 1,
+      "paper_task_id": "5b0b4687-a41c-494e-94fe-dd49cae61c08",
+      "pmid": "41677077",
+      "input_sha256": "3ec6d5b56195b59c7e062a0ab31e159adba440fc9b1e36165fff847ceea58675",
+      "output": {
+        "schema_version": "1.0",
+        "decision": "relevant",
+        "relevance_score": 0.99,
+        "matched_domain_codes": [
+          "healthy_aging"
+        ],
+        "reason": "直接涉及衰老、生物年龄、健康寿命或器官衰老，符合延衰领域。",
+        "confidence": 0.99,
+        "warnings": [
+          "小样本联合干预；不能将结果归因于某一种营养成分。"
+        ],
+        "needs_human_review": false
+      }
+    },
+    {
+      "paper_id": 2,
+      "paper_task_id": "6455e951-775f-434f-9e9a-6720fb75daac",
+      "pmid": "42702600",
+      "input_sha256": "d2e8049ac41ba89de4411379fff6ac988a10d7effbfd16ed42d602efa5257e3d",
+      "output": {
+        "schema_version": "1.0",
+        "decision": "relevant",
+        "relevance_score": 0.99,
+        "matched_domain_codes": [
+          "healthy_aging"
+        ],
+        "reason": "直接涉及衰老、生物年龄、健康寿命或器官衰老，符合延衰领域。",
+        "confidence": 0.99,
+        "warnings": [
+          "自然实验结果不等同于随机干预因果证据。"
+        ],
+        "needs_human_review": false
+      }
+    },
+    {
+      "paper_id": 3,
+      "paper_task_id": "185955b8-2b0c-475a-90f1-a25cf5ba300e",
+      "pmid": "41819088",
+      "input_sha256": "2852402f8615c3336055ab9c61cc0b4cab7c9a92a1dd0489313d5d142c93739c",
+      "output": {
+        "schema_version": "1.0",
+        "decision": "relevant",
+        "relevance_score": 0.99,
+        "matched_domain_codes": [
+          "healthy_aging"
+        ],
+        "reason": "直接涉及衰老、生物年龄、健康寿命或器官衰老，符合延衰领域。",
+        "confidence": 0.99,
+        "warnings": [
+          "动物长期给药结果不代表人体功效或安全性。"
+        ],
+        "needs_human_review": false
+      }
+    },
+    {
+      "paper_id": 4,
+      "paper_task_id": "d18fe756-bb69-4de9-822b-834362663c56",
+      "pmid": "41299092",
+      "input_sha256": "a77809ecc8755c2fa75783092cc862155223d5591ca33faba1ffa13b79346a92",
+      "output": {
+        "schema_version": "1.0",
+        "decision": "relevant",
+        "relevance_score": 0.99,
+        "matched_domain_codes": [
+          "healthy_aging"
+        ],
+        "reason": "直接涉及衰老、生物年龄、健康寿命或器官衰老，符合延衰领域。",
+        "confidence": 0.99,
+        "warnings": [
+          "观察性预测模型，不能作为干预有效性的替代证明。"
+        ],
+        "needs_human_review": false
+      }
+    }
+  ]
+}

@@ -1081,6 +1081,7 @@ def _archive_domain_counts(
     domains: list[dict[str, Any]],
     *,
     link_to_domain_pages: bool = False,
+    link_prefix: str = "",
 ) -> str:
     domain_by_code = {domain["code"]: domain for domain in domains}
     items = []
@@ -1089,7 +1090,7 @@ def _archive_domain_counts(
             continue
         label = f'{_e(domain_by_code[code]["short_name"])} {count} 篇'
         items.append(
-            f'<a href="{_e(domain_by_code[code]["slug"])}/">{label}</a>'
+            f'<a href="{_e(link_prefix + domain_by_code[code]["slug"])}/">{label}</a>'
             if link_to_domain_pages
             else f'<span>{label}</span>'
         )
@@ -1163,7 +1164,7 @@ def _render_archive_domain(
         and domain["code"] in papers_by_id[paper_id]["domain_codes"]
     ]
     domain_counts = _archive_domain_counts(
-        archive, domains, link_to_domain_pages=True
+        archive, domains, link_to_domain_pages=True, link_prefix="../"
     )
     body = f'''<main class="shell"><div class="breadcrumb"><a href="../../../index.html">首页</a><span>/</span><a href="../../index.html">历史速递</a><span>/</span><a href="../index.html">{_e(archive["edition_date"])}</a><span>/</span>{_e(domain["name"])}</div><section class="page-head"><span class="kicker">Weekly Edition · Domain</span><h1>{_e(domain["name"])}</h1><p>{_e(archive["edition_date"])} 期《{_e(archive["title"])}》在本领域收录的全部文献。</p><span class="page-count">本期{_e(domain["short_name"])} {len(papers)} 篇</span><div class="archive-domain-counts">{domain_counts}</div></section><div class="section-head"><div><h2>本期{_e(domain["name"])}文献</h2><p>仅展示该领域在本期收录的文献；点击文献进入独立详情页。</p></div><a class="view-all" href="../index.html">← 返回本期全部文献</a></div>{_paper_list(papers, domain_by_code, root="../../../")}</main>'''
     return _page(

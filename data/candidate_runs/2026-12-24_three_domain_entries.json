@@ -1,0 +1,4958 @@
+{
+  "schema_version": "0.1",
+  "run_type": "pubmed_candidate_dry_run",
+  "generated_at": "2026-12-24T01:28:24.507437+00:00",
+  "write_policy": "no_database_writes",
+  "date_window": {
+    "start": "2025-12-24",
+    "end": "2026-12-23",
+    "pubmed_date_field": "pdat"
+  },
+  "deduplication": {
+    "within_domain": "PMID union across candidate routes",
+    "historical_at_search_stage": "PMID exact match",
+    "doi": "deferred to EFetch/normalization stage",
+    "cross_domain": "retained as multi-domain membership",
+    "historical_pmid_count_loaded": 16
+  },
+  "summary": {
+    "query_count": 10,
+    "domain_count": 3,
+    "route_hit_count_sum": 16418,
+    "route_returned_count_sum": 1000,
+    "historical_duplicate_memberships": 5,
+    "capped_domain_candidates": 309,
+    "selected_domain_memberships": 595,
+    "global_unique_new_pmids": 594,
+    "cross_domain_pmid_count": 1
+  },
+  "cross_domain_candidates": [
+    {
+      "pmid": "41928432",
+      "domain_codes": [
+        "weight_management",
+        "musculoskeletal_health"
+      ]
+    }
+  ],
+  "domains": [
+    {
+      "domain_code": "healthy_aging",
+      "domain_name": "延衰",
+      "route_results": [
+        {
+          "route": "entry_3_natural_nutrition",
+          "query": "((aging[tiab] OR ageing[tiab] OR senescence[tiab] OR longevity[tiab] OR \"Aging\"[mh]) AND (\"Chinese herbal medicine\"[tiab] OR \"traditional Chinese medicine\"[tiab] OR \"natural products\"[tiab] OR phytochemical*[tiab] OR \"bioactive compounds\"[tiab] OR nutraceutical*[tiab] OR \"dietary supplements\"[tiab] OR nutrition[tiab] OR \"functional food\"[tiab] OR \"functional ingredients\"[tiab])) AND hasabstract NOT (editorial[pt] OR comment[pt] OR letter[pt] OR news[pt] OR retracted-publication[pt])",
+          "date_parameters": {
+            "mindate": "2025/12/24",
+            "maxdate": "2026/12/23",
+            "datetype": "pdat",
+            "sort": "relevance"
+          },
+          "configured_limit": 100,
+          "pubmed_total_count": 2122,
+          "returned_count": 100,
+          "pmids": [
+            "42419810",
+            "41618331",
+            "40971619",
+            "41943508",
+            "41707922",
+            "41371352",
+            "41389615",
+            "41720002",
+            "41620147",
+            "43045248",
+            "41360552",
+            "42265977",
+            "41572242",
+            "41144719",
+            "41677077",
+            "42702600",
+            "42679454",
+            "42919143",
+            "42550905",
+            "42069158",
+            "42393351",
+            "41963296",
+            "41596597",
+            "42218728",
+            "40972672",
+            "43082772",
+            "41456481",
+            "41905342",
+            "42797060",
+            "42601407",
+            "42537461",
+            "41804763",
+            "41285226",
+            "41574471",
+            "43122378",
+            "42971933",
+            "42518302",
+            "41986601",
+            "42263654",
+            "42048182",
+            "42196384",
+            "42709727",
+            "42544466",
+            "41543447",
+            "40931290",
+            "41453792",
+            "41525849",
+            "42372633",
+            "42263789",
+            "41462482",
+            "41537373",
+            "41812376",
+            "41819712",
+            "42982830",
+            "41537522",
+            "42119652",
+            "41515459",
+            "41574445",
+            "42815273",
+            "40202053",
+            "41804995",
+            "41843089",
+            "42305091",
+            "41680127",
+            "42104437",
+            "42275210",
+            "41620304",
+            "41319615",
+            "41707960",
+            "41161627",
+            "42796932",
+            "41828529",
+            "42401269",
+            "42524837",
+            "41297679",
+            "42102814",
+            "41609621",
+            "40959951",
+            "41520476",
+            "41491637",
+            "41653369",
+            "41601073",
+            "42343000",
+            "42398023",
+            "42184901",
+            "42296779",
+            "42852525",
+            "42507291",
+            "41108172",
+            "41539753",
+            "41985823",
+            "42664808",
+            "42600373",
+            "42197254",
+            "42074104",
+            "41599903",
+            "42768050",
+            "42541586",
+            "42050526",
+            "42667983"
+          ]
+        },
+        {
+          "route": "entry_4_priority_journals",
+          "query": "((\"Nat Aging\"[jour] OR \"Nature\"[jour] OR \"Science\"[jour] OR \"Cell\"[jour] OR \"Nat Metab\"[jour] OR \"Nat Commun\"[jour] OR \"Cell Metab\"[jour] OR \"Cell Stem Cell\"[jour] OR \"Nat Cell Biol\"[jour] OR \"Sci Adv\"[jour] OR \"Aging Cell\"[jour] OR \"GeroScience\"[jour] OR \"Nat Med\"[jour] OR \"Nat Biotechnol\"[jour] OR \"Nat Genet\"[jour] OR \"Nat Neurosci\"[jour] OR \"Nat Immunol\"[jour] OR \"Nat Microbiol\"[jour] OR \"Nat Chem Biol\"[jour] OR \"Sci Transl Med\"[jour] OR \"Sci Immunol\"[jour] OR \"Cell Rep\"[jour]) AND (\"Aging\"[mh] OR \"Longevity\"[mh] OR aging[tiab] OR ageing[tiab] OR longevity[tiab] OR lifespan[tiab] OR healthspan[tiab] OR \"cellular senescence\"[tiab] OR senolytic*[tiab] OR senomorphic*[tiab] OR \"biological age\"[tiab] OR \"epigenetic aging\"[tiab] OR \"aging biomarker*\"[tiab] OR \"brain aging\"[tiab] OR \"muscle aging\"[tiab] OR \"ovarian aging\"[tiab] OR \"skin aging\"[tiab] OR \"eye aging\"[tiab] OR \"ocular aging\"[tiab] OR \"immune aging\"[tiab] OR \"female aging\"[tiab] OR \"male aging\"[tiab] OR \"aging clock\"[tiab] OR \"epigenetic clock\"[tiab])) AND hasabstract NOT (editorial[pt] OR comment[pt] OR letter[pt] OR news[pt] OR retracted-publication[pt])",
+          "date_parameters": {
+            "mindate": "2025/12/24",
+            "maxdate": "2026/12/23",
+            "datetype": "pdat",
+            "sort": "relevance"
+          },
+          "configured_limit": 100,
+          "pubmed_total_count": 2043,
+          "returned_count": 100,
+          "pmids": [
+            "42842650",
+            "41610247",
+            "42875584",
+            "41819088",
+            "41299207",
+            "42810392",
+            "42607665",
+            "41792328",
+            "41297544",
+            "40768061",
+            "43026299",
+            "41299092",
+            "42686906",
+            "41931604",
+            "43161408",
+            "42525215",
+            "42053420",
+            "42062799",
+            "42839094",
+            "41527327",
+            "41482519",
+            "41372417",
+            "42203874",
+            "42726884",
+            "42581103",
+            "42335894",
+            "41991686",
+            "42448700",
+            "41906348",
+            "41571992",
+            "41087621",
+            "43015490",
+            "43063303",
+            "41616067",
+            "42607669",
+            "41862756",
+            "41991947",
+            "41851466",
+            "41491871",
+            "41665740",
+            "41747733",
+            "42393307",
+            "42399371",
+            "41785851",
+            "41714834",
+            "41243550",
+            "42135539",
+            "42423157",
+            "42612631",
+            "40526250",
+            "41963713",
+            "42374094",
+            "42649412",
+            "42162379",
+            "42629466",
+            "42397938",
+            "42957802",
+            "42216237",
+            "42399672",
+            "42671914",
+            "42503570",
+            "42848887",
+            "42693106",
+            "41421349",
+            "42665751",
+            "40973907",
+            "41545663",
+            "42721966",
+            "42463951",
+            "42919924",
+            "42120734",
+            "42102813",
+            "41610249",
+            "41014483",
+            "42310395",
+            "40580248",
+            "42135576",
+            "42308288",
+            "41792330",
+            "41731121",
+            "41444413",
+            "42135577",
+            "41917188",
+            "41184694",
+            "41514095",
+            "41249711",
+            "42642518",
+            "42265466",
+            "41389162",
+            "42778698",
+            "41998216",
+            "41979395",
+            "42362890",
+            "43038987",
+            "42839093",
+            "42162381",
+            "42642521",
+            "40304955",
+            "42527677",
+            "42106318"
+          ]
+        }
+      ],
+      "summary": {
+        "route_hit_count_sum": 4165,
+        "route_returned_count_sum": 200,
+        "unique_returned_before_history_dedupe": 200,
+        "cross_route_overlap_count": 0,
+        "historical_duplicate_count": 5,
+        "eligible_new_before_cap": 195,
+        "selected_new_after_cap": 195,
+        "capped_count": 0
+      },
+      "historical_duplicate_pmids": [
+        "41677077",
+        "42702600",
+        "41819088",
+        "41299092",
+        "42919924"
+      ],
+      "candidates": [
+        {
+          "pmid": "42419810",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41618331",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "40971619",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41943508",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41707922",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41371352",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41389615",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41720002",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41620147",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "43045248",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41360552",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42265977",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41572242",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41144719",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42679454",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42919143",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42550905",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42069158",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42393351",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41963296",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41596597",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42218728",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "40972672",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "43082772",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41456481",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41905342",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42797060",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42601407",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42537461",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41804763",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41285226",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41574471",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "43122378",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42971933",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42518302",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41986601",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42263654",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42048182",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42196384",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42709727",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42544466",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41543447",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "40931290",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41453792",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41525849",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42372633",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42263789",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41462482",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41537373",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41812376",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41819712",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42982830",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41537522",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42119652",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41515459",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41574445",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42815273",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "40202053",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41804995",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41843089",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42305091",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41680127",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42104437",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42275210",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41620304",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41319615",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41707960",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41161627",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42796932",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41828529",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42401269",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42524837",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41297679",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42102814",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41609621",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "40959951",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41520476",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41491637",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41653369",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41601073",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42343000",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42398023",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42184901",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42296779",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42852525",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42507291",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41108172",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41539753",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41985823",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42664808",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42600373",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42197254",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42074104",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "41599903",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42768050",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42541586",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42050526",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42667983",
+          "matched_routes": [
+            "entry_3_natural_nutrition"
+          ]
+        },
+        {
+          "pmid": "42842650",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41610247",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42875584",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41299207",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42810392",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42607665",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41792328",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41297544",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "40768061",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "43026299",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42686906",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41931604",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "43161408",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42525215",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42053420",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42062799",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42839094",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41527327",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41482519",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41372417",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42203874",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42726884",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42581103",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42335894",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41991686",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42448700",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41906348",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41571992",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41087621",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "43015490",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "43063303",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41616067",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42607669",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41862756",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41991947",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41851466",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41491871",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41665740",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41747733",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42393307",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42399371",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41785851",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41714834",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41243550",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42135539",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42423157",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42612631",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "40526250",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41963713",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42374094",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42649412",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42162379",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42629466",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42397938",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42957802",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42216237",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42399672",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42671914",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42503570",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42848887",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42693106",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41421349",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42665751",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "40973907",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41545663",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42721966",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42463951",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42120734",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42102813",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41610249",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41014483",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42310395",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "40580248",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42135576",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42308288",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41792330",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41731121",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41444413",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42135577",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41917188",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41184694",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41514095",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41249711",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42642518",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42265466",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41389162",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42778698",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41998216",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "41979395",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42362890",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "43038987",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42839093",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42162381",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42642521",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "40304955",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42527677",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        },
+        {
+          "pmid": "42106318",
+          "matched_routes": [
+            "entry_4_priority_journals"
+          ]
+        }
+      ]
+    },
+    {
+      "domain_code": "weight_management",
+      "domain_name": "体型管理",
+      "route_results": [
+        {
+          "route": "entry_1_tcm_constitution",
+          "query": "(( \"Medicine, Chinese Traditional\"[Mesh] OR \"Drugs, Chinese Herbal\"[Mesh] OR traditional Chinese medicine[tiab] OR Chinese herbal medicine[tiab] OR Chinese herbal formula*[tiab] OR Chinese medicine syndrome*[tiab] OR spleen deficiency[tiab] OR spleen qi deficiency[tiab] OR phlegm-dampness[tiab] OR dampness-phlegm[tiab] OR spleen-stomach deficiency[tiab] OR traditional Chinese diet[tiab] OR medicinal food[tiab] ) AND ( \"Obesity\"[Mesh] OR \"Overweight\"[Mesh] OR \"Weight Loss\"[Mesh] OR \"Body Weight\"[Mesh] OR obesity[tiab] OR overweight[tiab] OR weight management[tiab] OR weight loss[tiab] OR body fat[tiab] OR body composition[tiab] OR abdominal obesity[tiab] OR waist circumference[tiab] )) AND hasabstract NOT (editorial[pt] OR comment[pt] OR letter[pt] OR news[pt] OR retracted-publication[pt])",
+          "date_parameters": {
+            "mindate": "2025/12/24",
+            "maxdate": "2026/12/23",
+            "datetype": "pdat",
+            "sort": "relevance"
+          },
+          "configured_limit": 100,
+          "pubmed_total_count": 280,
+          "returned_count": 100,
+          "pmids": [
+            "42977007",
+            "42235715",
+            "42918464",
+            "42243495",
+            "42457559",
+            "41314045",
+            "41580165",
+            "41829894",
+            "41318048",
+            "42518349",
+            "43205065",
+            "42141777",
+            "42589476",
+            "42843668",
+            "42001289",
+            "42318949",
+            "42667971",
+            "42862796",
+            "43094757",
+            "41791624",
+            "42392815",
+            "41546589",
+            "41423154",
+            "41832685",
+            "43087111",
+            "42372811",
+            "41668850",
+            "42869805",
+            "42888395",
+            "42639770",
+            "42442643",
+            "42392775",
+            "41479521",
+            "42468370",
+            "42114577",
+            "41828369",
+            "42931000",
+            "42628827",
+            "41564986",
+            "41795970",
+            "41875737",
+            "40324631",
+            "42585680",
+            "41836293",
+            "42424678",
+            "41249758",
+            "42235381",
+            "42061563",
+            "42092473",
+            "41338112",
+            "41505913",
+            "42734214",
+            "42435090",
+            "42061084",
+            "42178075",
+            "42968160",
+            "42901065",
+            "41956232",
+            "42285238",
+            "43080394",
+            "41650505",
+            "41526672",
+            "41788172",
+            "42664590",
+            "42477650",
+            "42229378",
+            "43054218",
+            "42937752",
+            "41887381",
+            "41998125",
+            "42802147",
+            "42409346",
+            "42015786",
+            "41678096",
+            "42111807",
+            "41385953",
+            "41344519",
+            "42695398",
+            "41736436",
+            "42857337",
+            "41344523",
+            "42301351",
+            "42320088",
+            "41161626",
+            "41477982",
+            "42322762",
+            "42570804",
+            "41707811",
+            "43038532",
+            "42794540",
+            "41806558",
+            "42993329",
+            "41800106",
+            "41161624",
+            "41758269",
+            "41796614",
+            "42011592",
+            "42713456",
+            "42774076",
+            "42292217"
+          ]
+        },
+        {
+          "route": "entry_2_intake_gut_metabolism",
+          "query": "(( traditional Chinese medicine[tiab] OR Chinese herbal medicine[tiab] OR Chinese herbal formula*[tiab] OR Chinese medicine formula*[tiab] OR classical formula*[tiab] OR classical herbal formula*[tiab] OR Chinese herbal prescription*[tiab] OR ancient classical formula*[tiab] OR medicinal food[tiab] OR functional food*[tiab] OR Chinese dietary pattern*[tiab] OR traditional Chinese diet[tiab] OR acupuncture[tiab] OR natural product*[tiab] OR phytochemical*[tiab] ) AND ( \"Obesity\"[Mesh] OR \"Overweight\"[Mesh] OR \"Weight Loss\"[Mesh] OR \"Body Weight\"[Mesh] OR obesity[tiab] OR obese[tiab] OR overweight[tiab] OR weight management[tiab] OR weight loss[tiab] OR adiposity[tiab] OR body composition[tiab] OR obesity-related[tiab] OR obesity-associated[tiab] OR obese individual*[tiab] OR obese subject*[tiab] OR obese patient*[tiab] OR morbid obesity[tiab] OR visceral obesity[tiab] ) AND ( \"Appetite\"[Mesh] OR \"Appetite Regulation\"[Mesh] OR \"Digestion\"[Mesh] OR \"Gastrointestinal Motility\"[Mesh] OR \"Gastrointestinal Microbiome\"[Mesh] OR \"Intestinal Barrier Function\"[Mesh] OR appetite regulation[tiab] OR appetite[tiab] OR satiety[tiab] OR food intake[tiab] OR energy intake[tiab] OR gastrointestinal function[tiab] OR digestive function[tiab] OR gastric emptying[tiab] OR gut microbiota[tiab] OR gut microbiome[tiab] OR gut-brain axis[tiab] OR intestinal barrier[tiab] OR intestinal permeability[tiab] OR short-chain fatty acid*[tiab] )) AND hasabstract NOT (editorial[pt] OR comment[pt] OR letter[pt] OR news[pt] OR retracted-publication[pt])",
+          "date_parameters": {
+            "mindate": "2025/12/24",
+            "maxdate": "2026/12/23",
+            "datetype": "pdat",
+            "sort": "relevance"
+          },
+          "configured_limit": 100,
+          "pubmed_total_count": 276,
+          "returned_count": 100,
+          "pmids": [
+            "43126882",
+            "42311941",
+            "42235381",
+            "41423154",
+            "42044114",
+            "43142286",
+            "41482364",
+            "41338112",
+            "41752048",
+            "41889380",
+            "41352826",
+            "41650505",
+            "42776001",
+            "41717034",
+            "41736436",
+            "42393879",
+            "42409345",
+            "42518349",
+            "41508004",
+            "43147423",
+            "42662117",
+            "42528510",
+            "42404798",
+            "42127757",
+            "42020678",
+            "41828369",
+            "42435090",
+            "41876031",
+            "42075046",
+            "41626567",
+            "41523274",
+            "41819911",
+            "41787928",
+            "42584126",
+            "43105086",
+            "41385953",
+            "42156751",
+            "42841666",
+            "41462530",
+            "42706705",
+            "42406268",
+            "42358304",
+            "41478064",
+            "42292217",
+            "42137799",
+            "42181960",
+            "42131441",
+            "42509759",
+            "42494537",
+            "42232906",
+            "41752200",
+            "42630879",
+            "42074155",
+            "42434119",
+            "42677167",
+            "41909032",
+            "43220030",
+            "41344523",
+            "41526538",
+            "42940272",
+            "43080394",
+            "42322762",
+            "42415755",
+            "42016235",
+            "42229378",
+            "42448191",
+            "42544447",
+            "41646959",
+            "43113685",
+            "42272277",
+            "43094757",
+            "43038532",
+            "41942243",
+            "42277243",
+            "41788585",
+            "42713456",
+            "41508489",
+            "41580820",
+            "41517189",
+            "41619217",
+            "42727461",
+            "41898197",
+            "41705727",
+            "42928628",
+            "42838309",
+            "41850442",
+            "42501847",
+            "43041907",
+            "42428317",
+            "41724290",
+            "41482085",
+            "42815267",
+            "42884732",
+            "42195973",
+            "41982390",
+            "40816354",
+            "42912496",
+            "42636703",
+            "42527764",
+            "42797059"
+          ]
+        },
+        {
+          "route": "entry_3_adipose_energy_targets",
+          "query": "(( traditional Chinese medicine[tiab] OR Chinese herbal medicine[tiab] OR Chinese herbal formula*[tiab] OR Chinese medicine formula*[tiab] OR classical formula*[tiab] OR classical herbal formula*[tiab] OR Chinese herbal prescription*[tiab] OR ancient classical formula*[tiab] OR medicinal plant*[tiab] OR natural product*[tiab] OR phytochemical*[tiab] OR herbal extract*[tiab] OR functional food*[tiab] ) AND ( \"Adipose Tissue\"[Mesh] OR \"Adipocytes\"[Mesh] OR \"Obesity\"[Mesh] OR \"Overweight\"[Mesh] OR \"Adiposity\"[Mesh] OR \"Lipid Metabolism\"[Mesh] OR \"Lipolysis\"[Mesh] OR \"Lipogenesis\"[Mesh] OR \"Energy Metabolism\"[Mesh] OR \"Thermogenesis\"[Mesh] OR adipose tissue[tiab] OR adipocyte*[tiab] OR obesity[tiab] OR obese[tiab] OR overweight[tiab] OR obesity-related[tiab] OR obesity-associated[tiab] OR adiposity[tiab] OR lipid metabolism[tiab] OR fat metabolism[tiab] OR adipogenesis[tiab] OR lipogenesis[tiab] OR lipolysis[tiab] OR fat oxidation[tiab] OR fatty acid oxidation[tiab] OR beta-oxidation[tiab] OR β-oxidation[tiab] OR lipid biosynthesis[tiab] OR triglyceride metabolism[tiab] OR lipid accumulation[tiab] OR lipid droplet*[tiab] OR energy metabolism[tiab] OR energy expenditure[tiab] OR thermogenesis[tiab] ) AND ( mechanism*[tiab] OR molecular target*[tiab] OR signaling pathway*[tiab] OR AMPK[tiab] OR PPARgamma[tiab] OR PPAR-gamma[tiab] OR CEBPalpha[tiab] OR SREBP-1c[tiab] OR UCP1[tiab] OR PGC-1alpha[tiab] OR browning[tiab] OR adiponectin[tiab] OR AMPK signaling pathway[tiab] OR PI3K-Akt signaling pathway[tiab] OR PPAR signaling pathway[tiab] OR cAMP-PKA signaling pathway[tiab] OR mTOR signaling pathway[tiab] OR insulin signaling pathway[tiab] OR SREBP signaling pathway[tiab] OR network pharmacology[tiab] OR molecular docking[tiab] )) AND hasabstract NOT (editorial[pt] OR comment[pt] OR letter[pt] OR news[pt] OR retracted-publication[pt])",
+          "date_parameters": {
+            "mindate": "2025/12/24",
+            "maxdate": "2026/12/23",
+            "datetype": "pdat",
+            "sort": "relevance"
+          },
+          "configured_limit": 100,
+          "pubmed_total_count": 1325,
+          "returned_count": 100,
+          "pmids": [
+            "42137471",
+            "42183858",
+            "41691946",
+            "41683747",
+            "41521235",
+            "40349961",
+            "41025855",
+            "42534762",
+            "42101166",
+            "42359768",
+            "41928432",
+            "42640955",
+            "40660476",
+            "41429466",
+            "42276167",
+            "41992580",
+            "42947607",
+            "41962267",
+            "41338112",
+            "42748752",
+            "42356469",
+            "41115475",
+            "41486183",
+            "41389615",
+            "42588073",
+            "42884155",
+            "42629114",
+            "42695398",
+            "41806462",
+            "42850199",
+            "41814935",
+            "42790933",
+            "41628734",
+            "41735621",
+            "41297725",
+            "41505913",
+            "41546961",
+            "42446026",
+            "41548375",
+            "41687319",
+            "42776001",
+            "40999273",
+            "41795290",
+            "42628827",
+            "42366636",
+            "43027833",
+            "42744886",
+            "42767505",
+            "41507517",
+            "42126728",
+            "42312878",
+            "41867464",
+            "41285230",
+            "41061907",
+            "41795293",
+            "41947488",
+            "41751463",
+            "41067172",
+            "41506101",
+            "41150872",
+            "42616466",
+            "42637061",
+            "42589619",
+            "41951192",
+            "41901101",
+            "41614866",
+            "42161228",
+            "42998852",
+            "42705792",
+            "41275954",
+            "42722552",
+            "41539098",
+            "42166977",
+            "43068808",
+            "42489918",
+            "42401759",
+            "41046081",
+            "41769824",
+            "42172981",
+            "42874694",
+            "41709569",
+            "43064174",
+            "41876031",
+            "42302643",
+            "42248374",
+            "42364341",
+            "42431343",
+            "42451115",
+            "41214337",
+            "42246156",
+            "43107837",
+            "42061567",
+            "41462530",
+            "40886868",
+            "41679362",
+            "42357514",
+            "42295113",
+            "42417100",
+            "41431350",
+            "41886950"
+          ]
+        },
+        {
+          "route": "entry_4_regional_adipose",
+          "query": "(( \"Adipose Tissue\"[Mesh] OR \"Adipocytes\"[Mesh] OR \"Adipogenesis\"[Mesh] OR adipose depot*[tiab] OR fat depot*[tiab] OR depot-specific[tiab] OR depot-dependent[tiab] OR regional adipose tissue[tiab] OR regional fat distribution[tiab] OR visceral adipose tissue[tiab] OR subcutaneous adipose tissue[tiab] OR abdominal adipose tissue[tiab] OR gluteofemoral adipose[tiab] OR gluteal adipose[tiab] OR femoral adipose[tiab] OR adipose tissue[tiab] OR adipocyte*[tiab] OR adipose progenitor cell*[tiab] OR preadipocyte*[tiab] OR stromal vascular fraction[tiab] OR adipose tissue remodeling[tiab] OR cellular heterogeneity[tiab] OR cell population*[tiab] ) AND ( molecular mechanism*[tiab] OR molecular target*[tiab] OR signaling pathway*[tiab] OR gene expression[tiab] OR protein expression[tiab] OR transcription factor*[tiab] OR gene regulation[tiab] OR transcriptional regulation[tiab] OR cell signaling[tiab] OR single-cell RNA sequencing[tiab] OR single-cell transcriptom*[tiab] OR transcriptom*[tiab] OR proteom*[tiab] OR epigenetic regulation[tiab] OR AMPK[tiab] OR PPARgamma[tiab] OR PPAR-gamma[tiab] OR CEBPalpha[tiab] OR C/EBPalpha[tiab] OR SREBP-1c[tiab] OR UCP1[tiab] OR PGC-1alpha[tiab] OR LIFR[tiab] )) AND hasabstract NOT (editorial[pt] OR comment[pt] OR letter[pt] OR news[pt] OR retracted-publication[pt])",
+          "date_parameters": {
+            "mindate": "2025/12/24",
+            "maxdate": "2026/12/23",
+            "datetype": "pdat",
+            "sort": "relevance"
+          },
+          "configured_limit": 100,
+          "pubmed_total_count": 6513,
+          "returned_count": 100,
+          "pmids": [
+            "42101907",
+            "41071598",
+            "41397559",
+            "41319924",
+            "41742426",
+            "41946439",
+            "42261094",
+            "42827337",
+            "42483825",
+            "42049875",
+            "42893979",
+            "41761912",
+            "42228580",
+            "42555756",
+            "43049334",
+            "42201873",
+            "41898776",
+            "41534526",
+            "41533786",
+            "41218910",
+            "41318063",
+            "42650781",
+            "41845028",
+            "41752471",
+            "42813828",
+            "41662796",
+            "41977396",
+            "42431893",
+            "42538491",
+            "41576172",
+            "41663659",
+            "42585803",
+            "41864473",
+            "41453629",
+            "41597280",
+            "41823133",
+            "41482370",
+            "41501500",
+            "41770889",
+            "41197888",
+            "41397609",
+            "42507085",
+            "42695398",
+            "42834504",
+            "43109454",
+            "40983272",
+            "41896947",
+            "40202588",
+            "41299101",
+            "41529787",
+            "43042868",
+            "42409826",
+            "41832214",
+            "40643862",
+            "41621069",
+            "42616466",
+            "41650247",
+            "41412283",
+            "42557944",
+            "41669974",
+            "41989764",
+            "42206925",
+            "42504078",
+            "42867988",
+            "42083462",
+            "42914217",
+            "42100877",
+            "42420249",
+            "42337981",
+            "41869877",
+            "41276932",
+            "42155267",
+            "42865302",
+            "41274316",
+            "42556610",
+            "42693087",
+            "40216078",
+            "41712287",
+            "41524172",
+            "41600910",
+            "42403295",
+            "42545550",
+            "41790552",
+            "42179000",
+            "42474074",
+            "42831899",
+            "41936241",
+            "41511338",
+            "42314675",
+            "41872744",
+            "41224206",
+            "42692230",
+            "41590712",
+            "41962229",
+            "42125880",
+            "41249464",
+            "42396871",
+            "42363599",
+            "41963339",
+            "42202891"
+          ]
+        }
+      ],
+      "summary": {
+        "route_hit_count_sum": 8394,
+        "route_returned_count_sum": 400,
+        "unique_returned_before_history_dedupe": 374,
+        "cross_route_overlap_count": 24,
+        "historical_duplicate_count": 0,
+        "eligible_new_before_cap": 374,
+        "selected_new_after_cap": 200,
+        "capped_count": 174
+      },
+      "historical_duplicate_pmids": [],
+      "candidates": [
+        {
+          "pmid": "42977007",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42235715",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42918464",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42243495",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42457559",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41314045",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41580165",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41829894",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41318048",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42518349",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "43205065",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42141777",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42589476",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42843668",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42001289",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42318949",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42667971",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42862796",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "43094757",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41791624",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42392815",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41546589",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41423154",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41832685",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "43087111",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42372811",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41668850",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42869805",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42888395",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42639770",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42442643",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42392775",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41479521",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42468370",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42114577",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41828369",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42931000",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42628827",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "41564986",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41795970",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41875737",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "40324631",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42585680",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41836293",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42424678",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41249758",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42235381",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42061563",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42092473",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41338112",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism",
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "41505913",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "42734214",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42435090",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42061084",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42178075",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42968160",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42901065",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41956232",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42285238",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "43080394",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41650505",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41526672",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41788172",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42664590",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42477650",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42229378",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "43054218",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42937752",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41887381",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41998125",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42802147",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42409346",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42015786",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41678096",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42111807",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41385953",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41344519",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42695398",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_3_adipose_energy_targets",
+            "entry_4_regional_adipose"
+          ]
+        },
+        {
+          "pmid": "41736436",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42857337",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41344523",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42301351",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42320088",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41161626",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41477982",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42322762",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42570804",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41707811",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "43038532",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42794540",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41806558",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42993329",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41800106",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41161624",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41758269",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "41796614",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42011592",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42713456",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42774076",
+          "matched_routes": [
+            "entry_1_tcm_constitution"
+          ]
+        },
+        {
+          "pmid": "42292217",
+          "matched_routes": [
+            "entry_1_tcm_constitution",
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "43126882",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42311941",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42044114",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "43142286",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41482364",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41752048",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41889380",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41352826",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42776001",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism",
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "41717034",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42393879",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42409345",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41508004",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "43147423",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42662117",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42528510",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42404798",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42127757",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42020678",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41876031",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism",
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "42075046",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41626567",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41523274",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41819911",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41787928",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42584126",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "43105086",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42156751",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42841666",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41462530",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism",
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "42706705",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42406268",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42358304",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41478064",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42137799",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42181960",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42131441",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42509759",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42494537",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42232906",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41752200",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42630879",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42074155",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42434119",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42677167",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41909032",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "43220030",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41526538",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42940272",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42415755",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42016235",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42448191",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42544447",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41646959",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "43113685",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42272277",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41942243",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42277243",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41788585",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41508489",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41580820",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41517189",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41619217",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42727461",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41898197",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41705727",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42928628",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42838309",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41850442",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42501847",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "43041907",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42428317",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41724290",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41482085",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42815267",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42884732",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42195973",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "41982390",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "40816354",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42912496",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42636703",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42527764",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42797059",
+          "matched_routes": [
+            "entry_2_intake_gut_metabolism"
+          ]
+        },
+        {
+          "pmid": "42137471",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "42183858",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "41691946",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "41683747",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "41521235",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "40349961",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "41025855",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "42534762",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "42101166",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "42359768",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "41928432",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "42640955",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "40660476",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "41429466",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "42276167",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "41992580",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        },
+        {
+          "pmid": "42947607",
+          "matched_routes": [
+            "entry_3_adipose_energy_targets"
+          ]
+        }
+      ]
+    },
+    {
+      "domain_code": "musculoskeletal_health",
+      "domain_name": "肌骨关节",
+      "route_results": [
+        {
+          "route": "entry_1_gut_joint_association",
+          "query": "(( \"Gastrointestinal Microbiome\"[MeSH] OR \"gut microbiota\"[Title/Abstract] OR \"gut microbiome\"[Title/Abstract] OR \"intestinal microbiota\"[Title/Abstract] OR \"intestinal microbiome\"[Title/Abstract] OR \"gut dysbiosis\"[Title/Abstract] OR \"gut-joint axis\"[Title/Abstract] OR \"gut joint axis\"[Title/Abstract] OR Dysbiosis[MeSH] OR \"gut microbiota dysbiosis\"[Title/Abstract] ) AND ( \"Osteoarthritis, Knee\"[MeSH] OR \"knee osteoarthritis\"[Title/Abstract] OR \"osteoarthritis of the knee\"[Title/Abstract] OR \"knee osteoarthrosis\"[Title/Abstract] OR gonarthrosis[Title/Abstract] OR \"Arthritis, Rheumatoid\"[MeSH] OR \"rheumatoid arthritis\"[Title/Abstract] OR \"rheumatic arthritis\"[Title/Abstract] )) AND hasabstract NOT (editorial[pt] OR comment[pt] OR letter[pt] OR news[pt] OR retracted-publication[pt])",
+          "date_parameters": {
+            "mindate": "2025/12/24",
+            "maxdate": "2026/12/23",
+            "datetype": "pdat",
+            "sort": "relevance"
+          },
+          "configured_limit": 100,
+          "pubmed_total_count": 231,
+          "returned_count": 100,
+          "pmids": [
+            "41475979",
+            "41647244",
+            "41331985",
+            "41211636",
+            "42380955",
+            "42482368",
+            "42167887",
+            "41645116",
+            "42152323",
+            "41829888",
+            "41939435",
+            "42755648",
+            "41317812",
+            "41354462",
+            "41529011",
+            "43151342",
+            "41274275",
+            "41802371",
+            "41878919",
+            "42252471",
+            "41590678",
+            "42019389",
+            "41599649",
+            "42155948",
+            "41869362",
+            "42367778",
+            "41966923",
+            "42007373",
+            "43108174",
+            "41386096",
+            "42119567",
+            "42941833",
+            "42752905",
+            "42214222",
+            "42284975",
+            "41505190",
+            "42729556",
+            "42618450",
+            "42255681",
+            "42369718",
+            "41391795",
+            "42540216",
+            "42240746",
+            "41519319",
+            "41861106",
+            "41951653",
+            "42889391",
+            "42175487",
+            "41351294",
+            "41872951",
+            "42253976",
+            "42382782",
+            "42844588",
+            "42977004",
+            "42117456",
+            "42643694",
+            "41477154",
+            "42554007",
+            "42216352",
+            "42900335",
+            "41972162",
+            "41664340",
+            "41581926",
+            "42068629",
+            "42953051",
+            "42523644",
+            "41795863",
+            "42553854",
+            "43040411",
+            "41268593",
+            "41716676",
+            "42068580",
+            "42888947",
+            "42358128",
+            "42069320",
+            "42411656",
+            "43021973",
+            "42709376",
+            "42784248",
+            "41810506",
+            "42261372",
+            "42875867",
+            "42840421",
+            "43007593",
+            "41027803",
+            "42482584",
+            "41929505",
+            "41565649",
+            "42230351",
+            "42512634",
+            "42182071",
+            "42529164",
+            "41836754",
+            "42962373",
+            "41978838",
+            "41754097",
+            "42364302",
+            "42923033",
+            "41875758",
+            "42303095"
+          ]
+        },
+        {
+          "route": "entry_2_microbiome_mechanism",
+          "query": "(( \"microbial metabolites\"[Title/Abstract] OR \"microbial metabolite*\"[Title/Abstract] OR \"short-chain fatty acid*\"[Title/Abstract] OR butyrate[Title/Abstract] OR \"bile acid*\"[Title/Abstract] OR \"indole metabolite*\"[Title/Abstract] OR \"intestinal permeability\"[Title/Abstract] OR \"intestinal barrier\"[Title/Abstract] OR lipopolysaccharide[Title/Abstract] OR \"Th17\"[Title/Abstract] OR \"Th17 cell*\"[Title/Abstract] OR \"Treg\"[Title/Abstract] OR \"regulatory T cell*\"[Title/Abstract] ) AND ( \"Osteoarthritis, Knee\"[MeSH] OR \"knee osteoarthritis\"[Title/Abstract] OR \"osteoarthritis of the knee\"[Title/Abstract] OR \"knee osteoarthrosis\"[Title/Abstract] OR gonarthrosis[Title/Abstract] OR \"Arthritis, Rheumatoid\"[MeSH] OR \"rheumatoid arthritis\"[Title/Abstract] OR \"rheumatic arthritis\"[Title/Abstract] )) AND hasabstract NOT (editorial[pt] OR comment[pt] OR letter[pt] OR news[pt] OR retracted-publication[pt])",
+          "date_parameters": {
+            "mindate": "2025/12/24",
+            "maxdate": "2026/12/23",
+            "datetype": "pdat",
+            "sort": "relevance"
+          },
+          "configured_limit": 100,
+          "pubmed_total_count": 403,
+          "returned_count": 100,
+          "pmids": [
+            "41800958",
+            "42429989",
+            "42216352",
+            "41647244",
+            "41905457",
+            "42304100",
+            "41963521",
+            "42380955",
+            "41211636",
+            "41479108",
+            "41623018",
+            "42482368",
+            "42666347",
+            "41939435",
+            "42186185",
+            "42174416",
+            "41483617",
+            "41829888",
+            "41977136",
+            "41539099",
+            "42164485",
+            "41626561",
+            "41857650",
+            "42343451",
+            "41788296",
+            "42260739",
+            "42271628",
+            "41299138",
+            "42254018",
+            "42144710",
+            "42745475",
+            "41599649",
+            "41265816",
+            "42290138",
+            "42139358",
+            "42064052",
+            "41317812",
+            "42264056",
+            "42007373",
+            "42153983",
+            "42493077",
+            "41387154",
+            "42013646",
+            "41703739",
+            "42367778",
+            "42393256",
+            "41799642",
+            "43108174",
+            "41273531",
+            "41895049",
+            "41391795",
+            "43025125",
+            "42214222",
+            "41836391",
+            "42782280",
+            "42074103",
+            "41519319",
+            "41656985",
+            "42175487",
+            "41317620",
+            "41969824",
+            "41743706",
+            "42068580",
+            "42219042",
+            "41926284",
+            "41613114",
+            "41966923",
+            "41936742",
+            "41421286",
+            "41584341",
+            "41359100",
+            "42336114",
+            "41860697",
+            "42986374",
+            "41861515",
+            "42977004",
+            "42370522",
+            "41972162",
+            "41878157",
+            "42169643",
+            "42876702",
+            "42609494",
+            "41884988",
+            "42270592",
+            "42523644",
+            "42554007",
+            "41027803",
+            "42068629",
+            "42729556",
+            "41837479",
+            "42539559",
+            "41574607",
+            "42521538",
+            "42403925",
+            "41866335",
+            "41763351",
+            "42934005",
+            "41235809",
+            "42760959",
+            "41742157"
+          ]
+        },
+        {
+          "route": "entry_3_microbiome_intervention",
+          "query": "(( probiotic*[Title/Abstract] OR prebiotic*[Title/Abstract] OR synbiotic*[Title/Abstract] OR postbiotic*[Title/Abstract] OR \"fecal microbiota transplantation\"[Title/Abstract] OR \"faecal microbiota transplantation\"[Title/Abstract] OR \"microbiota modulation\"[Title/Abstract] OR \"microbiota intervention\"[Title/Abstract] OR \"microbiota-targeted\"[Title/Abstract] OR \"dietary fiber\"[Title/Abstract] OR \"dietary fibre\"[Title/Abstract] OR \"Chinese herbal medicine\"[Title/Abstract] OR \"Chinese herbal formula\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract] OR \"plant extract*\"[Title/Abstract] OR phytochemical*[Title/Abstract] OR \"natural product*\"[Title/Abstract] ) AND ( \"Osteoarthritis, Knee\"[MeSH] OR \"knee osteoarthritis\"[Title/Abstract] OR \"osteoarthritis of the knee\"[Title/Abstract] OR \"knee osteoarthrosis\"[Title/Abstract] OR gonarthrosis[Title/Abstract] OR \"Arthritis, Rheumatoid\"[MeSH] OR \"rheumatoid arthritis\"[Title/Abstract] OR \"rheumatic arthritis\"[Title/Abstract] )) AND hasabstract NOT (editorial[pt] OR comment[pt] OR letter[pt] OR news[pt] OR retracted-publication[pt])",
+          "date_parameters": {
+            "mindate": "2025/12/24",
+            "maxdate": "2026/12/23",
+            "datetype": "pdat",
+            "sort": "relevance"
+          },
+          "configured_limit": 100,
+          "pubmed_total_count": 232,
+          "returned_count": 100,
+          "pmids": [
+            "41647244",
+            "42482368",
+            "41597008",
+            "41829888",
+            "41788296",
+            "42167887",
+            "41939435",
+            "41317812",
+            "41529011",
+            "42439343",
+            "41211636",
+            "42156360",
+            "42019389",
+            "42155948",
+            "42611135",
+            "42499705",
+            "42007373",
+            "41514155",
+            "42849824",
+            "41581926",
+            "42253976",
+            "41599649",
+            "42214222",
+            "42175487",
+            "42815946",
+            "42540216",
+            "41878450",
+            "41898258",
+            "41519319",
+            "42729556",
+            "42977009",
+            "41359100",
+            "42492262",
+            "42554007",
+            "41928432",
+            "42382782",
+            "41495193",
+            "42051461",
+            "41584341",
+            "42553854",
+            "41680065",
+            "42240746",
+            "43159981",
+            "42261372",
+            "42525317",
+            "41546574",
+            "41761277",
+            "41958145",
+            "42977004",
+            "40444631",
+            "43166803",
+            "41242509",
+            "41708246",
+            "42068580",
+            "42268497",
+            "37592791",
+            "42523644",
+            "43086490",
+            "40935213",
+            "41421286",
+            "42645189",
+            "41910697",
+            "42720835",
+            "41978838",
+            "43007593",
+            "41716676",
+            "41572697",
+            "42987814",
+            "42588181",
+            "42923033",
+            "41343015",
+            "41978157",
+            "41978717",
+            "41543645",
+            "42230351",
+            "41689871",
+            "41683339",
+            "41754777",
+            "42512634",
+            "42191934",
+            "41646868",
+            "42786824",
+            "42033563",
+            "42875867",
+            "43179605",
+            "42284975",
+            "43163050",
+            "42231528",
+            "42827912",
+            "41875758",
+            "42112323",
+            "42514482",
+            "42184483",
+            "43155384",
+            "42866089",
+            "40492462",
+            "42221357",
+            "42439643",
+            "41939854",
+            "42837707"
+          ]
+        },
+        {
+          "route": "entry_4_bone_remodeling",
+          "query": "(( \"Bone Remodeling\"[MeSH] OR \"Osteoporosis\"[MeSH] OR \"Bone Diseases, Metabolic\"[MeSH] OR \"Osteoblasts\"[MeSH] OR \"Osteoclasts\"[MeSH] OR \"Osteocytes\"[MeSH] OR \"bone metabolism\"[Title/Abstract] OR \"bone remodeling\"[Title/Abstract] OR \"bone remodelling\"[Title/Abstract] OR \"bone formation\"[Title/Abstract] OR \"bone resorption\"[Title/Abstract] OR \"bone loss\"[Title/Abstract] OR \"bone turnover\"[Title/Abstract] OR \"bone homeostasis\"[Title/Abstract] OR \"bone health\"[Title/Abstract] OR osteoporosis[Title/Abstract] OR osteopenia[Title/Abstract] OR osteoblast*[Title/Abstract] OR osteoclast*[Title/Abstract] OR osteocyte*[Title/Abstract] OR osteogenesis[Title/Abstract] OR osteolysis[Title/Abstract] ) AND ( RANKL[Title/Abstract] OR \"receptor activator of nuclear factor kappa-B ligand\"[Title/Abstract] OR RANK[Title/Abstract] OR osteoprotegerin[Title/Abstract] OR OPG[Title/Abstract] OR \"Wnt signaling\"[Title/Abstract] OR \"Wnt/beta-catenin\"[Title/Abstract] OR \"BMP signaling\"[Title/Abstract] OR \"bone morphogenetic protein\"[Title/Abstract] OR sclerostin[Title/Abstract] OR SOST[Title/Abstract] OR \"NF-kappa B\"[Title/Abstract] OR \"MAPK signaling\"[Title/Abstract] OR \"PI3K-Akt signaling\"[Title/Abstract] OR \"osteoblast differentiation\"[Title/Abstract] OR \"osteoclast differentiation\"[Title/Abstract] OR osteoimmunology[Title/Abstract] OR \"bone immunity\"[Title/Abstract] OR \"bone marrow microenvironment\"[Title/Abstract] )) AND hasabstract NOT (editorial[pt] OR comment[pt] OR letter[pt] OR news[pt] OR retracted-publication[pt])",
+          "date_parameters": {
+            "mindate": "2025/12/24",
+            "maxdate": "2026/12/23",
+            "datetype": "pdat",
+            "sort": "relevance"
+          },
+          "configured_limit": 100,
+          "pubmed_total_count": 2993,
+          "returned_count": 100,
+          "pmids": [
+            "41454887",
+            "42926079",
+            "41992429",
+            "41698297",
+            "42350823",
+            "42373645",
+            "41618444",
+            "41830493",
+            "42215154",
+            "42176116",
+            "41325972",
+            "43093458",
+            "42448704",
+            "41903530",
+            "41680135",
+            "41071099",
+            "42576484",
+            "41841800",
+            "41596293",
+            "42151112",
+            "41516305",
+            "42492705",
+            "43091692",
+            "41170739",
+            "41814935",
+            "41522356",
+            "41242471",
+            "42341970",
+            "42489061",
+            "42081991",
+            "43181495",
+            "42157729",
+            "41956424",
+            "42019891",
+            "42705403",
+            "42162908",
+            "41757458",
+            "42055104",
+            "41862277",
+            "42087879",
+            "41466098",
+            "42700783",
+            "42731466",
+            "43102069",
+            "41550058",
+            "42193959",
+            "42103232",
+            "41548677",
+            "41950603",
+            "41683581",
+            "42152129",
+            "42951226",
+            "42462530",
+            "42069096",
+            "42431491",
+            "41888097",
+            "41974330",
+            "41026405",
+            "41905011",
+            "42870544",
+            "42544556",
+            "41837591",
+            "42125660",
+            "41566690",
+            "42692013",
+            "41177201",
+            "42390226",
+            "42036678",
+            "42637471",
+            "42229580",
+            "41386388",
+            "42691759",
+            "42266683",
+            "42186728",
+            "41250977",
+            "42782812",
+            "41350438",
+            "42485058",
+            "42208326",
+            "42570747",
+            "41571890",
+            "42062580",
+            "41690031",
+            "42520681",
+            "41518258",
+            "42874908",
+            "42692731",
+            "41905446",
+            "42216208",
+            "41308363",
+            "42743416",
+            "41593181",
+            "42126917",
+            "41349947",
+            "42559155",
+            "42278435",
+            "42425377",
+            "41529412",
+            "41031919",
+            "41764819"
+          ]
+        }
+      ],
+      "summary": {
+        "route_hit_count_sum": 3859,
+        "route_returned_count_sum": 400,
+        "unique_returned_before_history_dedupe": 335,
+        "cross_route_overlap_count": 49,
+        "historical_duplicate_count": 0,
+        "eligible_new_before_cap": 335,
+        "selected_new_after_cap": 200,
+        "capped_count": 135
+      },
+      "historical_duplicate_pmids": [],
+      "candidates": [
+        {
+          "pmid": "41475979",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41647244",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41331985",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41211636",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42380955",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42482368",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42167887",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41645116",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42152323",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41829888",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41939435",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42755648",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41317812",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41354462",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41529011",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "43151342",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41274275",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41802371",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41878919",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42252471",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41590678",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42019389",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41599649",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42155948",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41869362",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42367778",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41966923",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42007373",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "43108174",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41386096",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42119567",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42941833",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42752905",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42214222",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42284975",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41505190",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42729556",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42618450",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42255681",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42369718",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41391795",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42540216",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42240746",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41519319",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41861106",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41951653",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42889391",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42175487",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41351294",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41872951",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42253976",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42382782",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42844588",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42977004",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42117456",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42643694",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41477154",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42554007",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42216352",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42900335",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41972162",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41664340",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41581926",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42068629",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42953051",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42523644",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41795863",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42553854",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "43040411",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41268593",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41716676",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42068580",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42888947",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42358128",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42069320",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42411656",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "43021973",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42709376",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42784248",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41810506",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42261372",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42875867",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42840421",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "43007593",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41027803",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42482584",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41929505",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41565649",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42230351",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42512634",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42182071",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42529164",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41836754",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42962373",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41978838",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41754097",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42364302",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "42923033",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41875758",
+          "matched_routes": [
+            "entry_1_gut_joint_association",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42303095",
+          "matched_routes": [
+            "entry_1_gut_joint_association"
+          ]
+        },
+        {
+          "pmid": "41800958",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42429989",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41905457",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42304100",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41963521",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41479108",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41623018",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42666347",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42186185",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42174416",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41483617",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41977136",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41539099",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42164485",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41626561",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41857650",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42343451",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41788296",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42260739",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42271628",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41299138",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42254018",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42144710",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42745475",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41265816",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42290138",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42139358",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42064052",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42264056",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42153983",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42493077",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41387154",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42013646",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41703739",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42393256",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41799642",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41273531",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41895049",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "43025125",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41836391",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42782280",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42074103",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41656985",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41317620",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41969824",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41743706",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42219042",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41926284",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41613114",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41936742",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41421286",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41584341",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41359100",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism",
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42336114",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41860697",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42986374",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41861515",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42370522",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41878157",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42169643",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42876702",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42609494",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41884988",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42270592",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41837479",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42539559",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41574607",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42521538",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42403925",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41866335",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41763351",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42934005",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41235809",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "42760959",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41742157",
+          "matched_routes": [
+            "entry_2_microbiome_mechanism"
+          ]
+        },
+        {
+          "pmid": "41597008",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42439343",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42156360",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42611135",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42499705",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41514155",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42849824",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42815946",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41878450",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41898258",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42977009",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42492262",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41928432",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41495193",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42051461",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41680065",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "43159981",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "42525317",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41546574",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41761277",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41958145",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "40444631",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "43166803",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41242509",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        },
+        {
+          "pmid": "41708246",
+          "matched_routes": [
+            "entry_3_microbiome_intervention"
+          ]
+        }
+      ]
+    }
+  ],
+  "entry_configuration": {
+    "path": "config/domain_entry_queries.v1.json",
+    "entries": [
+      {
+        "route": "entry_3_natural_nutrition",
+        "name": "衰老主题 × 中药、天然产物及营养相关研究"
+      },
+      {
+        "route": "entry_4_priority_journals",
+        "name": "重点期刊 × 衰老主题"
+      },
+      {
+        "route": "entry_1_tcm_constitution",
+        "name": "中医体质与脾胃调养"
+      },
+      {
+        "route": "entry_2_intake_gut_metabolism",
+        "name": "控摄入、胃肠功能与肠道代谢"
+      },
+      {
+        "route": "entry_3_adipose_energy_targets",
+        "name": "脂肪代谢、能量消耗与分子靶点"
+      },
+      {
+        "route": "entry_4_regional_adipose",
+        "name": "局部脂肪分布的分子靶点与调控机制"
+      },
+      {
+        "route": "entry_1_gut_joint_association",
+        "name": "肠道菌群与关节疾病的关联"
+      },
+      {
+        "route": "entry_2_microbiome_mechanism",
+        "name": "肠道菌群相关作用机制"
+      },
+      {
+        "route": "entry_3_microbiome_intervention",
+        "name": "肠道菌群相关干预"
+      },
+      {
+        "route": "entry_4_bone_remodeling",
+        "name": "骨骼代谢与骨重塑机制"
+      }
+    ]
+  }
+}

@@ -7,16 +7,129 @@
       "domain_name": "延衰",
       "route": "entry_3_natural_nutrition",
       "name": "衰老主题 × 中药、天然产物及营养相关研究",
-      "limit": 50,
-      "query": "(aging[tiab] OR ageing[tiab] OR senescence[tiab] OR longevity[tiab] OR \"Aging\"[mh]) AND (\"Chinese herbal medicine\"[tiab] OR \"traditional Chinese medicine\"[tiab] OR \"natural products\"[tiab] OR phytochemical*[tiab] OR \"bioactive compounds\"[tiab] OR nutraceutical*[tiab] OR \"dietary supplements\"[tiab] OR nutrition[tiab] OR \"functional food\"[tiab] OR \"functional ingredients\"[tiab])"
+      "limit": 100,
+      "query": "(aging[tiab] OR ageing[tiab] OR senescence[tiab] OR longevity[tiab] OR \"Aging\"[mh]) AND (\"Chinese herbal medicine\"[tiab] OR \"traditional Chinese medicine\"[tiab] OR \"natural products\"[tiab] OR phytochemical*[tiab] OR \"bioactive compounds\"[tiab] OR nutraceutical*[tiab] OR \"dietary supplements\"[tiab] OR nutrition[tiab] OR \"functional food\"[tiab] OR \"functional ingredients\"[tiab])",
+      "quota": {
+        "min": 0,
+        "max": 10
+      }
     },
     {
       "domain_code": "healthy_aging",
       "domain_name": "延衰",
       "route": "entry_4_priority_journals",
       "name": "重点期刊 × 衰老主题",
-      "limit": 50,
-      "query": "(\"Nat Aging\"[jour] OR \"Nature\"[jour] OR \"Science\"[jour] OR \"Cell\"[jour] OR \"Nat Metab\"[jour] OR \"Nat Commun\"[jour] OR \"Cell Metab\"[jour] OR \"Cell Stem Cell\"[jour] OR \"Nat Cell Biol\"[jour] OR \"Sci Adv\"[jour] OR \"Aging Cell\"[jour] OR \"GeroScience\"[jour] OR \"Nat Med\"[jour] OR \"Nat Biotechnol\"[jour] OR \"Nat Genet\"[jour] OR \"Nat Neurosci\"[jour] OR \"Nat Immunol\"[jour] OR \"Nat Microbiol\"[jour] OR \"Nat Chem Biol\"[jour] OR \"Sci Transl Med\"[jour] OR \"Sci Immunol\"[jour] OR \"Cell Rep\"[jour]) AND (\"Aging\"[mh] OR \"Longevity\"[mh] OR aging[tiab] OR ageing[tiab] OR longevity[tiab] OR lifespan[tiab] OR healthspan[tiab] OR \"cellular senescence\"[tiab] OR senolytic*[tiab] OR senomorphic*[tiab] OR \"biological age\"[tiab] OR \"epigenetic aging\"[tiab] OR \"aging biomarker*\"[tiab] OR \"brain aging\"[tiab] OR \"muscle aging\"[tiab] OR \"ovarian aging\"[tiab] OR \"skin aging\"[tiab] OR \"eye aging\"[tiab] OR \"ocular aging\"[tiab] OR \"immune aging\"[tiab] OR \"female aging\"[tiab] OR \"male aging\"[tiab] OR \"aging clock\"[tiab] OR \"epigenetic clock\"[tiab])"
+      "limit": 100,
+      "query": "(\"Nat Aging\"[jour] OR \"Nature\"[jour] OR \"Science\"[jour] OR \"Cell\"[jour] OR \"Nat Metab\"[jour] OR \"Nat Commun\"[jour] OR \"Cell Metab\"[jour] OR \"Cell Stem Cell\"[jour] OR \"Nat Cell Biol\"[jour] OR \"Sci Adv\"[jour] OR \"Aging Cell\"[jour] OR \"GeroScience\"[jour] OR \"Nat Med\"[jour] OR \"Nat Biotechnol\"[jour] OR \"Nat Genet\"[jour] OR \"Nat Neurosci\"[jour] OR \"Nat Immunol\"[jour] OR \"Nat Microbiol\"[jour] OR \"Nat Chem Biol\"[jour] OR \"Sci Transl Med\"[jour] OR \"Sci Immunol\"[jour] OR \"Cell Rep\"[jour]) AND (\"Aging\"[mh] OR \"Longevity\"[mh] OR aging[tiab] OR ageing[tiab] OR longevity[tiab] OR lifespan[tiab] OR healthspan[tiab] OR \"cellular senescence\"[tiab] OR senolytic*[tiab] OR senomorphic*[tiab] OR \"biological age\"[tiab] OR \"epigenetic aging\"[tiab] OR \"aging biomarker*\"[tiab] OR \"brain aging\"[tiab] OR \"muscle aging\"[tiab] OR \"ovarian aging\"[tiab] OR \"skin aging\"[tiab] OR \"eye aging\"[tiab] OR \"ocular aging\"[tiab] OR \"immune aging\"[tiab] OR \"female aging\"[tiab] OR \"male aging\"[tiab] OR \"aging clock\"[tiab] OR \"epigenetic clock\"[tiab])",
+      "quota": {
+        "min": 0,
+        "max": 10
+      }
+    },
+    {
+      "domain_code": "weight_management",
+      "domain_name": "体型管理",
+      "route": "entry_1_tcm_constitution",
+      "name": "中医体质与脾胃调养",
+      "limit": 100,
+      "quota": {
+        "min": 0,
+        "max": 1
+      },
+      "query": "( \"Medicine, Chinese Traditional\"[Mesh] OR \"Drugs, Chinese Herbal\"[Mesh] OR traditional Chinese medicine[tiab] OR Chinese herbal medicine[tiab] OR Chinese herbal formula*[tiab] OR Chinese medicine syndrome*[tiab] OR spleen deficiency[tiab] OR spleen qi deficiency[tiab] OR phlegm-dampness[tiab] OR dampness-phlegm[tiab] OR spleen-stomach deficiency[tiab] OR traditional Chinese diet[tiab] OR medicinal food[tiab] ) AND ( \"Obesity\"[Mesh] OR \"Overweight\"[Mesh] OR \"Weight Loss\"[Mesh] OR \"Body Weight\"[Mesh] OR obesity[tiab] OR overweight[tiab] OR weight management[tiab] OR weight loss[tiab] OR body fat[tiab] OR body composition[tiab] OR abdominal obesity[tiab] OR waist circumference[tiab] )"
+    },
+    {
+      "domain_code": "weight_management",
+      "domain_name": "体型管理",
+      "route": "entry_2_intake_gut_metabolism",
+      "name": "控摄入、胃肠功能与肠道代谢",
+      "limit": 100,
+      "quota": {
+        "min": 3,
+        "max": 5
+      },
+      "query": "( traditional Chinese medicine[tiab] OR Chinese herbal medicine[tiab] OR Chinese herbal formula*[tiab] OR Chinese medicine formula*[tiab] OR classical formula*[tiab] OR classical herbal formula*[tiab] OR Chinese herbal prescription*[tiab] OR ancient classical formula*[tiab] OR medicinal food[tiab] OR functional food*[tiab] OR Chinese dietary pattern*[tiab] OR traditional Chinese diet[tiab] OR acupuncture[tiab] OR natural product*[tiab] OR phytochemical*[tiab] ) AND ( \"Obesity\"[Mesh] OR \"Overweight\"[Mesh] OR \"Weight Loss\"[Mesh] OR \"Body Weight\"[Mesh] OR obesity[tiab] OR obese[tiab] OR overweight[tiab] OR weight management[tiab] OR weight loss[tiab] OR adiposity[tiab] OR body composition[tiab] OR obesity-related[tiab] OR obesity-associated[tiab] OR obese individual*[tiab] OR obese subject*[tiab] OR obese patient*[tiab] OR morbid obesity[tiab] OR visceral obesity[tiab] ) AND ( \"Appetite\"[Mesh] OR \"Appetite Regulation\"[Mesh] OR \"Digestion\"[Mesh] OR \"Gastrointestinal Motility\"[Mesh] OR \"Gastrointestinal Microbiome\"[Mesh] OR \"Intestinal Barrier Function\"[Mesh] OR appetite regulation[tiab] OR appetite[tiab] OR satiety[tiab] OR food intake[tiab] OR energy intake[tiab] OR gastrointestinal function[tiab] OR digestive function[tiab] OR gastric emptying[tiab] OR gut microbiota[tiab] OR gut microbiome[tiab] OR gut-brain axis[tiab] OR intestinal barrier[tiab] OR intestinal permeability[tiab] OR short-chain fatty acid*[tiab] )"
+    },
+    {
+      "domain_code": "weight_management",
+      "domain_name": "体型管理",
+      "route": "entry_3_adipose_energy_targets",
+      "name": "脂肪代谢、能量消耗与分子靶点",
+      "limit": 100,
+      "quota": {
+        "min": 2,
+        "max": 3
+      },
+      "query": "( traditional Chinese medicine[tiab] OR Chinese herbal medicine[tiab] OR Chinese herbal formula*[tiab] OR Chinese medicine formula*[tiab] OR classical formula*[tiab] OR classical herbal formula*[tiab] OR Chinese herbal prescription*[tiab] OR ancient classical formula*[tiab] OR medicinal plant*[tiab] OR natural product*[tiab] OR phytochemical*[tiab] OR herbal extract*[tiab] OR functional food*[tiab] ) AND ( \"Adipose Tissue\"[Mesh] OR \"Adipocytes\"[Mesh] OR \"Obesity\"[Mesh] OR \"Overweight\"[Mesh] OR \"Adiposity\"[Mesh] OR \"Lipid Metabolism\"[Mesh] OR \"Lipolysis\"[Mesh] OR \"Lipogenesis\"[Mesh] OR \"Energy Metabolism\"[Mesh] OR \"Thermogenesis\"[Mesh] OR adipose tissue[tiab] OR adipocyte*[tiab] OR obesity[tiab] OR obese[tiab] OR overweight[tiab] OR obesity-related[tiab] OR obesity-associated[tiab] OR adiposity[tiab] OR lipid metabolism[tiab] OR fat metabolism[tiab] OR adipogenesis[tiab] OR lipogenesis[tiab] OR lipolysis[tiab] OR fat oxidation[tiab] OR fatty acid oxidation[tiab] OR beta-oxidation[tiab] OR β-oxidation[tiab] OR lipid biosynthesis[tiab] OR triglyceride metabolism[tiab] OR lipid accumulation[tiab] OR lipid droplet*[tiab] OR energy metabolism[tiab] OR energy expenditure[tiab] OR thermogenesis[tiab] ) AND ( mechanism*[tiab] OR molecular target*[tiab] OR signaling pathway*[tiab] OR AMPK[tiab] OR PPARgamma[tiab] OR PPAR-gamma[tiab] OR CEBPalpha[tiab] OR SREBP-1c[tiab] OR UCP1[tiab] OR PGC-1alpha[tiab] OR browning[tiab] OR adiponectin[tiab] OR AMPK signaling pathway[tiab] OR PI3K-Akt signaling pathway[tiab] OR PPAR signaling pathway[tiab] OR cAMP-PKA signaling pathway[tiab] OR mTOR signaling pathway[tiab] OR insulin signaling pathway[tiab] OR SREBP signaling pathway[tiab] OR network pharmacology[tiab] OR molecular docking[tiab] )"
+    },
+    {
+      "domain_code": "weight_management",
+      "domain_name": "体型管理",
+      "route": "entry_4_regional_adipose",
+      "name": "局部脂肪分布的分子靶点与调控机制",
+      "limit": 100,
+      "quota": {
+        "min": 2,
+        "max": 3
+      },
+      "query": "( \"Adipose Tissue\"[Mesh] OR \"Adipocytes\"[Mesh] OR \"Adipogenesis\"[Mesh] OR adipose depot*[tiab] OR fat depot*[tiab] OR depot-specific[tiab] OR depot-dependent[tiab] OR regional adipose tissue[tiab] OR regional fat distribution[tiab] OR visceral adipose tissue[tiab] OR subcutaneous adipose tissue[tiab] OR abdominal adipose tissue[tiab] OR gluteofemoral adipose[tiab] OR gluteal adipose[tiab] OR femoral adipose[tiab] OR adipose tissue[tiab] OR adipocyte*[tiab] OR adipose progenitor cell*[tiab] OR preadipocyte*[tiab] OR stromal vascular fraction[tiab] OR adipose tissue remodeling[tiab] OR cellular heterogeneity[tiab] OR cell population*[tiab] ) AND ( molecular mechanism*[tiab] OR molecular target*[tiab] OR signaling pathway*[tiab] OR gene expression[tiab] OR protein expression[tiab] OR transcription factor*[tiab] OR gene regulation[tiab] OR transcriptional regulation[tiab] OR cell signaling[tiab] OR single-cell RNA sequencing[tiab] OR single-cell transcriptom*[tiab] OR transcriptom*[tiab] OR proteom*[tiab] OR epigenetic regulation[tiab] OR AMPK[tiab] OR PPARgamma[tiab] OR PPAR-gamma[tiab] OR CEBPalpha[tiab] OR C/EBPalpha[tiab] OR SREBP-1c[tiab] OR UCP1[tiab] OR PGC-1alpha[tiab] OR LIFR[tiab] )"
+    },
+    {
+      "domain_code": "musculoskeletal_health",
+      "domain_name": "肌骨关节",
+      "route": "entry_1_gut_joint_association",
+      "name": "肠道菌群与关节疾病的关联",
+      "limit": 100,
+      "quota": {
+        "min": 3,
+        "max": 4
+      },
+      "query": "( \"Gastrointestinal Microbiome\"[MeSH] OR \"gut microbiota\"[Title/Abstract] OR \"gut microbiome\"[Title/Abstract] OR \"intestinal microbiota\"[Title/Abstract] OR \"intestinal microbiome\"[Title/Abstract] OR \"gut dysbiosis\"[Title/Abstract] OR \"gut-joint axis\"[Title/Abstract] OR \"gut joint axis\"[Title/Abstract] OR Dysbiosis[MeSH] OR \"gut microbiota dysbiosis\"[Title/Abstract] ) AND ( \"Osteoarthritis, Knee\"[MeSH] OR \"knee osteoarthritis\"[Title/Abstract] OR \"osteoarthritis of the knee\"[Title/Abstract] OR \"knee osteoarthrosis\"[Title/Abstract] OR gonarthrosis[Title/Abstract] OR \"Arthritis, Rheumatoid\"[MeSH] OR \"rheumatoid arthritis\"[Title/Abstract] OR \"rheumatic arthritis\"[Title/Abstract] )"
+    },
+    {
+      "domain_code": "musculoskeletal_health",
+      "domain_name": "肌骨关节",
+      "route": "entry_2_microbiome_mechanism",
+      "name": "肠道菌群相关作用机制",
+      "limit": 100,
+      "quota": {
+        "min": 2,
+        "max": 3
+      },
+      "query": "( \"microbial metabolites\"[Title/Abstract] OR \"microbial metabolite*\"[Title/Abstract] OR \"short-chain fatty acid*\"[Title/Abstract] OR butyrate[Title/Abstract] OR \"bile acid*\"[Title/Abstract] OR \"indole metabolite*\"[Title/Abstract] OR \"intestinal permeability\"[Title/Abstract] OR \"intestinal barrier\"[Title/Abstract] OR lipopolysaccharide[Title/Abstract] OR \"Th17\"[Title/Abstract] OR \"Th17 cell*\"[Title/Abstract] OR \"Treg\"[Title/Abstract] OR \"regulatory T cell*\"[Title/Abstract] ) AND ( \"Osteoarthritis, Knee\"[MeSH] OR \"knee osteoarthritis\"[Title/Abstract] OR \"osteoarthritis of the knee\"[Title/Abstract] OR \"knee osteoarthrosis\"[Title/Abstract] OR gonarthrosis[Title/Abstract] OR \"Arthritis, Rheumatoid\"[MeSH] OR \"rheumatoid arthritis\"[Title/Abstract] OR \"rheumatic arthritis\"[Title/Abstract] )"
+    },
+    {
+      "domain_code": "musculoskeletal_health",
+      "domain_name": "肌骨关节",
+      "route": "entry_3_microbiome_intervention",
+      "name": "肠道菌群相关干预",
+      "limit": 100,
+      "quota": {
+        "min": 2,
+        "max": 3
+      },
+      "query": "( probiotic*[Title/Abstract] OR prebiotic*[Title/Abstract] OR synbiotic*[Title/Abstract] OR postbiotic*[Title/Abstract] OR \"fecal microbiota transplantation\"[Title/Abstract] OR \"faecal microbiota transplantation\"[Title/Abstract] OR \"microbiota modulation\"[Title/Abstract] OR \"microbiota intervention\"[Title/Abstract] OR \"microbiota-targeted\"[Title/Abstract] OR \"dietary fiber\"[Title/Abstract] OR \"dietary fibre\"[Title/Abstract] OR \"Chinese herbal medicine\"[Title/Abstract] OR \"Chinese herbal formula\"[Title/Abstract] OR \"herbal medicine\"[Title/Abstract] OR \"plant extract*\"[Title/Abstract] OR phytochemical*[Title/Abstract] OR \"natural product*\"[Title/Abstract] ) AND ( \"Osteoarthritis, Knee\"[MeSH] OR \"knee osteoarthritis\"[Title/Abstract] OR \"osteoarthritis of the knee\"[Title/Abstract] OR \"knee osteoarthrosis\"[Title/Abstract] OR gonarthrosis[Title/Abstract] OR \"Arthritis, Rheumatoid\"[MeSH] OR \"rheumatoid arthritis\"[Title/Abstract] OR \"rheumatic arthritis\"[Title/Abstract] )"
+    },
+    {
+      "domain_code": "musculoskeletal_health",
+      "domain_name": "肌骨关节",
+      "route": "entry_4_bone_remodeling",
+      "name": "骨骼代谢与骨重塑机制",
+      "limit": 100,
+      "quota": {
+        "min": 2,
+        "max": 3
+      },
+      "query": "( \"Bone Remodeling\"[MeSH] OR \"Osteoporosis\"[MeSH] OR \"Bone Diseases, Metabolic\"[MeSH] OR \"Osteoblasts\"[MeSH] OR \"Osteoclasts\"[MeSH] OR \"Osteocytes\"[MeSH] OR \"bone metabolism\"[Title/Abstract] OR \"bone remodeling\"[Title/Abstract] OR \"bone remodelling\"[Title/Abstract] OR \"bone formation\"[Title/Abstract] OR \"bone resorption\"[Title/Abstract] OR \"bone loss\"[Title/Abstract] OR \"bone turnover\"[Title/Abstract] OR \"bone homeostasis\"[Title/Abstract] OR \"bone health\"[Title/Abstract] OR osteoporosis[Title/Abstract] OR osteopenia[Title/Abstract] OR osteoblast*[Title/Abstract] OR osteoclast*[Title/Abstract] OR osteocyte*[Title/Abstract] OR osteogenesis[Title/Abstract] OR osteolysis[Title/Abstract] ) AND ( RANKL[Title/Abstract] OR \"receptor activator of nuclear factor kappa-B ligand\"[Title/Abstract] OR RANK[Title/Abstract] OR osteoprotegerin[Title/Abstract] OR OPG[Title/Abstract] OR \"Wnt signaling\"[Title/Abstract] OR \"Wnt/beta-catenin\"[Title/Abstract] OR \"BMP signaling\"[Title/Abstract] OR \"bone morphogenetic protein\"[Title/Abstract] OR sclerostin[Title/Abstract] OR SOST[Title/Abstract] OR \"NF-kappa B\"[Title/Abstract] OR \"MAPK signaling\"[Title/Abstract] OR \"PI3K-Akt signaling\"[Title/Abstract] OR \"osteoblast differentiation\"[Title/Abstract] OR \"osteoclast differentiation\"[Title/Abstract] OR osteoimmunology[Title/Abstract] OR \"bone immunity\"[Title/Abstract] OR \"bone marrow microenvironment\"[Title/Abstract] )"
     }
-  ]
+  ],
+  "selection_policy": {
+    "requirements": "LITERATURE_SEARCH_REQUIREMENTS.md",
+    "domain_final_max": 10,
+    "deduplication_keys": [
+      "pmid",
+      "doi"
+    ],
+    "minimum_quota_is_quality_conditional": true
+  }
 }

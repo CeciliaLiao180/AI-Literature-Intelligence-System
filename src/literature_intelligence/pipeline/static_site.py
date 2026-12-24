@@ -1234,7 +1234,24 @@ def _render_paper(data: dict[str, Any], paper: dict[str, Any]) -> str:
     )
 
 
+def _clean_previous_generated_files(output_dir: Path) -> None:
+    """Remove only files owned by the previous manifest, preserving review sources."""
+    manifest_path = output_dir / "data" / "site-manifest.json"
+    if not manifest_path.is_file():
+        return
+    previous = json.loads(manifest_path.read_text(encoding="utf-8"))
+    owned_files = {*previous.get("files", {}), "data/site-manifest.json"}
+    for relative_path in owned_files:
+        path = Path(relative_path)
+        if path.is_absolute() or ".." in path.parts:
+            raise ValueError(f"unsafe path in previous site manifest: {relative_path}")
+        target = output_dir / path
+        if target.is_file():
+            target.unlink()
+
+
 def generate_site(data: dict[str, Any], output_dir: Path) -> dict[str, Any]:
+    _clean_previous_generated_files(output_dir)
     assets = output_dir / "assets"
     domains_dir = output_dir / "domains"
     collections_dir = output_dir / "collections"

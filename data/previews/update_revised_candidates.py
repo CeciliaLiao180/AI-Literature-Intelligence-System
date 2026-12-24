@@ -9,7 +9,7 @@ root = Path(__file__).resolve().parents[2]
 data_path = root / "data/candidate_runs/2026-12-24_revised_selection.json"
 data = json.loads(data_path.read_text(encoding="utf-8"))
 search = json.loads((root / "data/previews/revised_candidate_search.json").read_text(encoding="utf-8"))
-old_html = (root / "site/review/2026-12-24-candidates/index.html").read_text(encoding="utf-8")
+old_html = (root / "data/previews/review/2026-12-24-candidates/index.html").read_text(encoding="utf-8")
 
 removed = {
     "41736436": "用户要求删除体型管理入口二原候选",
@@ -183,5 +183,5 @@ html = f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta n
 <div class="changes"><h2>本次删除的 6 篇</h2><ul>{''.join(removed_cards)}</ul></div>
 <nav><a href="#healthy_aging">延衰：保留 5 篇</a><a href="#weight_management">体型管理：保留 6＋补充 4</a><a href="#musculoskeletal_health">肌骨关节：保留 8＋补充 4</a></nav>
 {''.join(sections)}<footer>中文内容为原始摘要的概要翻译与证据边界提示，不替代英文原文；未将动物或体外结果表述为人体功效。确认入选后再按入口配额和领域总量生成正式中文结构化详情。</footer></main></body></html>'''
-(root / "site/review/2026-12-24-candidates/index.html").write_text(html, encoding="utf-8")
+(root / "data/previews/review/2026-12-24-candidates/index.html").write_text(html, encoding="utf-8")
 print(json.dumps({"retained": data["summary"], "supplemental": data["supplemental_summary"], "total": data["total"], "preview_articles": len(BeautifulSoup(html, "html.parser").find_all("article"))}, ensure_ascii=False, indent=2))

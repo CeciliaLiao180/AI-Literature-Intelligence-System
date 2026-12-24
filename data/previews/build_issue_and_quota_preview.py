@@ -13,7 +13,7 @@ candidates = json.loads((root / "data/candidate_runs/2026-12-24_revised_selectio
 new_search = json.loads((root / "data/previews/completion_candidate_search.json").read_text(encoding="utf-8"))
 records = {item["pmid"]: item["record"] for item in candidates["items"]}
 records.update({r["pmid"]: r for result in new_search.values() for r in result["records"]})
-old_review = (root / "site/review/2026-12-24-candidates/index.html").read_text(encoding="utf-8")
+old_review = (root / "data/previews/review/2026-12-24-candidates/index.html").read_text(encoding="utf-8")
 zh = {}
 for article in re.findall(r"<article.*?</article>", old_review, flags=re.S):
     match = re.search(r"PMID (\d+)", article)
@@ -71,7 +71,7 @@ for domain in selection.values():
 preview = copy.deepcopy(data)
 preview["publication_status"] = "preview"
 preview["generated_at"] = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
-out = root / "site/review/2026-12-24-issue-domain-preview"
+out = root / "data/previews/review/2026-12-24-issue-domain-preview"
 result = generate_site(preview, out)
 
 def card(pmid, status):

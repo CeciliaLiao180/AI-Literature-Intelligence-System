@@ -10,7 +10,7 @@ pmids = [
 ]
 source = json.loads((root / "data/candidate_runs/2026-12-24_revised_selection.json").read_text(encoding="utf-8"))
 records = {row["pmid"]: row["record"] for row in source["items"]}
-page = (root / "site/review/2026-12-24-candidates/index.html").read_text(encoding="utf-8")
+page = (root / "data/previews/review/2026-12-24-candidates/index.html").read_text(encoding="utf-8")
 candidate_text = {}
 for article in re.findall(r"<article\b[^>]*>(.*?)</article>", page, flags=re.DOTALL):
     match = re.search(r"pubmed\.ncbi\.nlm\.nih\.gov/(\d+)/", article)

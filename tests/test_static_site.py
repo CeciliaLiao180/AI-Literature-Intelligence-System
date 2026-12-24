@@ -117,6 +117,12 @@ class StaticSiteTests(unittest.TestCase):
             f"archive/{archive['edition_date']}/index.html"
             for archive in self.data["archives"]
         )
+        required_files.update(
+            f"archive/{archive['edition_date']}/{domain['slug']}/index.html"
+            for archive in self.data["archives"]
+            for domain in self.data["domains"]
+            if archive.get("domain_counts", {}).get(domain["code"])
+        )
         self.assertEqual(generated_files, required_files)
         self.assertEqual(self.data["data_mode"], "cumulative_database")
         self.assertEqual(len(self.data["batches"]), len(self.data["archives"]))

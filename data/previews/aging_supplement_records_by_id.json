@@ -1,0 +1,1475 @@
+{
+  "records": [
+    {
+      "pmid": "42056282",
+      "title": "Multimodal data analysis reveals asynchronous aging dynamics across female reproductive organs.",
+      "abstract": "Female reproductive aging has systemic health implications, yet tissue-level dynamics remain poorly understood. Here we integrate deep learning analysis of 1,112 histology images with RNA sequencing from 659 samples across seven female reproductive organs in donors aged 20-70 years. We uncover asynchronous trajectories: the ovary ages gradually, whereas the uterus shows an abrupt molecular and morphological shift around menopause. This uterine transition is independently supported by plasma proteomics data from a large population cohort, indicating that organ-linked aging signatures are detectable in circulation. Tissue segmentation highlights the myometrium as strongly age affected, with extracellular matrix remodeling and immune activation. Epithelial tissues also show coordinated age-related remodeling, with a sharp menopausal transition in the vaginal epithelium. Multi-omics factor analysis links these histological changes to nonlinear gene-expression shifts enriched for reproductive traits, including pelvic organ prolapse and age at menarche. Together, these findings establish menopause as a key inflection point in female aging and provide a tissue-resolved, multi-dataset framework for late-life health.",
+      "journal": "Nature aging",
+      "publication_year": 2026,
+      "publication_month": "May",
+      "publication_day": null,
+      "medline_date": null,
+      "doi": "10.1038/s43587-026-01098-y",
+      "pmcid": null,
+      "language": "eng",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "authors": [
+        {
+          "display_name": "Oleksandra Soldatkina",
+          "last_name": "Soldatkina",
+          "fore_name": "Oleksandra",
+          "initials": "O",
+          "affiliation": "Life Sciences Department, Barcelona Supercomputing Center (BSC), Barcelona, Spain.",
+          "orcid": "0000-0003-4841-1039"
+        },
+        {
+          "display_name": "Laura Ventura-San Pedro",
+          "last_name": "Ventura-San Pedro",
+          "fore_name": "Laura",
+          "initials": "L",
+          "affiliation": "Life Sciences Department, Barcelona Supercomputing Center (BSC), Barcelona, Spain.",
+          "orcid": "0009-0001-6976-7766"
+        },
+        {
+          "display_name": "Natàlia Pujol-Gualdo",
+          "last_name": "Pujol-Gualdo",
+          "fore_name": "Natàlia",
+          "initials": "N",
+          "affiliation": "Life Sciences Department, Barcelona Supercomputing Center (BSC), Barcelona, Spain.",
+          "orcid": null
+        },
+        {
+          "display_name": "Allal El Hommad",
+          "last_name": "El Hommad",
+          "fore_name": "Allal",
+          "initials": "A",
+          "affiliation": "Life Sciences Department, Barcelona Supercomputing Center (BSC), Barcelona, Spain.",
+          "orcid": null
+        },
+        {
+          "display_name": "Jose Miguel Ramirez",
+          "last_name": "Ramirez",
+          "fore_name": "Jose Miguel",
+          "initials": "JM",
+          "affiliation": "Life Sciences Department, Barcelona Supercomputing Center (BSC), Barcelona, Spain.",
+          "orcid": "0000-0001-7881-1506"
+        },
+        {
+          "display_name": "Aida Ripoll-Cladellas",
+          "last_name": "Ripoll-Cladellas",
+          "fore_name": "Aida",
+          "initials": "A",
+          "affiliation": "Life Sciences Department, Barcelona Supercomputing Center (BSC), Barcelona, Spain.",
+          "orcid": "0000-0001-7317-3736"
+        },
+        {
+          "display_name": "Maria Sopena-Rios",
+          "last_name": "Sopena-Rios",
+          "fore_name": "Maria",
+          "initials": "M",
+          "affiliation": "Life Sciences Department, Barcelona Supercomputing Center (BSC), Barcelona, Spain.",
+          "orcid": "0000-0001-9474-9802"
+        },
+        {
+          "display_name": "Daniel Tabares",
+          "last_name": "Tabares",
+          "fore_name": "Daniel",
+          "initials": "D",
+          "affiliation": "Life Sciences Department, Barcelona Supercomputing Center (BSC), Barcelona, Spain.",
+          "orcid": "0009-0000-2436-3402"
+        },
+        {
+          "display_name": "Miguel Ángel Pérez-Elena",
+          "last_name": "Pérez-Elena",
+          "fore_name": "Miguel Ángel",
+          "initials": "MÁ",
+          "affiliation": "Life Sciences Department, Barcelona Supercomputing Center (BSC), Barcelona, Spain.",
+          "orcid": null
+        },
+        {
+          "display_name": "David Torrents",
+          "last_name": "Torrents",
+          "fore_name": "David",
+          "initials": "D",
+          "affiliation": "Life Sciences Department, Barcelona Supercomputing Center (BSC), Barcelona, Spain.",
+          "orcid": null
+        },
+        {
+          "display_name": "Jaume Ordi",
+          "last_name": "Ordi",
+          "fore_name": "Jaume",
+          "initials": "J",
+          "affiliation": "Department of Pathology, Hospital Clínic, Universitat de Barcelona, Barcelona, Spain.",
+          "orcid": null
+        },
+        {
+          "display_name": "Marta Melé",
+          "last_name": "Melé",
+          "fore_name": "Marta",
+          "initials": "M",
+          "affiliation": "Life Sciences Department, Barcelona Supercomputing Center (BSC), Barcelona, Spain. marta.mele@bsc.es.",
+          "orcid": "0000-0001-8874-6453"
+        }
+      ],
+      "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+      "publication_model": "Print-Electronic",
+      "citation_status": "MEDLINE",
+      "article_dates": [
+        {
+          "date_type": "Electronic",
+          "year": "2026",
+          "month": "04",
+          "day": "29"
+        }
+      ],
+      "history_dates": [
+        {
+          "pub_status": "received",
+          "year": "2025",
+          "month": "5",
+          "day": "20",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "accepted",
+          "year": "2026",
+          "month": "2",
+          "day": "20",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "medline",
+          "year": "2026",
+          "month": "5",
+          "day": "21",
+          "hour": "6",
+          "minute": "32"
+        },
+        {
+          "pub_status": "pubmed",
+          "year": "2026",
+          "month": "4",
+          "day": "30",
+          "hour": "0",
+          "minute": "31"
+        },
+        {
+          "pub_status": "entrez",
+          "year": "2026",
+          "month": "4",
+          "day": "29",
+          "hour": "23",
+          "minute": "25"
+        }
+      ]
+    },
+    {
+      "pmid": "42393307",
+      "title": "Modulating IL-11-dependent matrix stiffness to delay ovarian aging.",
+      "abstract": "Recent studies have highlighted the crucial role of mechanical properties in the ovarian microenvironment for ovarian function. However, the mechanisms that cause ovarian matrix stiffening during aging remain incompletely understood. Here we utilized atomic force microscopy (AFM) to demonstrate that human ovarian matrix stiffness increases with aging and in pathophysiological conditions, such as chemotherapy-induced premature ovarian insufficiency (POI), polycystic ovary syndrome (PCOS) and ovarian endometriosis. By integrating proteomic analysis of human ovarian tissue with transcriptomic profiling of human ovarian fibroblasts, we identified that IL-11, which is elevated in aging ovaries of mice, rats and humans, activates fibroblasts to secrete extracellular matrix (ECM), thereby increasing ovarian matrix stiffness. Genetic deletion of Il11ra1 in mice mitigated the increase in ovarian matrix stiffness and the decline in ovarian function associated with aging, chemotherapy-induced POI and PCOS. Single-nuclei RNA sequencing (snRNA-seq) revealed that blocking Il11ra1 reduces the proportion of activated fibroblasts. Furthermore, administration of siIl11 nanoparticles to aged mice and rats enhanced fertility and reduced ovarian matrix stiffness. Together, these findings highlight the pro-inflammatory factor IL-11 in regulating ovarian matrix stiffness. We propose that anti-IL-11 therapy represents a promising translational strategy for delaying ovarian aging.",
+      "journal": "Nature aging",
+      "publication_year": 2026,
+      "publication_month": "Jul",
+      "publication_day": null,
+      "medline_date": null,
+      "doi": "10.1038/s43587-026-01159-2",
+      "pmcid": "PMC13375564",
+      "language": "eng",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "authors": [
+        {
+          "display_name": "Meng Wu",
+          "last_name": "Wu",
+          "fore_name": "Meng",
+          "initials": "M",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Qingqing Zhu",
+          "last_name": "Zhu",
+          "fore_name": "Qingqing",
+          "initials": "Q",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Jiaqiang Xiong",
+          "last_name": "Xiong",
+          "fore_name": "Jiaqiang",
+          "initials": "J",
+          "affiliation": "Department of Obstetrics and Gynecology, Zhongnan Hospital, Wuhan University, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Weicheng Tang",
+          "last_name": "Tang",
+          "fore_name": "Weicheng",
+          "initials": "W",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Dan Chen",
+          "last_name": "Chen",
+          "fore_name": "Dan",
+          "initials": "D",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Liru Xue",
+          "last_name": "Xue",
+          "fore_name": "Liru",
+          "initials": "L",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Yourong Feng",
+          "last_name": "Feng",
+          "fore_name": "Yourong",
+          "initials": "Y",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": "0000-0003-1768-0930"
+        },
+        {
+          "display_name": "Yun Dai",
+          "last_name": "Dai",
+          "fore_name": "Yun",
+          "initials": "Y",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Tong Wu",
+          "last_name": "Wu",
+          "fore_name": "Tong",
+          "initials": "T",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Chuqing Wu",
+          "last_name": "Wu",
+          "fore_name": "Chuqing",
+          "initials": "C",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Yican Guo",
+          "last_name": "Guo",
+          "fore_name": "Yican",
+          "initials": "Y",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Simin Wei",
+          "last_name": "Wei",
+          "fore_name": "Simin",
+          "initials": "S",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Yibao Huang",
+          "last_name": "Huang",
+          "fore_name": "Yibao",
+          "initials": "Y",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Peizhe Zheng",
+          "last_name": "Zheng",
+          "fore_name": "Peizhe",
+          "initials": "P",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Yuting Li",
+          "last_name": "Li",
+          "fore_name": "Yuting",
+          "initials": "Y",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Yiqing Song",
+          "last_name": "Song",
+          "fore_name": "Yiqing",
+          "initials": "Y",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Ting Ding",
+          "last_name": "Ding",
+          "fore_name": "Ting",
+          "initials": "T",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Mingfu Wu",
+          "last_name": "Wu",
+          "fore_name": "Mingfu",
+          "initials": "M",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Zifu Li",
+          "last_name": "Li",
+          "fore_name": "Zifu",
+          "initials": "Z",
+          "affiliation": "National Engineering Research Center for Nanomedicine, College of Life Science and Technology, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Yueguang Rong",
+          "last_name": "Rong",
+          "fore_name": "Yueguang",
+          "initials": "Y",
+          "affiliation": "School of Basic Medicine, Tongji Medical College and State Key Laboratory for Diagnosis and Treatment of Severe Zoonotic Infectious Disease, Huazhong University of Science and Technology, Wuhan, Hubei, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Wenwen Wang",
+          "last_name": "Wang",
+          "fore_name": "Wenwen",
+          "initials": "W",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China. wenwenwang@hust.edu.cn.",
+          "orcid": "0000-0002-0959-4904"
+        },
+        {
+          "display_name": "Yan Li",
+          "last_name": "Li",
+          "fore_name": "Yan",
+          "initials": "Y",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China. liyan@tjh.tjmu.edu.cn.",
+          "orcid": "0009-0002-7519-7605"
+        },
+        {
+          "display_name": "Jun Dai",
+          "last_name": "Dai",
+          "fore_name": "Jun",
+          "initials": "J",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China. jundai@tjh.tjmu.edu.cn.",
+          "orcid": "0009-0003-8751-410X"
+        },
+        {
+          "display_name": "Shixuan Wang",
+          "last_name": "Wang",
+          "fore_name": "Shixuan",
+          "initials": "S",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China. shixuanwang@tjh.tjmu.edu.cn.",
+          "orcid": "0000-0002-8610-952X"
+        },
+        {
+          "display_name": "Jinjin Zhang",
+          "last_name": "Zhang",
+          "fore_name": "Jinjin",
+          "initials": "J",
+          "affiliation": "Department of Obstetrics and Gynecology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China. jinjinzhang@tjh.tjmu.edu.cn.",
+          "orcid": null
+        }
+      ],
+      "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+      "publication_model": "Print-Electronic",
+      "citation_status": "MEDLINE",
+      "article_dates": [
+        {
+          "date_type": "Electronic",
+          "year": "2026",
+          "month": "07",
+          "day": "02"
+        }
+      ],
+      "history_dates": [
+        {
+          "pub_status": "received",
+          "year": "2025",
+          "month": "5",
+          "day": "8",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "accepted",
+          "year": "2026",
+          "month": "6",
+          "day": "2",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "medline",
+          "year": "2026",
+          "month": "7",
+          "day": "17",
+          "hour": "17",
+          "minute": "25"
+        },
+        {
+          "pub_status": "pubmed",
+          "year": "2026",
+          "month": "7",
+          "day": "3",
+          "hour": "0",
+          "minute": "30"
+        },
+        {
+          "pub_status": "entrez",
+          "year": "2026",
+          "month": "7",
+          "day": "2",
+          "hour": "23",
+          "minute": "27"
+        },
+        {
+          "pub_status": "pmc-release",
+          "year": "2026",
+          "month": "7",
+          "day": "2",
+          "hour": null,
+          "minute": null
+        }
+      ]
+    },
+    {
+      "pmid": "42749890",
+      "title": "Sex-specific biological aging clocks across organs and omics.",
+      "abstract": "Sex differentially shapes aging, neurodevelopment and neurodegenerative diseases such as Alzheimer's disease (AD). However, most biological aging clocks (artificial intelligence-predicted age minus chronological age) were trained on sex-pooled samples and implicitly assume sex invariance.Here we developed 38 sex-specific biological aging clocks across 15 organ systems. We first demonstrate the importance of sex-stratified training for constructing sex-specific healthy normative references and then reveal marked divergence between female and male clocks. Key genetic parameters and Mendelian randomization results indicate that organ-specific aging liability and its relationships to cardiometabolic, endocrine and mental traits are configured differently in females and males. Proteomic analyses identify distinct, organ-resolved synaptic, immune, vascular and metabolic networks that differentially track female and male biological aging. In longitudinal survival analyses, sex-specific clocks predict whole-body systemic diseases and all-cause mortality in a sex-dependent and organ-dependent manner. Further analyses reveal sex-dependent associations between the brain aging clock and cognitive decline trajectory during a preclinical AD clinical trial. Sex-stratified clocks may offer distinct value by defining biological age against sex-appropriate normative references and revealing sex-dependent genetic, molecular and clinical signatures that pooled models may obscure. Meanwhile, sex-pooled and sex-interaction approaches remain valuable, as human aging and disease also share fundamental biological similarities between females and males. Together, these findings reveal sex-specific biological aging signatures in aging, AD and systemic health, highlighting the need for explicitly sex-stratified modeling approaches.",
+      "journal": "Nature medicine",
+      "publication_year": 2026,
+      "publication_month": "Nov",
+      "publication_day": null,
+      "medline_date": null,
+      "doi": "10.1038/s41591-026-04662-6",
+      "pmcid": "PMC13681238",
+      "language": "eng",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "authors": [
+        {
+          "display_name": "MULTI Consortium",
+          "last_name": null,
+          "fore_name": null,
+          "initials": null,
+          "affiliation": null,
+          "orcid": null
+        },
+        {
+          "display_name": "Zhiyuan Song",
+          "last_name": "Song",
+          "fore_name": "Zhiyuan",
+          "initials": "Z",
+          "affiliation": "Laboratory of AI and Biomedical Science (LABS), Columbia University, New York, NY, USA.",
+          "orcid": "0009-0001-4027-3041"
+        },
+        {
+          "display_name": "Derek Fong",
+          "last_name": "Fong",
+          "fore_name": "Derek",
+          "initials": "D",
+          "affiliation": "Laboratory of AI and Biomedical Science (LABS), Columbia University, New York, NY, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Naowal Azraf Rahman",
+          "last_name": "Rahman",
+          "fore_name": "Naowal Azraf",
+          "initials": "NA",
+          "affiliation": "Laboratory of AI and Biomedical Science (LABS), Columbia University, New York, NY, USA.",
+          "orcid": "0009-0008-4307-9659"
+        },
+        {
+          "display_name": "Michael R Duggan",
+          "last_name": "Duggan",
+          "fore_name": "Michael R",
+          "initials": "MR",
+          "affiliation": "Intramural Research Program, National Institute on Aging, National Institutes of Health, Baltimore, MD, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Qu Tian",
+          "last_name": "Tian",
+          "fore_name": "Qu",
+          "initials": "Q",
+          "affiliation": "Intramural Research Program, National Institute on Aging, National Institutes of Health, Baltimore, MD, USA.",
+          "orcid": "0000-0003-2706-1439"
+        },
+        {
+          "display_name": "Jian Zeng",
+          "last_name": "Zeng",
+          "fore_name": "Jian",
+          "initials": "J",
+          "affiliation": "Institute for Molecular Bioscience, University of Queensland, Brisbane, Queensland, Australia.",
+          "orcid": null
+        },
+        {
+          "display_name": "Xia Zhou",
+          "last_name": "Zhou",
+          "fore_name": "Xia",
+          "initials": "X",
+          "affiliation": "Department of Computer Science, Columbia University, New York, NY, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Chunrui Zou",
+          "last_name": "Zou",
+          "fore_name": "Chunrui",
+          "initials": "C",
+          "affiliation": "Laboratory of AI and Biomedical Science (LABS), Columbia University, New York, NY, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Michael S Rafii",
+          "last_name": "Rafii",
+          "fore_name": "Michael S",
+          "initials": "MS",
+          "affiliation": "Alzheimer's Therapeutic Research Institute, Keck School of Medicine of the University of Southern California, San Diego, CA, USA.",
+          "orcid": "0000-0003-2640-2094"
+        },
+        {
+          "display_name": "Li Shen",
+          "last_name": "Shen",
+          "fore_name": "Li",
+          "initials": "L",
+          "affiliation": "Department of Biostatistics, Epidemiology and Informatics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, USA.",
+          "orcid": "0000-0002-5443-0503"
+        },
+        {
+          "display_name": "Paul Thompson",
+          "last_name": "Thompson",
+          "fore_name": "Paul",
+          "initials": "P",
+          "affiliation": "Imaging Genetics Center, USC Mark and Mary Stevens Neuroimaging and Informatics Institute, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA.",
+          "orcid": "0000-0002-4720-8867"
+        },
+        {
+          "display_name": "Eleanor M Simonsick",
+          "last_name": "Simonsick",
+          "fore_name": "Eleanor M",
+          "initials": "EM",
+          "affiliation": "Intramural Research Program, National Institute on Aging, National Institutes of Health, Baltimore, MD, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Keenan A Walker",
+          "last_name": "Walker",
+          "fore_name": "Keenan A",
+          "initials": "KA",
+          "affiliation": "Intramural Research Program, National Institute on Aging, National Institutes of Health, Baltimore, MD, USA.",
+          "orcid": "0000-0002-5989-9853"
+        },
+        {
+          "display_name": "Andrew Zalesky",
+          "last_name": "Zalesky",
+          "fore_name": "Andrew",
+          "initials": "A",
+          "affiliation": "Department of Psychiatry, Melbourne Medical School, The University of Melbourne, Melbourne, Victoria, Australia.",
+          "orcid": "0000-0003-2298-9908"
+        },
+        {
+          "display_name": "Christos Davatzikos",
+          "last_name": "Davatzikos",
+          "fore_name": "Christos",
+          "initials": "C",
+          "affiliation": "Artificial Intelligence in Biomedical Imaging Laboratory (AIBIL), Center for AI and Data Science for Integrated Diagnostics (AI2D), Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, USA.",
+          "orcid": "0000-0002-1025-8561"
+        },
+        {
+          "display_name": "Paul Aisen",
+          "last_name": "Aisen",
+          "fore_name": "Paul",
+          "initials": "P",
+          "affiliation": "Alzheimer's Therapeutic Research Institute, Keck School of Medicine of the University of Southern California, San Diego, CA, USA.",
+          "orcid": "0000-0002-2896-5838"
+        },
+        {
+          "display_name": "Luigi Ferrucci",
+          "last_name": "Ferrucci",
+          "fore_name": "Luigi",
+          "initials": "L",
+          "affiliation": "Intramural Research Program, National Institute on Aging, National Institutes of Health, Baltimore, MD, USA.",
+          "orcid": "0000-0002-6273-1613"
+        },
+        {
+          "display_name": "Susan M Resnick",
+          "last_name": "Resnick",
+          "fore_name": "Susan M",
+          "initials": "SM",
+          "affiliation": "Intramural Research Program, National Institute on Aging, National Institutes of Health, Baltimore, MD, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Junhao Wen",
+          "last_name": "Wen",
+          "fore_name": "Junhao",
+          "initials": "J",
+          "affiliation": "Laboratory of AI and Biomedical Science (LABS), Columbia University, New York, NY, USA. junhao.wen89@gmail.com.",
+          "orcid": "0000-0003-2077-3070"
+        }
+      ],
+      "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+      "publication_model": "Print-Electronic",
+      "citation_status": "MEDLINE",
+      "article_dates": [
+        {
+          "date_type": "Electronic",
+          "year": "2026",
+          "month": "09",
+          "day": "16"
+        }
+      ],
+      "history_dates": [
+        {
+          "pub_status": "received",
+          "year": "2026",
+          "month": "4",
+          "day": "4",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "accepted",
+          "year": "2026",
+          "month": "8",
+          "day": "18",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "medline",
+          "year": "2026",
+          "month": "11",
+          "day": "14",
+          "hour": "7",
+          "minute": "53"
+        },
+        {
+          "pub_status": "pubmed",
+          "year": "2026",
+          "month": "9",
+          "day": "17",
+          "hour": "5",
+          "minute": "35"
+        },
+        {
+          "pub_status": "entrez",
+          "year": "2026",
+          "month": "9",
+          "day": "16",
+          "hour": "23",
+          "minute": "43"
+        },
+        {
+          "pub_status": "pmc-release",
+          "year": "2026",
+          "month": "9",
+          "day": "16",
+          "hour": null,
+          "minute": null
+        }
+      ]
+    },
+    {
+      "pmid": "42537461",
+      "title": "Galangin attenuates UVB-induced skin photoaging through SIRT1-dependent LC3 deacetylation and autophagy modulation.",
+      "abstract": "BACKGROUND: Ultraviolet B (UVB) irradiation is a major contributor to skin photoaging by promoting oxidative stress, extracellular matrix degradation, and cellular senescence. Sirtuin 1 (SIRT1), an NAD⁺-dependent deacetylase, is a key regulator of cellular homeostasis and autophagy and represents an important target for phytochemical-based interventions.\nPURPOSE: The present study investigated whether galangin, a naturally occurring flavonoid, protects against UVB-induced photoaging by modulating SIRT1-associated autophagy in human dermal fibroblasts (HDFs) and in mouse skin.\nMETHODS: The effects of galangin were evaluated in UVB-irradiated HDFs and a UVB-induced mouse photoaging model. Oxidative stress, cellular senescence, collagen content, and photoaging-related biomarkers were assessed. Autophagy was investigated using pharmacological inhibition, siRNA-mediated knockdown of SIRT1 or LC3, immunoprecipitation analysis of LC3 acetylation, and acetylation/deacetylation-mimetic LC3 mutants.\nRESULTS: Galangin attenuated UVB-induced oxidative stress, cellular senescence, MMP accumulation, and collagen degradation in HDFs. Pharmacological inhibition of autophagy or silencing of SIRT1 or LC3 abolished the protective effects of galangin. Mechanistically, galangin promoted SIRT1-dependent deacetylation of LC3, thereby enhancing autophagic flux and facilitating MMP clearance. Moreover, the deacetylation-mimetic LC3 mutant (K49R/K51R) enhanced autophagy and recapitulated the protective effects of galangin, whereas the acetylation-mimetic mutant (K49Q/K51Q) attenuated these effects. In UVB-irradiated mouse skin, topical galangin increased SIRT1 expression while reducing MMP-1, MMP-3, and 8-OHdG levels.\nCONCLUSION: Galangin protects against UVB-induced photoaging through SIRT1-mediated LC3 deacetylation and enhanced autophagic flux. These findings identify a previously unrecognized SIRT1-LC3-autophagy axis and provide a molecular rationale for the further development of galangin-based strategies for skin photoaging prevention.",
+      "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+      "publication_year": 2026,
+      "publication_month": "Oct",
+      "publication_day": null,
+      "medline_date": null,
+      "doi": "10.1016/j.phymed.2026.158642",
+      "pmcid": null,
+      "language": "eng",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "authors": [
+        {
+          "display_name": "Su-Ying Wen",
+          "last_name": "Wen",
+          "fore_name": "Su-Ying",
+          "initials": "SY",
+          "affiliation": "Department of Dermatology, Taipei City Hospital, Zhongxing Branch, Taipei, Taiwan, ROC; University of Taipei, Taipei, Taiwan, ROC; Mackay Junior College of Medicine, Nursing, and Management, Taipei, Taiwan, ROC.",
+          "orcid": null
+        },
+        {
+          "display_name": "Shang-Chuan Ng",
+          "last_name": "Ng",
+          "fore_name": "Shang-Chuan",
+          "initials": "SC",
+          "affiliation": "Department of Biological Science and Technology, College of Life Sciences, China Medical University, Taichung, Taiwan, ROC.",
+          "orcid": null
+        },
+        {
+          "display_name": "Mei-Hsin Su",
+          "last_name": "Su",
+          "fore_name": "Mei-Hsin",
+          "initials": "MH",
+          "affiliation": "Department of Biological Science and Technology, College of Life Sciences, China Medical University, Taichung, Taiwan, ROC.",
+          "orcid": null
+        },
+        {
+          "display_name": "Shih-Wen Kao",
+          "last_name": "Kao",
+          "fore_name": "Shih-Wen",
+          "initials": "SW",
+          "affiliation": "Department of Orthopedic Surgery, Chung-Shan Medical University Hospital, Taichung, Taiwan, ROC; School of Medicine, Chung Shan Medical University, Taichung, Taiwan, ROC.",
+          "orcid": null
+        },
+        {
+          "display_name": "Chih-Jung Chen",
+          "last_name": "Chen",
+          "fore_name": "Chih-Jung",
+          "initials": "CJ",
+          "affiliation": "Division of Breast Surgery, Department of Surgery, China Medical University Hospital; Taichung, Taiwan, ROC.",
+          "orcid": null
+        },
+        {
+          "display_name": "Chih-Yang Huang",
+          "last_name": "Huang",
+          "fore_name": "Chih-Yang",
+          "initials": "CY",
+          "affiliation": "Department of Precision Chinese Herbal Medicine and Molecular Medicine Research, E-Da Cancer Hospital, I-Shou University, Kaohsiung, Taiwan, ROC; School of Chinese Medicine for Post Baccalaureate, I-Shou University, Kaohsiung, Taiwan, ROC; Department of Medical Research, China Medical University Hospital, China Medical University, Taichung, Taiwan, ROC; Department of Biotechnology, Asia University, Taichung, Taiwan, ROC; Graduate Institute of Biomedical Science, China Medical University, Taichung City, Taiwan, ROC; Superintendent's Office, Hualien Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation, Hualien, Taiwan, ROC.",
+          "orcid": null
+        },
+        {
+          "display_name": "Wei-Wen Kuo",
+          "last_name": "Kuo",
+          "fore_name": "Wei-Wen",
+          "initials": "WW",
+          "affiliation": "Department of Biological Science and Technology, College of Life Sciences, China Medical University, Taichung, Taiwan, ROC; School of pharmacy, China Medical University, Taichung, Taiwan, ROC. Electronic address: wwkuo@mail.cmu.edu.tw.",
+          "orcid": null
+        }
+      ],
+      "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+      "publication_model": "Print-Electronic",
+      "citation_status": "MEDLINE",
+      "article_dates": [
+        {
+          "date_type": "Electronic",
+          "year": "2026",
+          "month": "07",
+          "day": "23"
+        }
+      ],
+      "history_dates": [
+        {
+          "pub_status": "received",
+          "year": "2026",
+          "month": "1",
+          "day": "11",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "revised",
+          "year": "2026",
+          "month": "6",
+          "day": "27",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "accepted",
+          "year": "2026",
+          "month": "7",
+          "day": "22",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "medline",
+          "year": "2026",
+          "month": "8",
+          "day": "24",
+          "hour": "23",
+          "minute": "34"
+        },
+        {
+          "pub_status": "pubmed",
+          "year": "2026",
+          "month": "8",
+          "day": "1",
+          "hour": "0",
+          "minute": "36"
+        },
+        {
+          "pub_status": "entrez",
+          "year": "2026",
+          "month": "7",
+          "day": "31",
+          "hour": "18",
+          "minute": "5"
+        }
+      ]
+    },
+    {
+      "pmid": "41937947",
+      "title": "Gynostemma pentaphyllum-derived extracellular vesicles alleviate skin aging by destabilizing STING.",
+      "abstract": "Skin aging represents a multifaceted degenerative process that predisposes to dermatological pathologies, including infections, dermatitis, and malignancies, causing great physical and psychological distress to patients. Conventional therapies, including topical antioxidants and sunscreens, have shown limited efficacy with safety concerns that continue to pose a substantial challenge in the treatment of skin aging. In this context, we pioneered the therapeutic application of Gynostemma pentaphyllum-derived extracellular vesicles (GPEVs), demonstrating their unprecedented efficacy in alleviating UVB-induced skin aging. Specifically, GPEVs restored epidermal integrity by inhibiting collagen degradation and DNA damage, while improving skin hydration. In vitro, the administration of GPEVs led to reduced SA-β-gal activity, enhanced cell proliferation, and diminished senescence-associated secretory phenotype (SASP). Mechanistically, GPEVs prevented CTCF-mediated transcriptional activation of aging-related genes via promoting targeted STING degradation. Notably, the therapeutic effects of GPEVs were entirely abolished upon STING agonism, thereby confirming the target specificity. Our study not only establishes GPEVs as a biocompatible nanotherapeutic agent for addressing skin aging but also represents a paradigm-shifting strategy for the utilization of plant-derived extracellular vesicles, bridging critical gaps in current anti-aging dermatology.",
+      "journal": "Bioactive materials",
+      "publication_year": 2026,
+      "publication_month": "Aug",
+      "publication_day": null,
+      "medline_date": null,
+      "doi": "10.1016/j.bioactmat.2026.03.010",
+      "pmcid": "PMC13050126",
+      "language": "eng",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "authors": [
+        {
+          "display_name": "Dong Wang",
+          "last_name": "Wang",
+          "fore_name": "Dong",
+          "initials": "D",
+          "affiliation": "Department of Pharmacology, School of Pharmacy, Fudan University, Shanghai, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Shaoliang Duan",
+          "last_name": "Duan",
+          "fore_name": "Shaoliang",
+          "initials": "S",
+          "affiliation": "Department of Medicinal Chemistry, School of Pharmacy, Fudan University, Shanghai, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Yujuan Fan",
+          "last_name": "Fan",
+          "fore_name": "Yujuan",
+          "initials": "Y",
+          "affiliation": "Department of Medicinal Chemistry, School of Pharmacy, Fudan University, Shanghai, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Tongqing Chen",
+          "last_name": "Chen",
+          "fore_name": "Tongqing",
+          "initials": "T",
+          "affiliation": "Department of Pharmacology, School of Pharmacy, Fudan University, Shanghai, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Yuxuan Hao",
+          "last_name": "Hao",
+          "fore_name": "Yuxuan",
+          "initials": "Y",
+          "affiliation": "Department of Pharmacology, School of Pharmacy, Fudan University, Shanghai, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Yanan Liang",
+          "last_name": "Liang",
+          "fore_name": "Yanan",
+          "initials": "Y",
+          "affiliation": "Department of Pharmacology, School of Pharmacy, Fudan University, Shanghai, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Jiahui Ni",
+          "last_name": "Ni",
+          "fore_name": "Jiahui",
+          "initials": "J",
+          "affiliation": "Department of Pharmacology, School of Pharmacy, Fudan University, Shanghai, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Xiao Wang",
+          "last_name": "Wang",
+          "fore_name": "Xiao",
+          "initials": "X",
+          "affiliation": "Department of Plastic Surgery, The Second Qilu Hospital of Shandong University, Jinan, 250033, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Xiaoyan Shen",
+          "last_name": "Shen",
+          "fore_name": "Xiaoyan",
+          "initials": "X",
+          "affiliation": "Department of Pharmacology, School of Pharmacy, Fudan University, Shanghai, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Guoqi Cao",
+          "last_name": "Cao",
+          "fore_name": "Guoqi",
+          "initials": "G",
+          "affiliation": "Department of Burns and Wound Repair, WeiFang People's Hospital, Shandong Second Medical University, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Yan You",
+          "last_name": "You",
+          "fore_name": "Yan",
+          "initials": "Y",
+          "affiliation": "Department of Pharmacology, School of Pharmacy, Fudan University, Shanghai, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Zhenzhong Liu",
+          "last_name": "Liu",
+          "fore_name": "Zhenzhong",
+          "initials": "Z",
+          "affiliation": "Department of Plastic Surgery, The Second Qilu Hospital of Shandong University, Jinan, 250033, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Huitang Xia",
+          "last_name": "Xia",
+          "fore_name": "Huitang",
+          "initials": "H",
+          "affiliation": "Department of Plastic Surgery, The First Affiliated Hospital of Shandong First Medical University & Shandong Provincial Qianfoshan Hospital, Jinan, Shandong, 250014, China.",
+          "orcid": null
+        }
+      ],
+      "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+      "publication_model": "Electronic-eCollection",
+      "citation_status": "PubMed-not-MEDLINE",
+      "article_dates": [
+        {
+          "date_type": "Electronic",
+          "year": "2026",
+          "month": "03",
+          "day": "24"
+        }
+      ],
+      "history_dates": [
+        {
+          "pub_status": "received",
+          "year": "2025",
+          "month": "12",
+          "day": "1",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "revised",
+          "year": "2026",
+          "month": "2",
+          "day": "28",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "accepted",
+          "year": "2026",
+          "month": "3",
+          "day": "3",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "medline",
+          "year": "2026",
+          "month": "4",
+          "day": "6",
+          "hour": "12",
+          "minute": "37"
+        },
+        {
+          "pub_status": "pubmed",
+          "year": "2026",
+          "month": "4",
+          "day": "6",
+          "hour": "12",
+          "minute": "36"
+        },
+        {
+          "pub_status": "entrez",
+          "year": "2026",
+          "month": "4",
+          "day": "6",
+          "hour": "6",
+          "minute": "5"
+        },
+        {
+          "pub_status": "pmc-release",
+          "year": "2026",
+          "month": "3",
+          "day": "24",
+          "hour": null,
+          "minute": null
+        }
+      ]
+    },
+    {
+      "pmid": "41061702",
+      "title": "Single-cell and spatial detection of senescent cells using DeepScence.",
+      "abstract": "Accurately identifying senescent cells is essential for studying their spatial and molecular features. We developed DeepScence, a method based on deep neural networks, to identify senescent cells in single-cell and spatial transcriptomics data. DeepScence is based on CoreScence, a senescence-associated gene set we curated that incorporates information from multiple published gene sets. We demonstrate that DeepScence can accurately identify senescent cells in single-cell gene expression data collected both in vitro and in vivo, as well as in spatial transcriptomics data generated by different platforms, substantially outperforming existing methods.",
+      "journal": "Cell genomics",
+      "publication_year": 2025,
+      "publication_month": "Dec",
+      "publication_day": 10,
+      "medline_date": null,
+      "doi": "10.1016/j.xgen.2025.101035",
+      "pmcid": "PMC12802646",
+      "language": "eng",
+      "publication_types": [
+        "Journal Article",
+        "Research Support, N.I.H., Extramural"
+      ],
+      "authors": [
+        {
+          "display_name": "Yilong Qu",
+          "last_name": "Qu",
+          "fore_name": "Yilong",
+          "initials": "Y",
+          "affiliation": "Department of Biostatistics and Bioinformatics, Duke University School of Medicine, Durham, NC, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Beijie Ji",
+          "last_name": "Ji",
+          "fore_name": "Beijie",
+          "initials": "B",
+          "affiliation": "Department of Statistical Science, Duke University, Durham, NC, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Runze Dong",
+          "last_name": "Dong",
+          "fore_name": "Runze",
+          "initials": "R",
+          "affiliation": "Department of Biochemistry, University of Washington, Seattle, WA, USA; Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Liangcai Gu",
+          "last_name": "Gu",
+          "fore_name": "Liangcai",
+          "initials": "L",
+          "affiliation": "Department of Biochemistry, University of Washington, Seattle, WA, USA; Institute for Protein Design, University of Washington, Seattle, WA, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Cliburn Chan",
+          "last_name": "Chan",
+          "fore_name": "Cliburn",
+          "initials": "C",
+          "affiliation": "Department of Biostatistics and Bioinformatics, Duke University School of Medicine, Durham, NC, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Jichun Xie",
+          "last_name": "Xie",
+          "fore_name": "Jichun",
+          "initials": "J",
+          "affiliation": "Department of Biostatistics and Bioinformatics, Duke University School of Medicine, Durham, NC, USA; Department of Mathematics, Duke University, Durham, NC, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Carolyn Glass",
+          "last_name": "Glass",
+          "fore_name": "Carolyn",
+          "initials": "C",
+          "affiliation": "Department of Pathology, Duke University School of Medicine, Durham, NC, USA; Department of Surgery, Duke University School of Medicine, Durham, NC, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Xiao-Fan Wang",
+          "last_name": "Wang",
+          "fore_name": "Xiao-Fan",
+          "initials": "XF",
+          "affiliation": "Department of Pharmacology and Cancer Biology, Duke University School of Medicine, Durham, NC, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Andrew B Nixon",
+          "last_name": "Nixon",
+          "fore_name": "Andrew B",
+          "initials": "AB",
+          "affiliation": "Department of Medicine, Duke University School of Medicine, Durham, NC, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Zhicheng Ji",
+          "last_name": "Ji",
+          "fore_name": "Zhicheng",
+          "initials": "Z",
+          "affiliation": "Department of Biostatistics and Bioinformatics, Duke University School of Medicine, Durham, NC, USA. Electronic address: zhicheng.ji@duke.edu.",
+          "orcid": null
+        }
+      ],
+      "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+      "publication_model": "Print-Electronic",
+      "citation_status": "MEDLINE",
+      "article_dates": [
+        {
+          "date_type": "Electronic",
+          "year": "2025",
+          "month": "10",
+          "day": "07"
+        }
+      ],
+      "history_dates": [
+        {
+          "pub_status": "received",
+          "year": "2024",
+          "month": "10",
+          "day": "31",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "revised",
+          "year": "2025",
+          "month": "4",
+          "day": "8",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "accepted",
+          "year": "2025",
+          "month": "9",
+          "day": "10",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "medline",
+          "year": "2025",
+          "month": "12",
+          "day": "12",
+          "hour": "3",
+          "minute": "29"
+        },
+        {
+          "pub_status": "pubmed",
+          "year": "2025",
+          "month": "10",
+          "day": "9",
+          "hour": "0",
+          "minute": "30"
+        },
+        {
+          "pub_status": "entrez",
+          "year": "2025",
+          "month": "10",
+          "day": "8",
+          "hour": "18",
+          "minute": "41"
+        },
+        {
+          "pub_status": "pmc-release",
+          "year": "2025",
+          "month": "10",
+          "day": "7",
+          "hour": null,
+          "minute": null
+        }
+      ]
+    },
+    {
+      "pmid": "41802194",
+      "title": "Integrated single-nucleus transcriptomic and chromatin accessibility analysis reveals key molecular basis of human testicular aging.",
+      "abstract": "The human testis, a crucial organ in male reproduction, is mainly responsible for spermatogenesis and androgen production. As men age, testicular function declines, yet the underlying molecular mechanisms are still not well understood. To elucidate the mechanisms of human testicular aging, we performed an integrated analysis of single-nucleus transcriptomes and chromatin accessibility (snRNA-seq and snATAC-seq) on pathologically confirmed non-tumor testicular tissues from young and aged individuals. Our integrated multi-omic analysis reveals significant aging-induced alterations in the testis transcriptome, particularly affecting genes linked to spermatogenesis. Significant aging-related changes were also observed in Sertoli and Leydig cells, with Sertoli cells exhibiting increased sensitivity to environmental influences as age. Furthermore, the expression of Wntless (WLS), a Wnt transporter, was substantially upregulated in Sertoli cells of aged testes, which was correlated with cellular senescence and the disruption of tight junctions. Overexpression of WLS in Sertoli cells significantly accelerated senescence in vitro, implying a potential role for WLS in testicular aging. Our study provides a detailed multi-omic map of the transcriptomic and chromatin accessibility changes in the human testis during aging, offering insights into the cellular and molecular mechanisms behind these changes, and identifying potential therapeutic targets for interventions against aging-related declines in male reproductive health.",
+      "journal": "Journal of molecular cell biology",
+      "publication_year": 2026,
+      "publication_month": "Jul",
+      "publication_day": 3,
+      "medline_date": null,
+      "doi": "10.1093/jmcb/mjag001",
+      "pmcid": "PMC13572877",
+      "language": "eng",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "authors": [
+        {
+          "display_name": "Weihao Sun",
+          "last_name": "Sun",
+          "fore_name": "Weihao",
+          "initials": "W",
+          "affiliation": "Department of Urology, Changhai Hospital, Second Military Medical University (Naval Medical University), Shanghai 200433, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Hongyu Liu",
+          "last_name": "Liu",
+          "fore_name": "Hongyu",
+          "initials": "H",
+          "affiliation": "CAS Key Laboratory of Computational Biology, Shanghai Institute of Nutrition and Health, Chinese Academy of Sciences, University of Chinese Academy of Sciences, Shanghai 200031, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Guanyu Ren",
+          "last_name": "Ren",
+          "fore_name": "Guanyu",
+          "initials": "G",
+          "affiliation": "Department of Urology, Changhai Hospital, Second Military Medical University (Naval Medical University), Shanghai 200433, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Pengcheng Pang",
+          "last_name": "Pang",
+          "fore_name": "Pengcheng",
+          "initials": "P",
+          "affiliation": "State Key Laboratory of Cell Biology, Shanghai Key Laboratory of Molecular Andrology, Shanghai Institute of Biochemistry and Cell Biology, CAS Center for Excellence in Molecular Cell Science, University of Chinese Academy of Sciences, Chinese Academy of Sciences, Shanghai 200031, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Zhuanghui Feng",
+          "last_name": "Feng",
+          "fore_name": "Zhuanghui",
+          "initials": "Z",
+          "affiliation": "Department of Urology, Changhai Hospital, Second Military Medical University (Naval Medical University), Shanghai 200433, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Lei Wang",
+          "last_name": "Wang",
+          "fore_name": "Lei",
+          "initials": "L",
+          "affiliation": "Department of Urology, Changhai Hospital, Second Military Medical University (Naval Medical University), Shanghai 200433, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Shuguang Piao",
+          "last_name": "Piao",
+          "fore_name": "Shuguang",
+          "initials": "S",
+          "affiliation": "Department of Urology, Changhai Hospital, Second Military Medical University (Naval Medical University), Shanghai 200433, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Miaoxia He",
+          "last_name": "He",
+          "fore_name": "Miaoxia",
+          "initials": "M",
+          "affiliation": "Department of Pathology, Changhai Hospital, Second Military Medical University, Shanghai 200433, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Haoyu Shen",
+          "last_name": "Shen",
+          "fore_name": "Haoyu",
+          "initials": "H",
+          "affiliation": "CAS Key Laboratory of Computational Biology, Shanghai Institute of Nutrition and Health, Chinese Academy of Sciences, University of Chinese Academy of Sciences, Shanghai 200031, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Jinsong Li",
+          "last_name": "Li",
+          "fore_name": "Jinsong",
+          "initials": "J",
+          "affiliation": "State Key Laboratory of Cell Biology, Shanghai Key Laboratory of Molecular Andrology, Shanghai Institute of Biochemistry and Cell Biology, CAS Center for Excellence in Molecular Cell Science, University of Chinese Academy of Sciences, Chinese Academy of Sciences, Shanghai 200031, China.",
+          "orcid": "0000-0003-3456-662X"
+        },
+        {
+          "display_name": "Xin Li",
+          "last_name": "Li",
+          "fore_name": "Xin",
+          "initials": "X",
+          "affiliation": "CAS Key Laboratory of Computational Biology, Shanghai Institute of Nutrition and Health, Chinese Academy of Sciences, University of Chinese Academy of Sciences, Shanghai 200031, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Chenghua Yang",
+          "last_name": "Yang",
+          "fore_name": "Chenghua",
+          "initials": "C",
+          "affiliation": "Department of Urology, Changhai Hospital, Second Military Medical University (Naval Medical University), Shanghai 200433, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Linhui Wang",
+          "last_name": "Wang",
+          "fore_name": "Linhui",
+          "initials": "L",
+          "affiliation": "Department of Urology, Changhai Hospital, Second Military Medical University (Naval Medical University), Shanghai 200433, China.",
+          "orcid": null
+        },
+        {
+          "display_name": "Zhiyong Liu",
+          "last_name": "Liu",
+          "fore_name": "Zhiyong",
+          "initials": "Z",
+          "affiliation": "Department of Urology, Changhai Hospital, Second Military Medical University (Naval Medical University), Shanghai 200433, China.",
+          "orcid": null
+        }
+      ],
+      "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+      "publication_model": "Print",
+      "citation_status": "MEDLINE",
+      "article_dates": [],
+      "history_dates": [
+        {
+          "pub_status": "received",
+          "year": "2025",
+          "month": "5",
+          "day": "7",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "revised",
+          "year": "2025",
+          "month": "9",
+          "day": "17",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "accepted",
+          "year": "2025",
+          "month": "11",
+          "day": "29",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "medline",
+          "year": "2026",
+          "month": "9",
+          "day": "14",
+          "hour": "11",
+          "minute": "40"
+        },
+        {
+          "pub_status": "pubmed",
+          "year": "2026",
+          "month": "3",
+          "day": "9",
+          "hour": "19",
+          "minute": "0"
+        },
+        {
+          "pub_status": "entrez",
+          "year": "2026",
+          "month": "3",
+          "day": "9",
+          "hour": "16",
+          "minute": "23"
+        },
+        {
+          "pub_status": "pmc-release",
+          "year": "2026",
+          "month": "3",
+          "day": "9",
+          "hour": null,
+          "minute": null
+        }
+      ]
+    }
+  ],
+  "neurodermatology_search": [
+    "43226798"
+  ],
+  "neurodermatology_records": [
+    {
+      "pmid": "43226798",
+      "title": "Cardiovascular Neurodermatology: The Skin-Vascular-Brain Axis in Menopause-Associated Estrogen Deficiency and Biological Aging.",
+      "abstract": "Current evidence indicates that ovarian aging contributes to dysfunction across multiple organ systems, relationships that have been largely neglected. However, estrogen decline and loss during the perimenopausal and menopausal transitions may accelerate vascular-metabolic-inflammatory aging processes with both cardiovascular and brain health, thereby increasing susceptibility to cardiovascular disease, cognitive decline and dementia in women. This perspective is particularly valuable because it treats the cardiovascular system and brain as interconnected targets of estrogen-dependent aging. Although, evidence linking specific cutaneous phenotypes directly to dementia remains preliminary. Integrating dermatological, cardiovascular, and neurological parameters reveals shared biological pathways that are difficult to identify when these organ systems are studied independently. Ultimately, understanding these connections may contribute to earlier identification of women undergoing accelerated biological aging, provide new experimental approaches to studying, and modifying, the processes that contribute to declining health and wellbeing. In this perspective, we introduce and outline Cardiovascular Neurodermatology as an emerging conceptual framework, which identifies menopause-associated estrogen deficiency as the biological context and establishes the skin-vascular-brain relationship as a central scientific theme. We argue that these connections and this conceptual model are supported by emerging literature, and, therefore, skin aging may serve as an externally observable manifestation of broader aging processes or trajectories that involve the concurrent decline in cardiovascular and neurological function.",
+      "journal": "Aging and disease",
+      "publication_year": 2026,
+      "publication_month": "Dec",
+      "publication_day": 14,
+      "medline_date": null,
+      "doi": "10.14336/AD.2026.1422",
+      "pmcid": null,
+      "language": "eng",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "authors": [
+        {
+          "display_name": "Edwin D Lephart",
+          "last_name": "Lephart",
+          "fore_name": "Edwin D",
+          "initials": "ED",
+          "affiliation": "Department of Cell Biology, Physiology, The Neuroscience Center, BYU Medical Society, Brigham Young University, Provo, Utah, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Dawson W Hedges",
+          "last_name": "Hedges",
+          "fore_name": "Dawson W",
+          "initials": "DW",
+          "affiliation": "Department of Psychology and The Neuroscience Center, Brigham Young University, Provo, Utah, USA.",
+          "orcid": null
+        },
+        {
+          "display_name": "Zoe D Draelos",
+          "last_name": "Draelos",
+          "fore_name": "Zoe D",
+          "initials": "ZD",
+          "affiliation": "Dermatology Consulting Services, PLLC, High Point, North Carolina, USA.",
+          "orcid": null
+        }
+      ],
+      "publication_date_source": "Article/Journal/JournalIssue/PubDate",
+      "publication_model": "Print-Electronic",
+      "citation_status": "Publisher",
+      "article_dates": [
+        {
+          "date_type": "Electronic",
+          "year": "2026",
+          "month": "12",
+          "day": "14"
+        }
+      ],
+      "history_dates": [
+        {
+          "pub_status": "received",
+          "year": "2026",
+          "month": "11",
+          "day": "11",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "accepted",
+          "year": "2026",
+          "month": "12",
+          "day": "9",
+          "hour": null,
+          "minute": null
+        },
+        {
+          "pub_status": "medline",
+          "year": "2026",
+          "month": "12",
+          "day": "22",
+          "hour": "18",
+          "minute": "39"
+        },
+        {
+          "pub_status": "pubmed",
+          "year": "2026",
+          "month": "12",
+          "day": "22",
+          "hour": "18",
+          "minute": "39"
+        },
+        {
+          "pub_status": "entrez",
+          "year": "2026",
+          "month": "12",
+          "day": "22",
+          "hour": "11",
+          "minute": "13"
+        }
+      ]
+    }
+  ]
+}

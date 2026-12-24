@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-24T08:04:14.936638Z",
+  "generated_at": "2026-12-24T08:55:04.345913Z",
   "publication_status": "published",
   "data_mode": "cumulative_mixed_sources",
-  "batch_id": "confirmed-healthy-aging-supplements-20261224",
+  "batch_id": "confirmed-immune-gut-selection-20261224",
   "latest_edition_date": "2026-12-24",
   "site": {
     "title": "科研文献速递",
@@ -23,11 +23,11 @@
     }
   },
   "summary": {
-    "retrieved": 53,
-    "included": 50,
+    "retrieved": 73,
+    "included": 70,
     "excluded": 2,
     "manual_review": 1,
-    "quality_pass": 50,
+    "quality_pass": 70,
     "quality_review": 0,
     "quality_reject": 0
   },
@@ -43,10 +43,20 @@
       "description": "关注健康免疫功能、免疫稳态、炎症调节、免疫衰老、黏膜免疫、免疫代谢以及营养或天然成分与免疫。",
       "status": "active",
       "paper_ids": [
+        63,
+        64,
+        58,
+        66,
         14,
+        62,
+        60,
+        61,
+        59,
+        67,
+        65,
         15
       ],
-      "paper_count": 2
+      "paper_count": 12
     },
     {
       "code": "healthy_aging",
@@ -86,13 +96,23 @@
       "paper_ids": [
         4,
         9,
+        68,
         14,
         8,
         5,
+        71,
+        72,
+        76,
         6,
-        7
+        75,
+        74,
+        7,
+        73,
+        77,
+        70,
+        69
       ],
-      "paper_count": 7
+      "paper_count": 17
     },
     {
       "code": "musculoskeletal_health",
@@ -2386,6 +2406,183 @@
       "curated_content": true
     },
     {
+      "paper_id": 63,
+      "paper_task_id": "confirmed-immune_health-43186863-20261224",
+      "title": "Astragalus membranaceus and its bioactive compounds: A promising multi-target strategy against viral infections and associated inflammation.",
+      "ai_title": "黄芪活性成分的抗病毒与炎症调节策略",
+      "authors": [
+        {
+          "name": "Anier",
+          "orcid": null,
+          "affiliation": "College of Animal Science and Technology, Inner Mongolia Minzu University , Tongliao, Inner Mongolia, 028000, China; College of Beef Cattle Industry, Inner Mongolia Minzu University, Tongliao, Inner Mongolia, 028000, China."
+        },
+        {
+          "name": "Song Y",
+          "orcid": null,
+          "affiliation": "College of Animal Science and Technology, Inner Mongolia Minzu University , Tongliao, Inner Mongolia, 028000, China; College of Beef Cattle Industry, Inner Mongolia Minzu University, Tongliao, Inner Mongolia, 028000, China."
+        },
+        {
+          "name": "Aodungerile",
+          "orcid": null,
+          "affiliation": "Mongolian Medical College, Inner Mongolia Minzu University, Tongliao, 028000, Inner Mongolia, China."
+        },
+        {
+          "name": "Bai L",
+          "orcid": null,
+          "affiliation": "Mongolian Medical College, Inner Mongolia Minzu University, Tongliao, 028000, Inner Mongolia, China. Electronic address: namujila@126.com."
+        },
+        {
+          "name": "Wen S",
+          "orcid": null,
+          "affiliation": "College of Animal Science and Technology, Inner Mongolia Minzu University , Tongliao, Inner Mongolia, 028000, China; College of Beef Cattle Industry, Inner Mongolia Minzu University, Tongliao, Inner Mongolia, 028000, China. Electronic address: wen0516@126.com."
+        }
+      ],
+      "journal": "Journal of ethnopharmacology",
+      "journal_metric": {
+        "canonical_name": "Journal of ethnopharmacology",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-12-14",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-12-14",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-12-14",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "other",
+      "identifiers": {
+        "pmid": "43186863",
+        "doi": "10.1016/j.jep.2026.122772",
+        "pmcid": null
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/43186863/",
+        "https://doi.org/10.1016/j.jep.2026.122772"
+      ],
+      "domain_codes": [
+        "immune_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "黄芪多糖、黄芪甲苷和黄酮具有抗病毒与宿主调节研究基础。",
+        "objective": "评价黄芪主要活性成分的抗病毒、免疫调节、抗炎及疫苗佐剂证据。",
+        "methods": {
+          "design": "结构化叙述性检索PubMed、Web of Science和CNKI，按实验层级、制备类型和作用方式归纳。",
+          "intervention": "按原研究方案；摘要未完整展开。",
+          "comparator": "按原研究设置相应对照。",
+          "duration": "检索截至2026年9月。"
+        },
+        "sample": {
+          "size": null,
+          "population": "详见原文摘要；未在摘要中统一报告样本量。",
+          "species": "详见原文。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "文章强调当前证据主要为临床前活性。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Current evidence supports distinct preclinical antiviral and host-modulatory activities of Astragalus constituents rather than an established clinically effective multi-target antiviral system.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "未来研究应优先标准化和人体验证。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Future studies should prioritize standardized preparations, pharmacokinetics, causal target validation, safety assessment, and well-designed human studies.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "制剂标准化、药代、因果靶点和人体研究不足，临床有效性尚未确立。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "研发需明确具体成分和制备标准，避免将不同黄芪制剂的证据混合外推。",
+            "evidence_boundary": "制剂标准化、药代、因果靶点和人体研究不足，临床有效性尚未确立。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "制剂标准化、药代、因果靶点和人体研究不足，临床有效性尚未确立。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "黄芪活性成分的抗病毒与炎症调节策略",
+        "research_background": "黄芪多糖、黄芪甲苷和黄酮具有抗病毒与宿主调节研究基础。",
+        "research_objective": "评价黄芪主要活性成分的抗病毒、免疫调节、抗炎及疫苗佐剂证据。",
+        "study_design": "结构化叙述性检索PubMed、Web of Science和CNKI，按实验层级、制备类型和作用方式归纳。",
+        "core_results": [
+          "黄芪成分涉及抑制病毒复制、调节免疫、炎症和凋亡等机制。",
+          "当前支持的是不同临床前活性，而非已确立的临床多靶点抗病毒体系。"
+        ],
+        "limitations": [
+          "制剂标准化、药代、因果靶点和人体研究不足，临床有效性尚未确立。"
+        ],
+        "rd_implications": [
+          "研发需明确具体成分和制备标准，避免将不同黄芪制剂的证据混合外推。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/43186863/",
+          "https://doi.org/10.1016/j.jep.2026.122772"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "制剂标准化、药代、因果靶点和人体研究不足，临床有效性尚未确立。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "制剂标准化、药代、因果靶点和人体研究不足，临床有效性尚未确立。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Journal of ethnopharmacology. 2026-12-14.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
+    },
+    {
       "paper_id": 51,
       "paper_task_id": "confirmed-aging-43226798-20261224",
       "title": "Cardiovascular Neurodermatology: The Skin-Vascular-Brain Axis in Menopause-Associated Estrogen Deficiency and Biological Aging.",
@@ -2629,6 +2826,198 @@
       "collection_memberships": [],
       "entry_route": "entry_4_priority_journals",
       "publication_confirmation": "用户于2026-12-24明确提供并确认加入本期延衰文献"
+    },
+    {
+      "paper_id": 64,
+      "paper_task_id": "confirmed-immune_health-43148783-20261224",
+      "title": "Dendritic fibrous nano-silica - Rehmannia glutinosa polysaccharide complex carrier enhances immune responses to an orally delivered model antigen.",
+      "ai_title": "地黄多糖复合纳米载体增强口服抗原免疫",
+      "authors": [
+        {
+          "name": "Shi X",
+          "orcid": null,
+          "affiliation": "Institute of Traditional Chinese Veterinary Medicine, College of Veterinary Medicine, Nanjing Agricultural University, Nanjing, 210095, PR China."
+        },
+        {
+          "name": "Yu L",
+          "orcid": null,
+          "affiliation": "Institute of Traditional Chinese Veterinary Medicine, College of Veterinary Medicine, Nanjing Agricultural University, Nanjing, 210095, PR China."
+        },
+        {
+          "name": "Zhao X",
+          "orcid": null,
+          "affiliation": "Institute of Traditional Chinese Veterinary Medicine, College of Veterinary Medicine, Nanjing Agricultural University, Nanjing, 210095, PR China."
+        },
+        {
+          "name": "Lu X",
+          "orcid": null,
+          "affiliation": "Institute of Traditional Chinese Veterinary Medicine, College of Veterinary Medicine, Nanjing Agricultural University, Nanjing, 210095, PR China."
+        },
+        {
+          "name": "Lin F",
+          "orcid": null,
+          "affiliation": "Institute of Traditional Chinese Veterinary Medicine, College of Veterinary Medicine, Nanjing Agricultural University, Nanjing, 210095, PR China."
+        },
+        {
+          "name": "Yang Y",
+          "orcid": null,
+          "affiliation": "Institute of Traditional Chinese Veterinary Medicine, College of Veterinary Medicine, Nanjing Agricultural University, Nanjing, 210095, PR China."
+        },
+        {
+          "name": "Fang K",
+          "orcid": null,
+          "affiliation": "Institute of Traditional Chinese Veterinary Medicine, College of Veterinary Medicine, Nanjing Agricultural University, Nanjing, 210095, PR China."
+        },
+        {
+          "name": "Wang D",
+          "orcid": null,
+          "affiliation": "Institute of Traditional Chinese Veterinary Medicine, College of Veterinary Medicine, Nanjing Agricultural University, Nanjing, 210095, PR China. Electronic address: dywang@njau.edu.cn."
+        }
+      ],
+      "journal": "International journal of biological macromolecules",
+      "journal_metric": {
+        "canonical_name": "International journal of biological macromolecules",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-12-07",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-12-07",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-12-07",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "animal",
+      "identifiers": {
+        "pmid": "43148783",
+        "doi": "10.1016/j.ijbiomac.2026.155582",
+        "pmcid": null
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/43148783/",
+        "https://doi.org/10.1016/j.ijbiomac.2026.155582"
+      ],
+      "domain_codes": [
+        "immune_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "animal",
+        "evidence_level": null,
+        "background": "口服疫苗受胃肠抗原降解和免疫刺激不足限制。",
+        "objective": "构建DFNS-RGP口服抗原递送平台并评价系统与黏膜免疫。",
+        "methods": {
+          "design": "以BSA为模型抗原，开展模拟胃肠释放、树突状细胞实验和口服免疫。",
+          "intervention": "口服BSA@DFNS-RGP并进行体外抗原递送。",
+          "comparator": "相应游离抗原、载体和免疫对照。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "BSA模型抗原、骨髓来源树突状细胞及口服免疫动物；摘要未报告动物数。",
+          "species": "小鼠来源细胞及实验动物。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "口服BSA@DFNS-RGP增强多类免疫细胞应答。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Oral immunization with BSA@DFNS-RGP enhanced activation-associated responses of dendritic cells (DCs), T cells, and B cells in mesenteric lymph nodes (MLNs).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "免疫同时提高肠道sIgA和血清特异性抗体。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "In addition, BSA@DFNS-RGP immunization was associated with increased frequencies of T cells with memory-associated phenotypes, increased total sIgA levels in intestinal lavage fluid and enhanced BSA-specific serum antibody responses.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "模型抗原和动物免疫结果不能直接代表具体疫苗的人体保护效力。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "该平台可继续评价真实抗原、口服稳定性、剂量和免疫保护效果。",
+            "evidence_boundary": "模型抗原和动物免疫结果不能直接代表具体疫苗的人体保护效力。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "模型抗原和动物免疫结果不能直接代表具体疫苗的人体保护效力。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "地黄多糖复合纳米载体增强口服抗原免疫",
+        "research_background": "口服疫苗受胃肠抗原降解和免疫刺激不足限制。",
+        "research_objective": "构建DFNS-RGP口服抗原递送平台并评价系统与黏膜免疫。",
+        "study_design": "以BSA为模型抗原，开展模拟胃肠释放、树突状细胞实验和口服免疫。",
+        "core_results": [
+          "DFNS-RGP促进抗原摄取和树突状细胞成熟与免疫活化。",
+          "口服免疫增强肠系膜淋巴结T、B细胞应答、肠道sIgA及血清特异性抗体。"
+        ],
+        "limitations": [
+          "模型抗原和动物免疫结果不能直接代表具体疫苗的人体保护效力。"
+        ],
+        "rd_implications": [
+          "该平台可继续评价真实抗原、口服稳定性、剂量和免疫保护效果。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/43148783/",
+          "https://doi.org/10.1016/j.ijbiomac.2026.155582"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "模型抗原和动物免疫结果不能直接代表具体疫苗的人体保护效力。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "模型抗原和动物免疫结果不能直接代表具体疫苗的人体保护效力。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "International journal of biological macromolecules. 2026-12-07.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
     },
     {
       "paper_id": 34,
@@ -2936,6 +3325,191 @@
       "publication_confirmation": "用户于2026-12-24第二轮候选复核时明确确认加入正式网页"
     },
     {
+      "paper_id": 58,
+      "paper_task_id": "confirmed-immune_health-43178875-20261224",
+      "title": "Regulation of intestinal microbiota enhancement of immune mechanisms by traditional Chinese medicine polysaccharides.",
+      "ai_title": "中药多糖通过肠道菌群增强免疫的机制",
+      "authors": [
+        {
+          "name": "Ma H",
+          "orcid": null,
+          "affiliation": "College of Chinese Medicinal Materials, Jilin Agricultural University, Changchun, Jilin, China."
+        },
+        {
+          "name": "Sun D",
+          "orcid": null,
+          "affiliation": "College of Chinese Medicinal Materials, Jilin Agricultural University, Changchun, Jilin, China."
+        },
+        {
+          "name": "Lei Z",
+          "orcid": null,
+          "affiliation": "College of Chinese Medicinal Materials, Jilin Agricultural University, Changchun, Jilin, China."
+        },
+        {
+          "name": "Liu S",
+          "orcid": null,
+          "affiliation": "College of Chinese Medicinal Materials, Jilin Agricultural University, Changchun, Jilin, China."
+        },
+        {
+          "name": "Guo J",
+          "orcid": null,
+          "affiliation": "College of Chinese Medicinal Materials, Jilin Agricultural University, Changchun, Jilin, China."
+        },
+        {
+          "name": "He Z",
+          "orcid": null,
+          "affiliation": "College of Chinese Medicinal Materials, Jilin Agricultural University, Changchun, Jilin, China."
+        },
+        {
+          "name": "Du R",
+          "orcid": null,
+          "affiliation": "Yanbian University, Yanji, Jilin, China."
+        },
+        {
+          "name": "Zhou J",
+          "orcid": null,
+          "affiliation": "College of Chinese Medicinal Materials, Jilin Agricultural University, Changchun, Jilin, China."
+        },
+        {
+          "name": "Xing J",
+          "orcid": null,
+          "affiliation": "Department of Gastroenterology, Jiangsu Province Hospital of Chinese Medicine, Affiliated Hospital of Nanjing University of Chinese Medicine, Nanjing, Jiangsu, China."
+        }
+      ],
+      "journal": "Frontiers in immunology",
+      "journal_metric": {
+        "canonical_name": "Frontiers in immunology",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-11-27",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-11-27",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-11-27",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "other",
+      "identifiers": {
+        "pmid": "43178875",
+        "doi": "10.3389/fimmu.2026.2002800",
+        "pmcid": null
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/43178875/",
+        "https://doi.org/10.3389/fimmu.2026.2002800"
+      ],
+      "domain_codes": [
+        "immune_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "中药多糖来源广泛，肠道菌群与免疫稳态密切相关。",
+        "objective": "综述中药多糖调节肠道菌群并增强先天和适应性免疫的研究进展。",
+        "methods": {
+          "design": "叙述性综述，归纳多糖的菌群调节、抗体分泌和免疫增强机制。",
+          "intervention": "按原研究方案；摘要未完整展开。",
+          "comparator": "按原研究设置相应对照。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "详见原文摘要；未在摘要中统一报告样本量。",
+          "species": "详见原文。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "中药多糖具有免疫调节作用。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Studies have shown that polysaccharides from traditional Chinese medicine possess significant immunomodulatory effects; they can effectively regulate both innate and adaptive immunity, enhance humoral and cellular immunity, and boost immune activity through various mechanisms, with oral administration being the primary route by which these polysaccharides exert their pharmacological effects in vivo.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "综述性证据受原始研究模型、制备方法和质量差异限制，不能直接推断特定产品的临床功效。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "后续应围绕明确多糖结构、剂量和菌群代谢路径开展标准化验证。",
+            "evidence_boundary": "综述性证据受原始研究模型、制备方法和质量差异限制，不能直接推断特定产品的临床功效。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "综述性证据受原始研究模型、制备方法和质量差异限制，不能直接推断特定产品的临床功效。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "中药多糖通过肠道菌群增强免疫的机制",
+        "research_background": "中药多糖来源广泛，肠道菌群与免疫稳态密切相关。",
+        "research_objective": "综述中药多糖调节肠道菌群并增强先天和适应性免疫的研究进展。",
+        "study_design": "叙述性综述，归纳多糖的菌群调节、抗体分泌和免疫增强机制。",
+        "core_results": [
+          "中药多糖可通过多种途径调节先天和适应性免疫，并增强体液和细胞免疫。",
+          "文章系统总结了肠道菌群介导的免疫调节及抗体分泌机制。"
+        ],
+        "limitations": [
+          "综述性证据受原始研究模型、制备方法和质量差异限制，不能直接推断特定产品的临床功效。"
+        ],
+        "rd_implications": [
+          "后续应围绕明确多糖结构、剂量和菌群代谢路径开展标准化验证。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/43178875/",
+          "https://doi.org/10.3389/fimmu.2026.2002800"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "综述性证据受原始研究模型、制备方法和质量差异限制，不能直接推断特定产品的临床功效。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "综述性证据受原始研究模型、制备方法和质量差异限制，不能直接推断特定产品的临床功效。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Frontiers in immunology. 2026-11-27.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
+    },
+    {
       "paper_id": 9,
       "paper_task_id": "dfcb5004-9782-4fea-8c9c-06cfc847f502",
       "title": "Microbial inositol phosphates orchestrate host diurnal metabolism and energy homeostasis via HDAC3.",
@@ -3240,6 +3814,198 @@
       "source_database": "pubmed",
       "article_type": null,
       "collection_memberships": []
+    },
+    {
+      "paper_id": 66,
+      "paper_task_id": "confirmed-immune_health-43060541-20261224",
+      "title": "A pectic polysaccharide from Codonopsis pilosula alleviates cyclophosphamide-induced immunosuppression and intestinal immune dysregulation.",
+      "ai_title": "党参果胶多糖改善免疫抑制与肠道免疫失衡",
+      "authors": [
+        {
+          "name": "Zhang J",
+          "orcid": null,
+          "affiliation": "College of Pharmacy, Lanzhou University, Lanzhou, China."
+        },
+        {
+          "name": "Wang Y",
+          "orcid": null,
+          "affiliation": "College of Pharmacy, Lanzhou University, Lanzhou, China."
+        },
+        {
+          "name": "Meng Y",
+          "orcid": null,
+          "affiliation": "College of Pharmacy, Lanzhou University, Lanzhou, China."
+        },
+        {
+          "name": "Dun L",
+          "orcid": null,
+          "affiliation": "College of Pharmacy, Lanzhou University, Lanzhou, China."
+        },
+        {
+          "name": "Liang W",
+          "orcid": null,
+          "affiliation": "College of Pharmacy, Lanzhou University, Lanzhou, China."
+        },
+        {
+          "name": "Li Y",
+          "orcid": null,
+          "affiliation": "College of Pharmacy, Lanzhou University, Lanzhou, China."
+        },
+        {
+          "name": "Shao Y",
+          "orcid": null,
+          "affiliation": "College of Pharmacy, Lanzhou University, Lanzhou, China."
+        },
+        {
+          "name": "Hu F",
+          "orcid": null,
+          "affiliation": "College of Pharmacy, Lanzhou University, Lanzhou, China."
+        }
+      ],
+      "journal": "Frontiers in pharmacology",
+      "journal_metric": {
+        "canonical_name": "Frontiers in pharmacology",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-11-05",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-11-05",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-11-05",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "animal",
+      "identifiers": {
+        "pmid": "43060541",
+        "doi": "10.3389/fphar.2026.1970673",
+        "pmcid": "PMC13781953"
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/43060541/",
+        "https://doi.org/10.3389/fphar.2026.1970673"
+      ],
+      "domain_codes": [
+        "immune_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "animal",
+        "evidence_level": null,
+        "background": "党参多糖具有系统和肠道免疫调节潜力，但其对CTX免疫抑制的作用需进一步明确。",
+        "objective": "评价CPP1b对免疫抑制小鼠免疫器官、肠黏膜、菌群和短链脂肪酸的影响。",
+        "methods": {
+          "design": "CTX诱导免疫抑制小鼠，结合免疫指标、组织病理、16S rDNA、SCFA动态检测和蛋白表达。",
+          "intervention": "免疫抑制小鼠给予党参果胶多糖CPP1b。",
+          "comparator": "正常及CTX模型对照。",
+          "duration": "给药期间动态检测SCFAs；摘要未报告具体天数。"
+        },
+        "sample": {
+          "size": null,
+          "population": "CTX诱导免疫抑制小鼠；摘要未报告各组动物数。",
+          "species": "小鼠。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "CPP1b改善CTX诱导的免疫抑制相关指标。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "CPP1b significantly ameliorated CTX-induced body weight loss (P < 0.01), increased thymus and spleen indexes (P < 0.01), restored peripheral immune cell counts and CD4+/CD8+ T cell ratios (P < 0.05), increased pro-inflammatory cytokines TNF-α, IL-1β, IL-6 and IFN-γ (P < 0.05).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "CPP1b上调三种短链脂肪酸相关受体。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Western blotting results demonstrated that CPP1b significantly upregulated the protein expression of G-protein-coupled receptors (GPCRs)-GPR41, GPR43 and GPR109A (P < 0.05).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "动物模型和相关性分析不能证明人体疗效或菌群变化的因果作用。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "可进一步围绕CPP1b结构、菌群代谢和肠黏膜保护建立标准化机制证据。",
+            "evidence_boundary": "动物模型和相关性分析不能证明人体疗效或菌群变化的因果作用。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "动物模型和相关性分析不能证明人体疗效或菌群变化的因果作用。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "党参果胶多糖改善免疫抑制与肠道免疫失衡",
+        "research_background": "党参多糖具有系统和肠道免疫调节潜力，但其对CTX免疫抑制的作用需进一步明确。",
+        "research_objective": "评价CPP1b对免疫抑制小鼠免疫器官、肠黏膜、菌群和短链脂肪酸的影响。",
+        "study_design": "CTX诱导免疫抑制小鼠，结合免疫指标、组织病理、16S rDNA、SCFA动态检测和蛋白表达。",
+        "core_results": [
+          "CPP1b改善体重、免疫器官指数、外周免疫细胞和肠黏膜损伤。",
+          "CPP1b重塑菌群并提高SCFAs及GPR41、GPR43、GPR109A表达。"
+        ],
+        "limitations": [
+          "动物模型和相关性分析不能证明人体疗效或菌群变化的因果作用。"
+        ],
+        "rd_implications": [
+          "可进一步围绕CPP1b结构、菌群代谢和肠黏膜保护建立标准化机制证据。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/43060541/",
+          "https://doi.org/10.3389/fphar.2026.1970673"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "动物模型和相关性分析不能证明人体疗效或菌群变化的因果作用。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "动物模型和相关性分析不能证明人体疗效或菌群变化的因果作用。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Frontiers in pharmacology. 2026-11-05.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
     },
     {
       "paper_id": 53,
@@ -3578,6 +4344,268 @@
       "collection_memberships": [],
       "entry_route": "entry_4_priority_journals",
       "publication_confirmation": "用户于2026-12-24明确提供并确认加入本期延衰文献"
+    },
+    {
+      "paper_id": 68,
+      "paper_task_id": "confirmed-gut_health-42956747-20261224",
+      "title": "Microbial products trigger chemosensory dialogues through intestinal G protein-coupled receptors.",
+      "ai_title": "微生物产物通过肠道GPCR触发化学感知",
+      "authors": [
+        {
+          "name": "Kadoki M",
+          "orcid": null,
+          "affiliation": "Center for Computational and Integrative Biology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA; Department of Molecular Biology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA; Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Nanki K",
+          "orcid": null,
+          "affiliation": "Center for Computational and Integrative Biology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA; Department of Molecular Biology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA; Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Szamosvári D",
+          "orcid": null,
+          "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Mohamed AMT",
+          "orcid": null,
+          "affiliation": "Center for Computational and Integrative Biology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA; Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Stražar M",
+          "orcid": null,
+          "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Thurimella K",
+          "orcid": null,
+          "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Lee J",
+          "orcid": null,
+          "affiliation": "Center for Computational and Integrative Biology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA."
+        },
+        {
+          "name": "Shin YH",
+          "orcid": null,
+          "affiliation": "Center for Computational and Integrative Biology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA; Department of Biological Chemistry and Molecular Pharmacology, Harvard Medical School, Boston, MA 02115, USA."
+        },
+        {
+          "name": "Ung P",
+          "orcid": null,
+          "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Shuai M",
+          "orcid": null,
+          "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Zimmerman S",
+          "orcid": null,
+          "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Park J",
+          "orcid": null,
+          "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Nambu A",
+          "orcid": null,
+          "affiliation": "Program in Cellular and Molecular Medicine, Boston Children's Hospital, Harvard Medical School, Boston, MA 02115, USA."
+        },
+        {
+          "name": "Avila-Pacheco J",
+          "orcid": null,
+          "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Mashin E",
+          "orcid": null,
+          "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Carey KL",
+          "orcid": null,
+          "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Li B",
+          "orcid": null,
+          "affiliation": "Center for Computational and Integrative Biology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA; Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Pishchany G",
+          "orcid": null,
+          "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA; Department of Biological Chemistry and Molecular Pharmacology, Harvard Medical School, Boston, MA 02115, USA."
+        },
+        {
+          "name": "Clish CB",
+          "orcid": null,
+          "affiliation": "Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+        },
+        {
+          "name": "Clardy J",
+          "orcid": null,
+          "affiliation": "Department of Biological Chemistry and Molecular Pharmacology, Harvard Medical School, Boston, MA 02115, USA."
+        },
+        {
+          "name": "Graham DB",
+          "orcid": null,
+          "affiliation": "Center for Computational and Integrative Biology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA; Department of Molecular Biology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA; Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA; Center for the Study of Inflammatory Bowel Disease, Massachusetts General Hospital, Boston, MA 02114, USA. Electronic address: dgraham@broadinstitute.org."
+        },
+        {
+          "name": "Xavier RJ",
+          "orcid": null,
+          "affiliation": "Center for Computational and Integrative Biology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA; Department of Molecular Biology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA; Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA; Center for the Study of Inflammatory Bowel Disease, Massachusetts General Hospital, Boston, MA 02114, USA. Electronic address: xavier@molbio.mgh.harvard.edu."
+        }
+      ],
+      "journal": "Cell host & microbe",
+      "journal_metric": {
+        "canonical_name": "Cell host & microbe",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-10-29",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-10-29",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-10-29",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "other",
+      "identifiers": {
+        "pmid": "42956747",
+        "doi": "10.1016/j.chom.2026.10.002",
+        "pmcid": null
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42956747/",
+        "https://doi.org/10.1016/j.chom.2026.10.002"
+      ],
+      "domain_codes": [
+        "gut_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "肠道代谢物与宿主GPCR之间的化学感知网络仍缺乏系统解析。",
+        "objective": "利用GPCR-seq筛选微生物代谢物并解析肠道化学感知通路。",
+        "methods": {
+          "design": "多重GPCR报告系统筛选肠道代谢物和天然产物，并结合肠嗜铬细胞和受体变异功能实验。",
+          "intervention": "代谢物和天然产物作用于多重GPCR报告及细胞体系。",
+          "comparator": "相应受体、变异体和载体对照。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "肠道代谢物与天然产物库、GPCR报告系统、肠嗜铬细胞及相关模型。",
+          "species": "人源受体和细胞体系，结合微生物来源分子。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "研究识别出OR51E1介导的5-羟色胺生成通路。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Among these, we determine that a cyclic fatty acid promotes serotonin production from enterochromaffin cells via olfactory receptor OR51E1.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "IBD相关GPR35变异对6-HNA反应异常。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "The IBD-associated GPR35 risk variant, T108M, shows aberrant responses to 6-HNA, while Enterocloster bolteae, a species increased in IBD, generates high levels of 6-HNA.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "筛选和机制结果需在人体生理暴露及临床队列中验证，不能直接用于疾病预测。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "GPCR-seq可用于建立微生物代谢物—受体—宿主反应的候选靶点图谱。",
+            "evidence_boundary": "筛选和机制结果需在人体生理暴露及临床队列中验证，不能直接用于疾病预测。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "筛选和机制结果需在人体生理暴露及临床队列中验证，不能直接用于疾病预测。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "微生物产物通过肠道GPCR触发化学感知",
+        "research_background": "肠道代谢物与宿主GPCR之间的化学感知网络仍缺乏系统解析。",
+        "research_objective": "利用GPCR-seq筛选微生物代谢物并解析肠道化学感知通路。",
+        "study_design": "多重GPCR报告系统筛选肠道代谢物和天然产物，并结合肠嗜铬细胞和受体变异功能实验。",
+        "core_results": [
+          "环状脂肪酸经OR51E1促进肠嗜铬细胞产生血清素。",
+          "β-咔啉和6-HNA激活GPR35，IBD风险变异T108M对6-HNA反应异常。"
+        ],
+        "limitations": [
+          "筛选和机制结果需在人体生理暴露及临床队列中验证，不能直接用于疾病预测。"
+        ],
+        "rd_implications": [
+          "GPCR-seq可用于建立微生物代谢物—受体—宿主反应的候选靶点图谱。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42956747/",
+          "https://doi.org/10.1016/j.chom.2026.10.002"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "筛选和机制结果需在人体生理暴露及临床队列中验证，不能直接用于疾病预测。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "筛选和机制结果需在人体生理暴露及临床队列中验证，不能直接用于疾病预测。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Cell host & microbe. 2026-10-29.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
     },
     {
       "paper_id": 11,
@@ -6056,6 +7084,682 @@
       "collection_memberships": []
     },
     {
+      "paper_id": 71,
+      "paper_task_id": "confirmed-gut_health-42810338-20261224",
+      "title": "Microbiome signatures linked to cancer and treatment adverse events in a real-world cohort.",
+      "ai_title": "真实世界队列揭示癌症及治疗不良事件菌群特征",
+      "authors": [
+        {
+          "name": "Yang L",
+          "orcid": null,
+          "affiliation": "Department of Quantitative Health Sciences, Mayo Clinic, Rochester, MN, USA; The Benioff Center for Microbiome Medicine, University of California San Francisco, San Francisco, CA, USA."
+        },
+        {
+          "name": "Singh V",
+          "orcid": null,
+          "affiliation": "Division of Gastroenterology and Hepatology, Department of Medicine, Mayo Clinic, Rochester, MN, USA."
+        },
+        {
+          "name": "Gawey BJ",
+          "orcid": null,
+          "affiliation": "Division of Gastroenterology and Hepatology, Department of Medicine, Mayo Clinic, Rochester, MN, USA; Division of Gastroenterology, Mount Sinai, New York, NY, USA."
+        },
+        {
+          "name": "Sinnwell JP",
+          "orcid": null,
+          "affiliation": "Department of Quantitative Health Sciences, Mayo Clinic, Rochester, MN, USA."
+        },
+        {
+          "name": "Johnson S",
+          "orcid": null,
+          "affiliation": "Department of Quantitative Health Sciences, Mayo Clinic, Rochester, MN, USA."
+        },
+        {
+          "name": "Billings EC",
+          "orcid": null,
+          "affiliation": "Center for Individualized Medicine, Mayo Clinic, Rochester, MN, USA."
+        },
+        {
+          "name": "Van Gorp TM",
+          "orcid": null,
+          "affiliation": "Center for Individualized Medicine, Mayo Clinic, Rochester, MN, USA."
+        },
+        {
+          "name": "Harrington JJ",
+          "orcid": null,
+          "affiliation": "Center for Individualized Medicine, Mayo Clinic, Rochester, MN, USA."
+        },
+        {
+          "name": "Slama MQ",
+          "orcid": null,
+          "affiliation": "Center for Individualized Medicine, Mayo Clinic, Rochester, MN, USA."
+        },
+        {
+          "name": "Till LM",
+          "orcid": null,
+          "affiliation": "Division of Gastroenterology, Mount Sinai, New York, NY, USA."
+        },
+        {
+          "name": "Singh M",
+          "orcid": null,
+          "affiliation": "Division of Gastroenterology and Hepatology, Department of Medicine, Mayo Clinic, Rochester, MN, USA."
+        },
+        {
+          "name": "Samineni TR",
+          "orcid": null,
+          "affiliation": "Department of Quantitative Health Sciences, Mayo Clinic, Rochester, MN, USA."
+        },
+        {
+          "name": "Zhu M",
+          "orcid": null,
+          "affiliation": "Department of Oncology, Mayo Clinic, Rochester, MN, USA."
+        },
+        {
+          "name": "Kalari KR",
+          "orcid": null,
+          "affiliation": "Department of Quantitative Health Sciences, Mayo Clinic, Rochester, MN, USA."
+        },
+        {
+          "name": "Farrugia G",
+          "orcid": null,
+          "affiliation": "Division of Gastroenterology and Hepatology, Department of Medicine, Mayo Clinic, Rochester, MN, USA; Department of Physiology and Biomedical Engineering, Mayo Clinic, Rochester, MN, USA."
+        },
+        {
+          "name": "Chen J",
+          "orcid": null,
+          "affiliation": "Department of Quantitative Health Sciences, Mayo Clinic, Rochester, MN, USA; Center for Individualized Medicine, Mayo Clinic, Rochester, MN, USA. Electronic address: chen.jun2@mayo.edu."
+        },
+        {
+          "name": "Mars RAT",
+          "orcid": null,
+          "affiliation": "Division of Gastroenterology and Hepatology, Department of Medicine, Mayo Clinic, Rochester, MN, USA; Center for Individualized Medicine, Mayo Clinic, Rochester, MN, USA. Electronic address: mars.ruben@mayo.edu."
+        },
+        {
+          "name": "Kashyap PC",
+          "orcid": null,
+          "affiliation": "Division of Gastroenterology and Hepatology, Department of Medicine, Mayo Clinic, Rochester, MN, USA; Department of Physiology and Biomedical Engineering, Mayo Clinic, Rochester, MN, USA. Electronic address: kashyap.purna@mayo.edu."
+        }
+      ],
+      "journal": "Cell",
+      "journal_metric": {
+        "canonical_name": "Cell",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-09-29",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-09-29",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-09-29",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "observational",
+      "identifiers": {
+        "pmid": "42810338",
+        "doi": "10.1016/j.cell.2026.09.009",
+        "pmcid": null
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42810338/",
+        "https://doi.org/10.1016/j.cell.2026.09.009"
+      ],
+      "domain_codes": [
+        "gut_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "observational",
+        "evidence_level": null,
+        "background": "癌症菌群研究常聚焦单一癌种，合并症和临床变量可能混淆特异性关联。",
+        "objective": "在混合癌种真实世界队列中识别癌症及治疗不良事件相关菌群特征。",
+        "methods": {
+          "design": "Mayo Clinic Cancer Microbiome队列，校正癌症、合并症、人口学和临床变量的非特异性关联。",
+          "intervention": "不适用；观察性菌群和代谢物分析。",
+          "comparator": "健康对照、不同癌种及早发和临床亚组。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "1,364名癌症患者和287名健康对照。",
+          "species": "人。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "队列识别出五类癌症的341个相关物种。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "By applying a framework to account for non-specific microbiome associations with cancer, comorbidities, and demographic and clinical variables, we identified 341 cancer-associated species across five cancer classes that represent the most plausible contributors to cancer pathogenesis.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "特定菌与5-FU腹泻保护性关联。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Additionally, Anaerostipes hadrus encoding dihydropyrimidine dehydrogenase was protective against 5-fluorouracil-induced diarrhea.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "观察性关联不能证明因果，预测价值仍需独立队列和前瞻研究验证。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "校正混杂的混合癌种框架有助于开发癌症特异性菌群标志物。",
+            "evidence_boundary": "观察性关联不能证明因果，预测价值仍需独立队列和前瞻研究验证。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "观察性关联不能证明因果，预测价值仍需独立队列和前瞻研究验证。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "真实世界队列揭示癌症及治疗不良事件菌群特征",
+        "research_background": "癌症菌群研究常聚焦单一癌种，合并症和临床变量可能混淆特异性关联。",
+        "research_objective": "在混合癌种真实世界队列中识别癌症及治疗不良事件相关菌群特征。",
+        "study_design": "Mayo Clinic Cancer Microbiome队列，校正癌症、合并症、人口学和临床变量的非特异性关联。",
+        "core_results": [
+          "研究识别五类癌症中341个癌症相关物种，并发现早发乳腺癌和结直肠癌的代谢与菌群特征。",
+          "编码二氢嘧啶脱氢酶的Anaerostipes hadrus与较低5-FU腹泻风险相关。"
+        ],
+        "limitations": [
+          "观察性关联不能证明因果，预测价值仍需独立队列和前瞻研究验证。"
+        ],
+        "rd_implications": [
+          "校正混杂的混合癌种框架有助于开发癌症特异性菌群标志物。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42810338/",
+          "https://doi.org/10.1016/j.cell.2026.09.009"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "观察性关联不能证明因果，预测价值仍需独立队列和前瞻研究验证。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "观察性关联不能证明因果，预测价值仍需独立队列和前瞻研究验证。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Cell. 2026-09-29.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
+    },
+    {
+      "paper_id": 72,
+      "paper_task_id": "confirmed-gut_health-42700718-20261224",
+      "title": "Gut microbiome profiling at multiple sclerosis onset as a potential early prognostic marker of disease course: evidence from an observational cohort study.",
+      "ai_title": "多发性硬化早期菌群特征与短期预后",
+      "authors": [
+        {
+          "name": "Maglione A",
+          "orcid": null,
+          "affiliation": "Department of Clinical and Biological Sciences, University of Torino, Orbassano, Torino, 10043, Italy; Department of Computer Sciences, University of Torino, Torino, 10149, Italy."
+        },
+        {
+          "name": "Rosso R",
+          "orcid": null,
+          "affiliation": "Department of Clinical and Biological Sciences, University of Torino, Orbassano, Torino, 10043, Italy."
+        },
+        {
+          "name": "Tortarolo D",
+          "orcid": null,
+          "affiliation": "Department of Computer Sciences, University of Torino, Torino, 10149, Italy."
+        },
+        {
+          "name": "Pantini F",
+          "orcid": null,
+          "affiliation": "Department of Computer Sciences, University of Torino, Torino, 10149, Italy."
+        },
+        {
+          "name": "Pernice S",
+          "orcid": null,
+          "affiliation": "Department of Computer Sciences, University of Torino, Torino, 10149, Italy."
+        },
+        {
+          "name": "Contaldo SG",
+          "orcid": null,
+          "affiliation": "Department of Computer Sciences, University of Torino, Torino, 10149, Italy."
+        },
+        {
+          "name": "Lanzillo R",
+          "orcid": null,
+          "affiliation": "Department of Neurosciences, Reproductive Sciences and Odontostomatology, Federico II University, Naples, Italy."
+        },
+        {
+          "name": "Spiezia AL",
+          "orcid": null,
+          "affiliation": "Department of Neurosciences, Reproductive Sciences and Odontostomatology, Federico II University, Naples, Italy."
+        },
+        {
+          "name": "Cordioli C",
+          "orcid": null,
+          "affiliation": "ASST Spedali Civili di Brescia, Multiple Sclerosis Centre, Montichiari, Italy."
+        },
+        {
+          "name": "Virgilio E",
+          "orcid": null,
+          "affiliation": "Department of Clinical and Biological Sciences, University of Torino, Orbassano, Torino, 10043, Italy; AOU San Luigi Gonzaga, SSD Specialist Neurological Pathologies, Orbassano, Italy."
+        },
+        {
+          "name": "Masuzzo F",
+          "orcid": null,
+          "affiliation": "AOU San Luigi Gonzaga, SSD Specialist Neurological Pathologies, Orbassano, Italy."
+        },
+        {
+          "name": "Matta M",
+          "orcid": null,
+          "affiliation": "AOU San Luigi Gonzaga, SSD Specialist Neurological Pathologies, Orbassano, Italy."
+        },
+        {
+          "name": "Malucchi S",
+          "orcid": null,
+          "affiliation": "AOU San Luigi Gonzaga, CReSM, Orbassano, Italy."
+        },
+        {
+          "name": "Cavalla P",
+          "orcid": null,
+          "affiliation": "Department. of Neuroscience, University of Torino, MS centre, City of Health and Science University Hospital of Torino, Turin, Italy."
+        },
+        {
+          "name": "Cocolin L",
+          "orcid": null,
+          "affiliation": "Department of Agriculture, Forest and Food Science (DISAFA), University of Torino, Grugliasco, Torino, 10095, Italy."
+        },
+        {
+          "name": "Sirovich R",
+          "orcid": null,
+          "affiliation": "Department of Mathematics G. Peano, University of Torino, Torino, 10123, Italy."
+        },
+        {
+          "name": "Beccuti M",
+          "orcid": null,
+          "affiliation": "Department of Computer Sciences, University of Torino, Torino, 10149, Italy."
+        },
+        {
+          "name": "Ferrocino I",
+          "orcid": null,
+          "affiliation": "Department of Agriculture, Forest and Food Science (DISAFA), University of Torino, Grugliasco, Torino, 10095, Italy."
+        },
+        {
+          "name": "Cordero F",
+          "orcid": null,
+          "affiliation": "Department of Computer Sciences, University of Torino, Torino, 10149, Italy. Electronic address: Francesca.cordero@unito.it."
+        },
+        {
+          "name": "Clerico M",
+          "orcid": null,
+          "affiliation": "Department of Clinical and Biological Sciences, University of Torino, Orbassano, Torino, 10043, Italy; AOU San Luigi Gonzaga, SSD Specialist Neurological Pathologies, Orbassano, Italy."
+        },
+        {
+          "name": "Rolla S",
+          "orcid": null,
+          "affiliation": "Department of Clinical and Biological Sciences, University of Torino, Orbassano, Torino, 10043, Italy."
+        }
+      ],
+      "journal": "EBioMedicine",
+      "journal_metric": {
+        "canonical_name": "EBioMedicine",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-09-05",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-09-05",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-09-05",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "observational",
+      "identifiers": {
+        "pmid": "42700718",
+        "doi": "10.1016/j.ebiom.2026.106470",
+        "pmcid": "PMC13688122"
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42700718/",
+        "https://doi.org/10.1016/j.ebiom.2026.106470"
+      ],
+      "domain_codes": [
+        "gut_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "observational",
+        "evidence_level": null,
+        "background": "多发性硬化与菌群改变相关，但诊断时菌群的早期预后价值尚不明确。",
+        "objective": "评价诊断时菌群特征与临床、影像及一年早期进展的关系。",
+        "methods": {
+          "design": "53名初治患者和55名健康对照宏基因组测序，结合诊断后一年临床和MRI分层。",
+          "intervention": "不适用；诊断时菌群分析及一年随访。",
+          "comparator": "健康对照及不同病灶、MRI活动和进展风险亚组。",
+          "duration": "诊断后随访1年。"
+        },
+        "sample": {
+          "size": null,
+          "population": "53名初治多发性硬化患者和55名健康对照。",
+          "species": "人。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "研究识别出具有不同早期进展风险的亚组。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Stratification according to lesion burden, lesion localisation, and MRI activity identified two clinically distinct MS subgroups with different baseline clinical characteristics at onset (p-value <0.03) and different risk of early disease progression.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "不良预后亚组一年内进展更多。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "The cluster associated with an unfavourable prognosis showed greater progression within 12 months and was enriched for motor symptoms and spinal cord lesions at diagnosis.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "样本量较小且随访仅一年，激素治疗等因素影响菌群，需大型纵向队列验证。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "早期菌群谱可作为预后分层候选工具，但临床应用前必须独立验证增量价值。",
+            "evidence_boundary": "样本量较小且随访仅一年，激素治疗等因素影响菌群，需大型纵向队列验证。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "样本量较小且随访仅一年，激素治疗等因素影响菌群，需大型纵向队列验证。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "多发性硬化早期菌群特征与短期预后",
+        "research_background": "多发性硬化与菌群改变相关，但诊断时菌群的早期预后价值尚不明确。",
+        "research_objective": "评价诊断时菌群特征与临床、影像及一年早期进展的关系。",
+        "study_design": "53名初治患者和55名健康对照宏基因组测序，结合诊断后一年临床和MRI分层。",
+        "core_results": [
+          "患者与健康对照的细菌、古菌和真核生物β多样性存在差异。",
+          "不同菌群分层对应不同基线临床特征和早期进展风险，不良预后组一年进展更多。"
+        ],
+        "limitations": [
+          "样本量较小且随访仅一年，激素治疗等因素影响菌群，需大型纵向队列验证。"
+        ],
+        "rd_implications": [
+          "早期菌群谱可作为预后分层候选工具，但临床应用前必须独立验证增量价值。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42700718/",
+          "https://doi.org/10.1016/j.ebiom.2026.106470"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "样本量较小且随访仅一年，激素治疗等因素影响菌群，需大型纵向队列验证。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "样本量较小且随访仅一年，激素治疗等因素影响菌群，需大型纵向队列验证。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "EBioMedicine. 2026-09-05.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
+    },
+    {
+      "paper_id": 76,
+      "paper_task_id": "confirmed-gut_health-42861887-20261224",
+      "title": "Bedside analysis of volatile organic compounds in exhaled human breath as non-invasive diagnostic tool for colon diseases.",
+      "ai_title": "床旁呼气VOCs辅助识别结肠疾病",
+      "authors": [
+        {
+          "name": "Pietrzak J",
+          "orcid": null,
+          "affiliation": "Department of Gastroenterology and Internal Medicine, Medical University of Warsaw, Warsaw, Poland."
+        },
+        {
+          "name": "Wiśnik-Sawka M",
+          "orcid": null,
+          "affiliation": "Military Institute of Chemistry and Radiometry (MICR), Warsaw, Poland."
+        },
+        {
+          "name": "Maziejuk M",
+          "orcid": null,
+          "affiliation": "Military Institute of Chemistry and Radiometry (MICR), Warsaw, Poland."
+        },
+        {
+          "name": "Kucharczyk K",
+          "orcid": null,
+          "affiliation": "Krzysztof Kucharczyk Techniki Elektroforetyczne, Warsaw, Poland."
+        },
+        {
+          "name": "Przybyłkowski A",
+          "orcid": null,
+          "affiliation": "Department of Gastroenterology and Internal Medicine, Medical University of Warsaw, Warsaw, Poland."
+        }
+      ],
+      "journal": "Bioanalysis",
+      "journal_metric": {
+        "canonical_name": "Bioanalysis",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-09-01",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-09-01",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-09-01",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "observational",
+      "identifiers": {
+        "pmid": "42861887",
+        "doi": "10.1080/17576180.2026.2744036",
+        "pmcid": null
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42861887/",
+        "https://doi.org/10.1080/17576180.2026.2744036"
+      ],
+      "domain_codes": [
+        "gut_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "observational",
+        "evidence_level": null,
+        "background": "呼气挥发性有机物有望为胃肠疾病提供无创床旁诊断方式。",
+        "objective": "评价DMS联合机器学习区分结肠疾病患者与健康对照的可行性。",
+        "methods": {
+          "design": "床旁差分离子迁移谱采集呼气VOCs，结合机器学习及患者层面置换检验。",
+          "intervention": "不适用；床旁呼气采集和DMS分析。",
+          "comparator": "结肠疾病患者与健康对照及疾病亚组。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "50名参与者，包括IBD、憩室病患者和健康对照。",
+          "species": "人。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "机器学习对结肠疾病呈中等区分度。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Based on machine-learning analysis there was moderate discrimination between patients with colon disease and healthy controls (best ROC-AUC 0.784).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "溃疡性结肠炎探索性区分度最高。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "In exploratory disease-specific analyses the highest discriminative performance for ulcerative colitis (ROC-AUC 0.862) has been noted, whereas discrimination between Crohn's disease and diverticular disease was less accurate.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "仅50名参与者且疾病亚组较小，探索性AUC需要独立外部验证。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "DMS床旁呼气分析可作为无创筛查候选，后续应标准化采样并验证增量诊断价值。",
+            "evidence_boundary": "仅50名参与者且疾病亚组较小，探索性AUC需要独立外部验证。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "仅50名参与者且疾病亚组较小，探索性AUC需要独立外部验证。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "床旁呼气VOCs辅助识别结肠疾病",
+        "research_background": "呼气挥发性有机物有望为胃肠疾病提供无创床旁诊断方式。",
+        "research_objective": "评价DMS联合机器学习区分结肠疾病患者与健康对照的可行性。",
+        "study_design": "床旁差分离子迁移谱采集呼气VOCs，结合机器学习及患者层面置换检验。",
+        "core_results": [
+          "结肠疾病与健康对照的最佳ROC-AUC为0.784。",
+          "探索性分析中溃疡性结肠炎最高AUC为0.862，置换检验P=0.005。"
+        ],
+        "limitations": [
+          "仅50名参与者且疾病亚组较小，探索性AUC需要独立外部验证。"
+        ],
+        "rd_implications": [
+          "DMS床旁呼气分析可作为无创筛查候选，后续应标准化采样并验证增量诊断价值。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42861887/",
+          "https://doi.org/10.1080/17576180.2026.2744036"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "仅50名参与者且疾病亚组较小，探索性AUC需要独立外部验证。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "仅50名参与者且疾病亚组较小，探索性AUC需要独立外部验证。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Bioanalysis. 2026-09-01.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
+    },
+    {
       "paper_id": 22,
       "paper_task_id": "cv-state-003",
       "title": "基于“态靶辨治”探赜冠心病不稳定型心绞痛病机及益气活血方干预策略",
@@ -6230,6 +7934,213 @@
       "citation": "2026, 23(26): 141-146",
       "collection_memberships": [],
       "curated_content": true
+    },
+    {
+      "paper_id": 62,
+      "paper_task_id": "confirmed-immune_health-42659932-20261224",
+      "title": "Discovery of immune-activating molecules targeting TLR7/8 receptors from natural products.",
+      "ai_title": "筛选天然产物来源的TLR7/8免疫激活分子",
+      "authors": [
+        {
+          "name": "Wang Y",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Large Animal Models for Biomedicine, School of Pharmacy and Food Engineering, Wuyi University, Jiangmen 529020, PR China."
+        },
+        {
+          "name": "Yao M",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Large Animal Models for Biomedicine, School of Pharmacy and Food Engineering, Wuyi University, Jiangmen 529020, PR China."
+        },
+        {
+          "name": "Wu J",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Large Animal Models for Biomedicine, School of Pharmacy and Food Engineering, Wuyi University, Jiangmen 529020, PR China."
+        },
+        {
+          "name": "Huang Z",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Large Animal Models for Biomedicine, School of Pharmacy and Food Engineering, Wuyi University, Jiangmen 529020, PR China."
+        },
+        {
+          "name": "Zhao J",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Large Animal Models for Biomedicine, School of Pharmacy and Food Engineering, Wuyi University, Jiangmen 529020, PR China."
+        },
+        {
+          "name": "Li Y",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Large Animal Models for Biomedicine, School of Pharmacy and Food Engineering, Wuyi University, Jiangmen 529020, PR China."
+        },
+        {
+          "name": "Li Y",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Large Animal Models for Biomedicine, School of Pharmacy and Food Engineering, Wuyi University, Jiangmen 529020, PR China."
+        },
+        {
+          "name": "Wu P",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Large Animal Models for Biomedicine, School of Pharmacy and Food Engineering, Wuyi University, Jiangmen 529020, PR China."
+        },
+        {
+          "name": "Li D",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Large Animal Models for Biomedicine, School of Pharmacy and Food Engineering, Wuyi University, Jiangmen 529020, PR China."
+        },
+        {
+          "name": "Gan L",
+          "orcid": null,
+          "affiliation": "College of Pharmaceutical Sciences, Zhejiang Chinese Medical University, Hangzhou 310053, PR China. Electronic address: lsgan@zcmu.edu.cn."
+        },
+        {
+          "name": "Jin J",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Large Animal Models for Biomedicine, School of Pharmacy and Food Engineering, Wuyi University, Jiangmen 529020, PR China. Electronic address: wyuchemjjw@126.com."
+        }
+      ],
+      "journal": "International immunopharmacology",
+      "journal_metric": {
+        "canonical_name": "International immunopharmacology",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-08-27",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-08-27",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-08-27",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "other",
+      "identifiers": {
+        "pmid": "42659932",
+        "doi": "10.1016/j.intimp.2026.117341",
+        "pmcid": null
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42659932/",
+        "https://doi.org/10.1016/j.intimp.2026.117341"
+      ],
+      "domain_codes": [
+        "immune_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "TLR7/8是抗原呈递和免疫激活的重要靶点，天然产物可提供新候选物。",
+        "objective": "从天然产物库筛选TLR7/8双重激动剂并评价佐剂潜力。",
+        "methods": {
+          "design": "109种天然产物高通量报告基因筛选，结合免疫细胞、siRNA、信号通路和体内免疫实验。",
+          "intervention": "候选天然产物处理细胞并用于体内免疫。",
+          "comparator": "载体、siRNA及相应免疫对照。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "109种天然产物、免疫细胞及体内免疫模型；摘要未报告动物数量。",
+          "species": "免疫细胞及实验动物。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "研究从109种天然产物中筛得三种候选物。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Using NF-κB/SEAP reporter assay, three compounds (3-Butylidenephthalide, BC-44b and Hydroxytyrosol) were selected from a library of 109 natural products as putative dual TLR7/8 agonists.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "候选物通过TLR7/8轴增强抗原呈递和体液免疫。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "In summary, 3-Butylidenephthalide, BC-44b and Hydroxytyrosol activate antigen-presenting cells and enhance humoral immunity through the TLR7/8-MAPK-NF-κB axis, highlighting their potential as novel vaccine adjuvants.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "免疫激活可能同时带来炎症风险，佐剂有效剂量和安全窗仍需系统研究。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "三种分子可作为疫苗佐剂先导物，需开展构效、递送和安全性优化。",
+            "evidence_boundary": "免疫激活可能同时带来炎症风险，佐剂有效剂量和安全窗仍需系统研究。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "免疫激活可能同时带来炎症风险，佐剂有效剂量和安全窗仍需系统研究。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "筛选天然产物来源的TLR7/8免疫激活分子",
+        "research_background": "TLR7/8是抗原呈递和免疫激活的重要靶点，天然产物可提供新候选物。",
+        "research_objective": "从天然产物库筛选TLR7/8双重激动剂并评价佐剂潜力。",
+        "study_design": "109种天然产物高通量报告基因筛选，结合免疫细胞、siRNA、信号通路和体内免疫实验。",
+        "core_results": [
+          "筛得3-丁叉苯酞、BC-44b和羟基酪醇三种候选双重激动剂。",
+          "候选物激活TLR7/8—MAPK—NF-κB轴，促进抗原呈递细胞成熟及体液免疫。"
+        ],
+        "limitations": [
+          "免疫激活可能同时带来炎症风险，佐剂有效剂量和安全窗仍需系统研究。"
+        ],
+        "rd_implications": [
+          "三种分子可作为疫苗佐剂先导物，需开展构效、递送和安全性优化。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42659932/",
+          "https://doi.org/10.1016/j.intimp.2026.117341"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "免疫激活可能同时带来炎症风险，佐剂有效剂量和安全窗仍需系统研究。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "免疫激活可能同时带来炎症风险，佐剂有效剂量和安全窗仍需系统研究。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "International immunopharmacology. 2026-08-27.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
     },
     {
       "paper_id": 46,
@@ -7176,6 +9087,360 @@
       "collection_memberships": []
     },
     {
+      "paper_id": 75,
+      "paper_task_id": "confirmed-gut_health-42553192-20261224",
+      "title": "Exploring the prebiotic potential of commercial cellobiose: a randomized, controlled trial.",
+      "ai_title": "商业纤维二糖益生元潜力的随机对照试验",
+      "authors": [
+        {
+          "name": "Huang M",
+          "orcid": null,
+          "affiliation": "Food and Nutritional Sciences, University of Reading, UK."
+        },
+        {
+          "name": "Jackson PPJ",
+          "orcid": null,
+          "affiliation": "Department of Food Science, Purdue University, USA."
+        },
+        {
+          "name": "Chatzifragkou A",
+          "orcid": null,
+          "affiliation": "Food and Nutritional Sciences, University of Reading, UK."
+        },
+        {
+          "name": "Rastall RA",
+          "orcid": null,
+          "affiliation": "Food and Nutritional Sciences, University of Reading, UK."
+        }
+      ],
+      "journal": "Gut microbiome (Cambridge, England)",
+      "journal_metric": {
+        "canonical_name": "Gut microbiome (Cambridge, England)",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-07-27",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-07-27",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-07-27",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "randomized_controlled_trial",
+      "identifiers": {
+        "pmid": "42553192",
+        "doi": "10.1017/gmb.2026.10032",
+        "pmcid": "PMC13433336"
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42553192/",
+        "https://doi.org/10.1017/gmb.2026.10032"
+      ],
+      "domain_codes": [
+        "gut_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "randomized_controlled_trial",
+        "evidence_level": null,
+        "background": "纤维二糖不被人体消化，但其人体益生元作用证据有限。",
+        "objective": "评价不同剂量纤维二糖对菌群、短链脂肪酸和胃肠耐受性的影响。",
+        "methods": {
+          "design": "探索性随机双盲安慰剂对照试验，设纤维二糖、低聚果糖和麦芽糊精组。",
+          "intervention": "纤维二糖每日5克或10克，连续4周。",
+          "comparator": "低聚果糖P95或麦芽糊精安慰剂。",
+          "duration": "4周。"
+        },
+        "sample": {
+          "size": null,
+          "population": "37名健康成人，分为三个干预组。",
+          "species": "人。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "纤维二糖未显著增加经典有益菌。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Cellobiose did not significantly change Bifidobacterium or Lactobacillus versus baseline or placebo (P > 0.05).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "每日10克以内安全且耐受良好。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Cellobiose, at doses up to 10 g/day, is safe and well tolerated but did not enrich classic beneficial taxa.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "37人探索性试验统计效能有限，网络变化不能替代明确菌群或临床终点。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "结果不支持将经典有益菌增殖作为既定功效，可继续研究细微生态和产丁酸菌作用。",
+            "evidence_boundary": "37人探索性试验统计效能有限，网络变化不能替代明确菌群或临床终点。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "37人探索性试验统计效能有限，网络变化不能替代明确菌群或临床终点。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "商业纤维二糖益生元潜力的随机对照试验",
+        "research_background": "纤维二糖不被人体消化，但其人体益生元作用证据有限。",
+        "research_objective": "评价不同剂量纤维二糖对菌群、短链脂肪酸和胃肠耐受性的影响。",
+        "study_design": "探索性随机双盲安慰剂对照试验，设纤维二糖、低聚果糖和麦芽糊精组。",
+        "core_results": [
+          "纤维二糖未显著增加双歧杆菌或乳杆菌，整体菌群和SCFAs未改变。",
+          "每日最高10克耐受性良好，网络分析提示较细微的菌群关系变化。"
+        ],
+        "limitations": [
+          "37人探索性试验统计效能有限，网络变化不能替代明确菌群或临床终点。"
+        ],
+        "rd_implications": [
+          "结果不支持将经典有益菌增殖作为既定功效，可继续研究细微生态和产丁酸菌作用。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42553192/",
+          "https://doi.org/10.1017/gmb.2026.10032"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "37人探索性试验统计效能有限，网络变化不能替代明确菌群或临床终点。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "37人探索性试验统计效能有限，网络变化不能替代明确菌群或临床终点。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Gut microbiome (Cambridge, England). 2026-07-27.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
+    },
+    {
+      "paper_id": 74,
+      "paper_task_id": "confirmed-gut_health-42486470-20261224",
+      "title": "The effects of a postbiotic supplement on biomarkers of microbiome, gastrointestinal, cardiometabolic, and immunometabolic health.",
+      "ai_title": "后生元燕麦制剂对菌群及健康标志物的影响",
+      "authors": [
+        {
+          "name": "Delebecque CJ",
+          "orcid": null,
+          "affiliation": "Verb Biotics LLC, Boston, MA, USA."
+        },
+        {
+          "name": "La Monica MB",
+          "orcid": null,
+          "affiliation": "Center for Applied Health Sciences, Canfield, OH, USA."
+        },
+        {
+          "name": "Keller D",
+          "orcid": null,
+          "affiliation": "Keller Consulting Group, Beachwood, OH, USA."
+        },
+        {
+          "name": "Shannon W",
+          "orcid": null,
+          "affiliation": "BioRankings Statistical Consulting, St. Louis, MO, USA."
+        },
+        {
+          "name": "Ziegenfuss TN",
+          "orcid": null,
+          "affiliation": "Center for Applied Health Sciences, Canfield, OH, USA."
+        },
+        {
+          "name": "Zimmerman NP",
+          "orcid": null,
+          "affiliation": "Verb Biotics LLC, Boston, MA, USA."
+        }
+      ],
+      "journal": "Beneficial microbes",
+      "journal_metric": {
+        "canonical_name": "Beneficial microbes",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-07-20",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-07-20",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-07-20",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "randomized_controlled_trial",
+      "identifiers": {
+        "pmid": "42486470",
+        "doi": "10.1163/18762891-bja00129",
+        "pmcid": null
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42486470/",
+        "https://doi.org/10.1163/18762891-bja00129"
+      ],
+      "domain_codes": [
+        "gut_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "randomized_controlled_trial",
+        "evidence_level": null,
+        "background": "后生元可能在不引起广泛菌群扰动的情况下调节代谢、免疫和压力相关生理。",
+        "objective": "评价发酵巴氏灭活燕麦制剂Keystone的4周安全性和菌群及健康标志物变化。",
+        "methods": {
+          "design": "随机双盲安慰剂对照试验，宏基因组测序并检测炎症、压力、代谢和患者报告结局。",
+          "intervention": "发酵并巴氏灭活的燕麦制剂Keystone，连续4周。",
+          "comparator": "安慰剂。",
+          "duration": "4周。"
+        },
+        "sample": {
+          "size": null,
+          "population": "76名一般健康成人完成试验，每组38人。",
+          "species": "人。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "Keystone选择性改变物种水平菌群组成。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "In contrast, species-level analysis showed a distinct compositional signature, with enrichment of taxa including Akkermansia spp., Bacteroides intestinalis, Bifidobacterium pseudocatenulatum, and Anaerostipes caccae in the Keystone group, alongside lower abundance of several Haemophilus, Megasphaera, and Prevotella taxa relative to placebo (FDR < 0.001).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "宿主标志物关联属于探索性结果。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "These results indicate that Keystone was safe and well tolerated and selectively modulates the gut microbiome, with exploratory associations for host stress and inflammatory markers that offer key insights for future follow-up studies.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "多种宿主标志物结果属于探索性或组内变化，4周小样本试验不能证明长期临床获益。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "后续应围绕特定菌种变化及压力、炎症标志物开展验证性试验。",
+            "evidence_boundary": "多种宿主标志物结果属于探索性或组内变化，4周小样本试验不能证明长期临床获益。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "多种宿主标志物结果属于探索性或组内变化，4周小样本试验不能证明长期临床获益。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "后生元燕麦制剂对菌群及健康标志物的影响",
+        "research_background": "后生元可能在不引起广泛菌群扰动的情况下调节代谢、免疫和压力相关生理。",
+        "research_objective": "评价发酵巴氏灭活燕麦制剂Keystone的4周安全性和菌群及健康标志物变化。",
+        "study_design": "随机双盲安慰剂对照试验，宏基因组测序并检测炎症、压力、代谢和患者报告结局。",
+        "core_results": [
+          "整体菌群多样性未变，但Akkermansia等若干物种出现选择性变化。",
+          "皮质醇、IL-8和白球比出现名义显著交互，情感健康组内改善，未报告不良事件。"
+        ],
+        "limitations": [
+          "多种宿主标志物结果属于探索性或组内变化，4周小样本试验不能证明长期临床获益。"
+        ],
+        "rd_implications": [
+          "后续应围绕特定菌种变化及压力、炎症标志物开展验证性试验。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42486470/",
+          "https://doi.org/10.1163/18762891-bja00129"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "多种宿主标志物结果属于探索性或组内变化，4周小样本试验不能证明长期临床获益。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "多种宿主标志物结果属于探索性或组内变化，4周小样本试验不能证明长期临床获益。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Beneficial microbes. 2026-07-20.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
+    },
+    {
       "paper_id": 49,
       "paper_task_id": "approved-collection-42448704-20261224",
       "title": "Osteocyte parvalbumin mediates mechanotransduction to attenuate osteoarthritis.",
@@ -7616,6 +9881,198 @@
       "curated_content": true
     },
     {
+      "paper_id": 60,
+      "paper_task_id": "confirmed-immune_health-42483178-20261224",
+      "title": "Sarcandra glabra: phytochemistry, pharmacological activities, and its role in mucosal immunity and digestive diseases.",
+      "ai_title": "草珊瑚的植物化学、药理与黏膜免疫作用",
+      "authors": [
+        {
+          "name": "Qian S",
+          "orcid": null,
+          "affiliation": "School of Pharmaceutical Sciences, Zhejiang Chinese Medical University, Hangzhou, China."
+        },
+        {
+          "name": "Zhang Y",
+          "orcid": null,
+          "affiliation": "School of Pharmaceutical Sciences, Zhejiang Chinese Medical University, Hangzhou, China."
+        },
+        {
+          "name": "Guan Y",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Artificial Organs and Computational Medicine in Zhejiang Province, Key Laboratory of Pollution Exposure and Health Intervention of Zhejiang Province, Shulan International Medical College, Zhejiang Shuren University, Hangzhou, China."
+        },
+        {
+          "name": "Chen J",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Artificial Organs and Computational Medicine in Zhejiang Province, Key Laboratory of Pollution Exposure and Health Intervention of Zhejiang Province, Shulan International Medical College, Zhejiang Shuren University, Hangzhou, China."
+        },
+        {
+          "name": "Cai J",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Artificial Organs and Computational Medicine in Zhejiang Province, Key Laboratory of Pollution Exposure and Health Intervention of Zhejiang Province, Shulan International Medical College, Zhejiang Shuren University, Hangzhou, China."
+        },
+        {
+          "name": "Zheng Y",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Artificial Organs and Computational Medicine in Zhejiang Province, Key Laboratory of Pollution Exposure and Health Intervention of Zhejiang Province, Shulan International Medical College, Zhejiang Shuren University, Hangzhou, China."
+        },
+        {
+          "name": "Ye X",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Artificial Organs and Computational Medicine in Zhejiang Province, Key Laboratory of Pollution Exposure and Health Intervention of Zhejiang Province, Shulan International Medical College, Zhejiang Shuren University, Hangzhou, China."
+        },
+        {
+          "name": "Xin W",
+          "orcid": null,
+          "affiliation": "School of Pharmaceutical Sciences, Zhejiang Chinese Medical University, Hangzhou, China."
+        }
+      ],
+      "journal": "Frontiers in immunology",
+      "journal_metric": {
+        "canonical_name": "Frontiers in immunology",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-07-07",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-07-07",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-07-07",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "other",
+      "identifiers": {
+        "pmid": "42483178",
+        "doi": "10.3389/fimmu.2026.1851792",
+        "pmcid": "PMC13385052"
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42483178/",
+        "https://doi.org/10.3389/fimmu.2026.1851792"
+      ],
+      "domain_codes": [
+        "immune_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "草珊瑚含多种化学成分，在消化系统疾病和黏膜免疫中具有研究价值。",
+        "objective": "综述草珊瑚及复方制剂的化学、药理、临床应用和安全性。",
+        "methods": {
+          "design": "叙述性综述，整合抗菌、抗炎、胃黏膜保护、免疫调节和抗肿瘤研究。",
+          "intervention": "按原研究方案；摘要未完整展开。",
+          "comparator": "按原研究设置相应对照。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "详见原文摘要；未在摘要中统一报告样本量。",
+          "species": "详见原文。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "草珊瑚临床证据质量仍有限。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "However, most clinical evidence is derived from small-scale, non-randomized, or uncontrolled studies.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "草珊瑚具有多类消化系统相关药理活性。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "In summary, Sarcandra glabra exhibits multiple pharmacological activities relevant to digestive system diseases, including anti-inflammatory, antibacterial, gastroprotective, and immunomodulatory effects.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "多数临床证据来自小规模、非随机或无对照研究，长期安全性数据不足。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "应优先开展高质量随机试验、药物警戒和胃肠黏膜免疫机制研究。",
+            "evidence_boundary": "多数临床证据来自小规模、非随机或无对照研究，长期安全性数据不足。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "多数临床证据来自小规模、非随机或无对照研究，长期安全性数据不足。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "草珊瑚的植物化学、药理与黏膜免疫作用",
+        "research_background": "草珊瑚含多种化学成分，在消化系统疾病和黏膜免疫中具有研究价值。",
+        "research_objective": "综述草珊瑚及复方制剂的化学、药理、临床应用和安全性。",
+        "study_design": "叙述性综述，整合抗菌、抗炎、胃黏膜保护、免疫调节和抗肿瘤研究。",
+        "core_results": [
+          "文章归纳倍半萜、香豆素、黄酮、有机酸、多糖和挥发油等多类成分。",
+          "现有作用涉及TLR4/NF-κB、MAPK、Th17/Treg、SIgA和树突状细胞等路径。"
+        ],
+        "limitations": [
+          "多数临床证据来自小规模、非随机或无对照研究，长期安全性数据不足。"
+        ],
+        "rd_implications": [
+          "应优先开展高质量随机试验、药物警戒和胃肠黏膜免疫机制研究。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42483178/",
+          "https://doi.org/10.3389/fimmu.2026.1851792"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "多数临床证据来自小规模、非随机或无对照研究，长期安全性数据不足。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "多数临床证据来自小规模、非随机或无对照研究，长期安全性数据不足。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Frontiers in immunology. 2026-07-07.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
+    },
+    {
       "paper_id": 57,
       "paper_task_id": "confirmed-aging-41802194-20261224",
       "title": "Integrated single-nucleus transcriptomic and chromatin accessibility analysis reveals key molecular basis of human testicular aging.",
@@ -7923,6 +10380,228 @@
       "collection_memberships": [],
       "entry_route": "entry_4_priority_journals",
       "publication_confirmation": "用户于2026-12-24明确提供并确认加入本期延衰文献"
+    },
+    {
+      "paper_id": 61,
+      "paper_task_id": "confirmed-immune_health-42345378-20261224",
+      "title": "The LAV-BPIFB4-Platelet-CD47 Axis: A Novel Mechanism Associated With Immune Resilience in Longevity.",
+      "ai_title": "LAV-BPIFB4—血小板CD47轴与长寿免疫韧性",
+      "authors": [
+        {
+          "name": "Ciaglia E",
+          "orcid": null,
+          "affiliation": "Department of Medicine and Surgery \"Scuola Medica Salernitana\", University of Salerno, Fisciano, Italy."
+        },
+        {
+          "name": "Esposito RM",
+          "orcid": null,
+          "affiliation": "Department of Medicine and Surgery \"Scuola Medica Salernitana\", University of Salerno, Fisciano, Italy."
+        },
+        {
+          "name": "Lopardo V",
+          "orcid": null,
+          "affiliation": "Department of Medicine and Surgery \"Scuola Medica Salernitana\", University of Salerno, Fisciano, Italy."
+        },
+        {
+          "name": "Montella F",
+          "orcid": null,
+          "affiliation": "Department of Medicine and Surgery \"Scuola Medica Salernitana\", University of Salerno, Fisciano, Italy."
+        },
+        {
+          "name": "Basile C",
+          "orcid": null,
+          "affiliation": "Department of Medicine and Surgery \"Scuola Medica Salernitana\", University of Salerno, Fisciano, Italy."
+        },
+        {
+          "name": "Longo R",
+          "orcid": null,
+          "affiliation": "Department of Medicine and Surgery \"Scuola Medica Salernitana\", University of Salerno, Fisciano, Italy."
+        },
+        {
+          "name": "Maciag A",
+          "orcid": null,
+          "affiliation": "Cardiovascular Research Unit, IRCCS Multimedica, Milan, Italy."
+        },
+        {
+          "name": "Rescigno G",
+          "orcid": null,
+          "affiliation": "Clinical Pathology Unit, AOU San Giovanni di Dio e Ruggi d'Aragona, Salerno, Italy."
+        },
+        {
+          "name": "Damato A",
+          "orcid": null,
+          "affiliation": "Vascular Physiopathology Unit, IRCCS Neuromed, Pozzilli, Italy."
+        },
+        {
+          "name": "Del Plato F",
+          "orcid": null,
+          "affiliation": "ASL Salerno-Ospedale di Comunità di Roccadaspide, Salerno, Italy."
+        },
+        {
+          "name": "Finizio A",
+          "orcid": null,
+          "affiliation": "Transfusion Medicine Unit- ASL Salerno-Battipaglia Hospital, Battipaglia, Italy."
+        },
+        {
+          "name": "Vecchione C",
+          "orcid": null,
+          "affiliation": "Department of Medicine and Surgery \"Scuola Medica Salernitana\", University of Salerno, Fisciano, Italy."
+        },
+        {
+          "name": "Carrizzo A",
+          "orcid": null,
+          "affiliation": "Department of Medicine and Surgery \"Scuola Medica Salernitana\", University of Salerno, Fisciano, Italy."
+        },
+        {
+          "name": "Puca AA",
+          "orcid": null,
+          "affiliation": "Department of Medicine and Surgery \"Scuola Medica Salernitana\", University of Salerno, Fisciano, Italy."
+        }
+      ],
+      "journal": "Aging cell",
+      "journal_metric": {
+        "canonical_name": "Aging cell",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-07-01",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-07-01",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-07-01",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "other",
+      "identifiers": {
+        "pmid": "42345378",
+        "doi": "10.1111/acel.70602",
+        "pmcid": "PMC13295143"
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42345378/",
+        "https://doi.org/10.1111/acel.70602"
+      ],
+      "domain_codes": [
+        "immune_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "长寿人群相关LAV-BPIFB4具有抗炎和免疫调节潜力，其血小板机制尚不清楚。",
+        "objective": "解析LAV-BPIFB4通过血小板CD47调节单核细胞炎症反应的机制。",
+        "methods": {
+          "design": "长寿人群和携带者血小板表型、MEG-01细胞、单核细胞功能实验及小鼠重组蛋白给药。",
+          "intervention": "细胞过表达LAV-BPIFB4，小鼠给予重组LAV-BPIFB4蛋白。",
+          "comparator": "非携带者、野生型血小板及相应实验对照。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "百岁老人、LAV-BPIFB4携带者、MEG-01细胞、单核细胞和小鼠；摘要未报告样本量。",
+          "species": "人、人源细胞和小鼠。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "LAV携带者血小板通过CD47抑制单核细胞炎症。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Functionally, platelets from LAV carriers suppressed monocyte activation and inflammatory cytokine production through CD47-dependent mechanisms, selectively reducing p38 MAPK activation while leaving NF-κB signaling largely unaffected in response to LPS.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "重组蛋白可快速提升野生型血小板CD47。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Critically, rhLAV-BPIFB4 protein phenocopies genetic effects, rapidly increasing CD47 expression on wild-type platelets through cytoskeleton-dependent trafficking mechanisms and conferring enhanced anti-inflammatory capacity.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "人体遗传关联与动物、体外机制结果不能直接等同于临床抗衰老疗效。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "可进一步评价重组蛋白调控血小板—单核细胞轴的剂量、安全性和转化价值。",
+            "evidence_boundary": "人体遗传关联与动物、体外机制结果不能直接等同于临床抗衰老疗效。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "人体遗传关联与动物、体外机制结果不能直接等同于临床抗衰老疗效。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "LAV-BPIFB4—血小板CD47轴与长寿免疫韧性",
+        "research_background": "长寿人群相关LAV-BPIFB4具有抗炎和免疫调节潜力，其血小板机制尚不清楚。",
+        "research_objective": "解析LAV-BPIFB4通过血小板CD47调节单核细胞炎症反应的机制。",
+        "study_design": "长寿人群和携带者血小板表型、MEG-01细胞、单核细胞功能实验及小鼠重组蛋白给药。",
+        "core_results": [
+          "百岁老人和LAV携带者血小板CD47升高，LAV携带者血小板可经CD47抑制单核细胞活化。",
+          "重组LAV-BPIFB4在小鼠和体外实验中重现CD47升高及抗炎表型。"
+        ],
+        "limitations": [
+          "人体遗传关联与动物、体外机制结果不能直接等同于临床抗衰老疗效。"
+        ],
+        "rd_implications": [
+          "可进一步评价重组蛋白调控血小板—单核细胞轴的剂量、安全性和转化价值。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42345378/",
+          "https://doi.org/10.1111/acel.70602"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "人体遗传关联与动物、体外机制结果不能直接等同于临床抗衰老疗效。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "人体遗传关联与动物、体外机制结果不能直接等同于临床抗衰老疗效。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Aging cell. 2026-07-01.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
     },
     {
       "paper_id": 52,
@@ -8286,6 +10965,203 @@
       "collection_memberships": [],
       "entry_route": "entry_4_priority_journals",
       "publication_confirmation": "用户于2026-12-24明确提供并确认加入本期延衰文献"
+    },
+    {
+      "paper_id": 59,
+      "paper_task_id": "confirmed-immune_health-42309448-20261224",
+      "title": "Effects of probiotic fermentation on Gracilaria bailinae polysaccharides: Characterization and immunomodulatory potency.",
+      "ai_title": "益生菌发酵提升麒麟菜多糖免疫活性",
+      "authors": [
+        {
+          "name": "Hu S",
+          "orcid": null,
+          "affiliation": "School of Traditional Chinese Medicine, Southern Medical University, Guangzhou, 510515, China."
+        },
+        {
+          "name": "Lin Q",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Food Quality and Safety, College of Food Science, South China Agricultural University, Guangzhou, 510642, China."
+        },
+        {
+          "name": "Yu J",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Food Quality and Safety, College of Food Science, South China Agricultural University, Guangzhou, 510642, China."
+        },
+        {
+          "name": "Li Y",
+          "orcid": null,
+          "affiliation": "Shenzhen Clinical College of Integrated Chinese and Western Medicine, Guangzhou University of Chinese Medicine, Shenzhen, 518104, China."
+        },
+        {
+          "name": "Lin W",
+          "orcid": null,
+          "affiliation": "Shenzhen Clinical College of Integrated Chinese and Western Medicine, Guangzhou University of Chinese Medicine, Shenzhen, 518104, China."
+        },
+        {
+          "name": "Yang C",
+          "orcid": null,
+          "affiliation": "School of Traditional Chinese Medicine, Southern Medical University, Guangzhou, 510515, China."
+        },
+        {
+          "name": "Cui H",
+          "orcid": null,
+          "affiliation": "School of Traditional Chinese Medicine, Southern Medical University, Guangzhou, 510515, China."
+        },
+        {
+          "name": "Huang R",
+          "orcid": null,
+          "affiliation": "Guangdong Provincial Key Laboratory of Food Quality and Safety, College of Food Science, South China Agricultural University, Guangzhou, 510642, China. Electronic address: huangriming@scau.edu.cn."
+        },
+        {
+          "name": "Tao H",
+          "orcid": null,
+          "affiliation": "School of Traditional Chinese Medicine, Southern Medical University, Guangzhou, 510515, China. Electronic address: taohm@smu.edu.cn."
+        }
+      ],
+      "journal": "International journal of biological macromolecules",
+      "journal_metric": {
+        "canonical_name": "International journal of biological macromolecules",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-06-17",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-06-17",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-06-17",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "in_vitro",
+      "identifiers": {
+        "pmid": "42309448",
+        "doi": "10.1016/j.ijbiomac.2026.153075",
+        "pmcid": null
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42309448/",
+        "https://doi.org/10.1016/j.ijbiomac.2026.153075"
+      ],
+      "domain_codes": [
+        "immune_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "in_vitro",
+        "evidence_level": null,
+        "background": "麒麟菜多糖黏度高、分子量大且溶解性有限，限制了应用。",
+        "objective": "评价贝莱斯芽孢杆菌发酵对多糖结构、免疫刺激及训练免疫的影响。",
+        "methods": {
+          "design": "比较发酵多糖GBV与水提多糖GBP的理化性质，并结合RAW264.7细胞、LPS再刺激和非靶向代谢组学。",
+          "intervention": "贝莱斯芽孢杆菌发酵制备GBV，细胞接受GBV或GBP及LPS再刺激。",
+          "comparator": "水提多糖GBP及相应细胞对照。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "RAW264.7巨噬细胞及代谢组学样本；摘要未报告生物学重复数。",
+          "species": "小鼠来源巨噬细胞。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "发酵多糖表现出更强的低浓度免疫刺激活性。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Notably, GBV exhibited superior immunostimulatory activity at low concentrations (6.25-50 μg/mL) compared to GBP.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "GBV可触发RAW264.7细胞训练免疫。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Furthermore, at a concentration of 12.5 μg/mL, GBV was found to trigger trained immunity in RAW264.7 cells, as demonstrated by elevated levels of cytokines and NO following LPS restimulation.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "结果来自体外巨噬细胞，人体有效性和安全性不能由该研究直接推断。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "发酵工艺可作为海藻多糖活化方向，后续需建立结构与代谢重编程的质量标准。",
+            "evidence_boundary": "结果来自体外巨噬细胞，人体有效性和安全性不能由该研究直接推断。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "结果来自体外巨噬细胞，人体有效性和安全性不能由该研究直接推断。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "益生菌发酵提升麒麟菜多糖免疫活性",
+        "research_background": "麒麟菜多糖黏度高、分子量大且溶解性有限，限制了应用。",
+        "research_objective": "评价贝莱斯芽孢杆菌发酵对多糖结构、免疫刺激及训练免疫的影响。",
+        "study_design": "比较发酵多糖GBV与水提多糖GBP的理化性质，并结合RAW264.7细胞、LPS再刺激和非靶向代谢组学。",
+        "core_results": [
+          "发酵降低分子量并提高硫酸基和糖醛酸含量，基本多糖结构未被破坏。",
+          "GBV在低浓度下表现更强免疫刺激，并诱导与代谢重编程相关的训练免疫。"
+        ],
+        "limitations": [
+          "结果来自体外巨噬细胞，人体有效性和安全性不能由该研究直接推断。"
+        ],
+        "rd_implications": [
+          "发酵工艺可作为海藻多糖活化方向，后续需建立结构与代谢重编程的质量标准。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42309448/",
+          "https://doi.org/10.1016/j.ijbiomac.2026.153075"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "结果来自体外巨噬细胞，人体有效性和安全性不能由该研究直接推断。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "结果来自体外巨噬细胞，人体有效性和安全性不能由该研究直接推断。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "International journal of biological macromolecules. 2026-06-17.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
     },
     {
       "paper_id": 26,
@@ -9100,6 +11976,218 @@
       "publication_confirmation": "用户于2026-12-24最终确认沿用旧候选名单并替换指定肌骨文献"
     },
     {
+      "paper_id": 67,
+      "paper_task_id": "confirmed-immune_health-42270221-20261224",
+      "title": "Orchestrating immunity and beyond: polysaccharides as multi-target regulators of inflammatory networks via gut microbiota and structure-dependent pathways.",
+      "ai_title": "多糖经菌群与结构依赖途径调控炎症网络",
+      "authors": [
+        {
+          "name": "Cheng H",
+          "orcid": null,
+          "affiliation": "School of Pharmacy, North Sichuan Medical College, Nanchong 637000, China; Chinese Medicine Germplasm Resources Innovation and Effective Uses Key Laboratory of Sichuan Province, School of Pharmacy, Chengdu University of Traditional Chinese Medicine, Chengdu 611137, China. Electronic address: haocheng1996@126.com."
+        },
+        {
+          "name": "Wen J",
+          "orcid": null,
+          "affiliation": "School of Pharmacy, North Sichuan Medical College, Nanchong 637000, China."
+        },
+        {
+          "name": "Jia Q",
+          "orcid": null,
+          "affiliation": "School of Pharmacy, North Sichuan Medical College, Nanchong 637000, China."
+        },
+        {
+          "name": "Luo L",
+          "orcid": null,
+          "affiliation": "School of Pharmacy, North Sichuan Medical College, Nanchong 637000, China."
+        },
+        {
+          "name": "Li Y",
+          "orcid": null,
+          "affiliation": "School of Pharmacy, North Sichuan Medical College, Nanchong 637000, China."
+        },
+        {
+          "name": "Wang X",
+          "orcid": null,
+          "affiliation": "School of Pharmacy, North Sichuan Medical College, Nanchong 637000, China."
+        },
+        {
+          "name": "Yang S",
+          "orcid": null,
+          "affiliation": "School of Pharmacy, North Sichuan Medical College, Nanchong 637000, China."
+        },
+        {
+          "name": "Su X",
+          "orcid": null,
+          "affiliation": "School of Pharmacy, North Sichuan Medical College, Nanchong 637000, China."
+        },
+        {
+          "name": "Zhang Y",
+          "orcid": null,
+          "affiliation": "School of Pharmacy, North Sichuan Medical College, Nanchong 637000, China."
+        },
+        {
+          "name": "Li S",
+          "orcid": null,
+          "affiliation": "School of Pharmacy, North Sichuan Medical College, Nanchong 637000, China."
+        },
+        {
+          "name": "Feng W",
+          "orcid": null,
+          "affiliation": "Chinese Medicine Germplasm Resources Innovation and Effective Uses Key Laboratory of Sichuan Province, School of Pharmacy, Chengdu University of Traditional Chinese Medicine, Chengdu 611137, China. Electronic address: jiaoxiake-1@foxmail.com."
+        },
+        {
+          "name": "Peng C",
+          "orcid": null,
+          "affiliation": "Chinese Medicine Germplasm Resources Innovation and Effective Uses Key Laboratory of Sichuan Province, School of Pharmacy, Chengdu University of Traditional Chinese Medicine, Chengdu 611137, China. Electronic address: pengchengcxy@126.com."
+        }
+      ],
+      "journal": "Food research international (Ottawa, Ont.)",
+      "journal_metric": {
+        "canonical_name": "Food research international (Ottawa, Ont.)",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-05-19",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-05-19",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-05-19",
+      "epub_date_precision": "day",
+      "source_database": "europe_pmc",
+      "article_type": "other",
+      "identifiers": {
+        "pmid": "42270221",
+        "doi": "10.1016/j.foodres.2026.119491",
+        "pmcid": null
+      },
+      "verified_source_links": [
+        "https://europepmc.org/article/MED/42270221",
+        "https://doi.org/10.1016/j.foodres.2026.119491"
+      ],
+      "domain_codes": [
+        "immune_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "天然多糖的免疫活性受结构、菌群及代谢物共同影响。",
+        "objective": "综述天然多糖免疫调节机制、结构—活性关系及潜在应用。",
+        "methods": {
+          "design": "叙述性综述，整合免疫细胞、炎症信号、菌群代谢和多糖结构研究。",
+          "intervention": "按原研究方案；摘要未完整展开。",
+          "comparator": "按原研究设置相应对照。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "详见原文摘要；未在摘要中统一报告样本量。",
+          "species": "详见原文。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "天然多糖可间接经菌群调节系统炎症。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Notably, NPs can indirectly modulate systemic inflammation by remodeling gut microbiota composition and its metabolites (e.g., short-chain fatty acids and tryptophan derivatives).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "文章提出由发现表征转向理性设计与合成。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Finally, the review outlines the shortcomings of current research and suggests future research directions, proposing that future studies should shift from \"discovery and characterization\" to \"rational design and synthesis\".",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "综述中的不同多糖和模型具有较大异质性，不能形成统一人体功效结论。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "研究应由发现表征转向理性设计，并加强结构明确的构效和转化验证。",
+            "evidence_boundary": "综述中的不同多糖和模型具有较大异质性，不能形成统一人体功效结论。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "综述中的不同多糖和模型具有较大异质性，不能形成统一人体功效结论。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "多糖经菌群与结构依赖途径调控炎症网络",
+        "research_background": "天然多糖的免疫活性受结构、菌群及代谢物共同影响。",
+        "research_objective": "综述天然多糖免疫调节机制、结构—活性关系及潜在应用。",
+        "study_design": "叙述性综述，整合免疫细胞、炎症信号、菌群代谢和多糖结构研究。",
+        "core_results": [
+          "多糖可经TLR-NF-κB/MAPK、JAK-STAT和cGAS-STING等路径产生抗炎或免疫刺激作用。",
+          "菌群及短链脂肪酸、色氨酸衍生物可间接调节系统炎症，结构特征决定活性差异。"
+        ],
+        "limitations": [
+          "综述中的不同多糖和模型具有较大异质性，不能形成统一人体功效结论。"
+        ],
+        "rd_implications": [
+          "研究应由发现表征转向理性设计，并加强结构明确的构效和转化验证。"
+        ],
+        "source_links": [
+          "https://europepmc.org/article/MED/42270221",
+          "https://doi.org/10.1016/j.foodres.2026.119491"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "综述中的不同多糖和模型具有较大异质性，不能形成统一人体功效结论。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "综述中的不同多糖和模型具有较大异质性，不能形成统一人体功效结论。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Food research international (Ottawa, Ont.). 2026-05-19.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
+    },
+    {
       "paper_id": 43,
       "paper_task_id": "approved-collection-41475979-20261224",
       "title": "Pueraria lobata-derived exosome-like nanovesicles alleviate rheumatoid arthritis via targeting Ruminococcus gnavus phenylethylamine production.",
@@ -9715,6 +12803,203 @@
       "publication_confirmation": "用户于2026-12-24明确提供并确认加入本期延衰文献"
     },
     {
+      "paper_id": 65,
+      "paper_task_id": "confirmed-immune_health-42067095-20261224",
+      "title": "Structural characterization of a novel pectic polysaccharide from Abelmoschi Corolla and evaluation of its immunological activities.",
+      "ai_title": "黄蜀葵花新型果胶多糖的结构与免疫活性",
+      "authors": [
+        {
+          "name": "Zhang X",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Medicinal and Edible Plants Resources Development of Sichuan Education Department, Sichuan Industrial Institute of Antibiotics, School of Pharmacy, Chengdu University, Chengdu, 610106, China."
+        },
+        {
+          "name": "Zeng Y",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Medicinal and Edible Plants Resources Development of Sichuan Education Department, Sichuan Industrial Institute of Antibiotics, School of Pharmacy, Chengdu University, Chengdu, 610106, China."
+        },
+        {
+          "name": "Tang Y",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Medicinal and Edible Plants Resources Development of Sichuan Education Department, Sichuan Industrial Institute of Antibiotics, School of Pharmacy, Chengdu University, Chengdu, 610106, China."
+        },
+        {
+          "name": "Zhang Y",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Medicinal and Edible Plants Resources Development of Sichuan Education Department, Sichuan Industrial Institute of Antibiotics, School of Pharmacy, Chengdu University, Chengdu, 610106, China."
+        },
+        {
+          "name": "Feng Y",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Medicinal and Edible Plants Resources Development of Sichuan Education Department, Sichuan Industrial Institute of Antibiotics, School of Pharmacy, Chengdu University, Chengdu, 610106, China."
+        },
+        {
+          "name": "Deng Z",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Medicinal and Edible Plants Resources Development of Sichuan Education Department, Sichuan Industrial Institute of Antibiotics, School of Pharmacy, Chengdu University, Chengdu, 610106, China."
+        },
+        {
+          "name": "Yan J",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Medicinal and Edible Plants Resources Development of Sichuan Education Department, Sichuan Industrial Institute of Antibiotics, School of Pharmacy, Chengdu University, Chengdu, 610106, China."
+        },
+        {
+          "name": "Liang L",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Medicinal and Edible Plants Resources Development of Sichuan Education Department, Sichuan Industrial Institute of Antibiotics, School of Pharmacy, Chengdu University, Chengdu, 610106, China."
+        },
+        {
+          "name": "He G",
+          "orcid": null,
+          "affiliation": "Key Laboratory of Medicinal and Edible Plants Resources Development of Sichuan Education Department, Sichuan Industrial Institute of Antibiotics, School of Pharmacy, Chengdu University, Chengdu, 610106, China; Anti-infective Agent Creation Engineering Research Centre of Sichuan Province, Sichuan Industrial Institute of Antibiotics, School of Pharmacy, Chengdu University, Chengdu, 610106, China. Electronic address: hegang@cdu.edu.cn."
+        }
+      ],
+      "journal": "International journal of biological macromolecules",
+      "journal_metric": {
+        "canonical_name": "International journal of biological macromolecules",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-04-30",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-04-30",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-04-30",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "in_vitro",
+      "identifiers": {
+        "pmid": "42067095",
+        "doi": "10.1016/j.ijbiomac.2026.152293",
+        "pmcid": null
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42067095/",
+        "https://doi.org/10.1016/j.ijbiomac.2026.152293"
+      ],
+      "domain_codes": [
+        "immune_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "in_vitro",
+        "evidence_level": null,
+        "background": "黄蜀葵花多糖的结构—免疫活性关系尚缺乏系统研究。",
+        "objective": "分离鉴定AMFP-3a并评价其巨噬细胞免疫调节活性。",
+        "methods": {
+          "design": "采用HPSEC、HPLC、红外、GC-MS及多维核磁解析结构，结合RAW264.7细胞功能与信号检测。",
+          "intervention": "AMFP-3a处理RAW264.7细胞。",
+          "comparator": "相应细胞空白或载体对照。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "AMFP-3a和RAW264.7巨噬细胞；摘要未报告细胞重复数。",
+          "species": "小鼠来源巨噬细胞。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "AMFP-3a具有明确的分子量和果胶结构。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "The analytical results demonstrated that AMFP-3a is a homogeneous pectic polysaccharide with a relative molecular mass of 264.92 kDa.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "AMFP-3a通过MAPK/NF-κB表现免疫调节活性。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "It demonstrated potent immunomodulatory activity by activating the mitogen-activated protein kinase (MAPK)/nuclear factor kappa-light-chain-enhancer of activated B cells (NF-κB) signalling pathway.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "免疫活性主要来自细胞实验，体内有效剂量和安全性尚未明确。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "明确结构为后续多糖质量标准、构效关系和原料开发提供基础。",
+            "evidence_boundary": "免疫活性主要来自细胞实验，体内有效剂量和安全性尚未明确。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "免疫活性主要来自细胞实验，体内有效剂量和安全性尚未明确。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "黄蜀葵花新型果胶多糖的结构与免疫活性",
+        "research_background": "黄蜀葵花多糖的结构—免疫活性关系尚缺乏系统研究。",
+        "research_objective": "分离鉴定AMFP-3a并评价其巨噬细胞免疫调节活性。",
+        "study_design": "采用HPSEC、HPLC、红外、GC-MS及多维核磁解析结构，结合RAW264.7细胞功能与信号检测。",
+        "core_results": [
+          "AMFP-3a为264.92 kDa高甲氧基化果胶多糖，含HG和RG-I样结构域。",
+          "AMFP-3a促进巨噬细胞增殖、吞噬和细胞因子分泌，并激活MAPK/NF-κB。"
+        ],
+        "limitations": [
+          "免疫活性主要来自细胞实验，体内有效剂量和安全性尚未明确。"
+        ],
+        "rd_implications": [
+          "明确结构为后续多糖质量标准、构效关系和原料开发提供基础。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42067095/",
+          "https://doi.org/10.1016/j.ijbiomac.2026.152293"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "免疫活性主要来自细胞实验，体内有效剂量和安全性尚未明确。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "免疫活性主要来自细胞实验，体内有效剂量和安全性尚未明确。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "International journal of biological macromolecules. 2026-04-30.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
+    },
+    {
       "paper_id": 35,
       "paper_task_id": "approved-collection-41580165-20261224",
       "title": "Banxia Baizhu Tianma Decoction attenuates obesity via regulating adipocyte-immune cell communication.",
@@ -9974,6 +13259,390 @@
       "collection_memberships": [],
       "entry_route": "entry_1_tcm_constitution",
       "publication_confirmation": "用户于2026-12-24最终确认沿用旧候选名单并替换指定肌骨文献"
+    },
+    {
+      "paper_id": 73,
+      "paper_task_id": "confirmed-gut_health-42158814-20261224",
+      "title": "The Effects of a Prebiotic Formula Promoting Akkermansia muciniphila (AKK) on Gut Health: A Single-Centre, Randomised Controlled Trial.",
+      "ai_title": "AKK益生元配方调节肠道菌群的随机试验",
+      "authors": [
+        {
+          "name": "Wu CK",
+          "orcid": null,
+          "affiliation": "Department of Urology, Taipei Medical University Hospital, Taipei, Taiwan."
+        },
+        {
+          "name": "Cheng IS",
+          "orcid": null,
+          "affiliation": "Department of Physical Education, National Taichung University of Education, Taichung City, Taiwan."
+        },
+        {
+          "name": "Chung YC",
+          "orcid": null,
+          "affiliation": "Center for General Education, Taipei Medical University, Taipei, Taiwan."
+        },
+        {
+          "name": "Liu MF",
+          "orcid": null,
+          "affiliation": "School of Gerontology and Long-Term Care, College of Nursing, Taipei Medical University, Taipei, Taiwan."
+        },
+        {
+          "name": "Lin YK",
+          "orcid": null,
+          "affiliation": "Institute of Food Safety and Risk Management, National Taiwan Ocean University, Keelung, Taiwan."
+        },
+        {
+          "name": "Lin YH",
+          "orcid": null,
+          "affiliation": "Research & Design Center, TCI Co., Ltd., Taipei, Taiwan."
+        },
+        {
+          "name": "Morris K",
+          "orcid": null,
+          "affiliation": "Amway Innovation and Science, Ada, MI, USA."
+        },
+        {
+          "name": "Chang D",
+          "orcid": null,
+          "affiliation": "Research & Design Center, TCI Co., Ltd., Taipei, Taiwan."
+        },
+        {
+          "name": "Chiang CF",
+          "orcid": null,
+          "affiliation": "Research & Design Center, TCI Co., Ltd., Taipei, Taiwan."
+        },
+        {
+          "name": "Yang MT",
+          "orcid": null,
+          "affiliation": "Center for General Education, Taipei Medical University, Taipei, Taiwan."
+        }
+      ],
+      "journal": "International journal of medical sciences",
+      "journal_metric": {
+        "canonical_name": "International journal of medical sciences",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-04-23",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-04-23",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-04-23",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "randomized_controlled_trial",
+      "identifiers": {
+        "pmid": "42158814",
+        "doi": "10.7150/ijms.125881",
+        "pmcid": "PMC13181376"
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42158814/",
+        "https://doi.org/10.7150/ijms.125881"
+      ],
+      "domain_codes": [
+        "gut_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "randomized_controlled_trial",
+        "evidence_level": null,
+        "background": "靶向Akkermansia muciniphila的益生元配方临床证据仍有限。",
+        "objective": "评价AKK配方8周对菌群、人体指标和胃肠不适的影响。",
+        "methods": {
+          "design": "单中心随机安慰剂对照试验，基线、第4周和第8周进行人体、血液和粪便检测。",
+          "intervention": "AKK益生元配方，连续8周。",
+          "comparator": "安慰剂。",
+          "duration": "8周，第4周和第8周评估。"
+        },
+        "sample": {
+          "size": null,
+          "population": "70名参与者随机分组；符合方案分析每组25人。",
+          "species": "人。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "AKK配方提高目标菌并选择性调节菌群。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "The AKK formula group showed an increased qPCR-derived relative abundance of A. muciniphila compared with total bacteria.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "胃肠不适改善表现为趋势。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "A trend toward lower gastrointestinal discomfort scores was observed in the AKK formula group during the intervention period.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "主要分析为每组25人的符合方案人群，样本较小，症状改善仅为趋势。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "可围绕配方靶向菌群作用开展更大规模试验，并预设临床终点。",
+            "evidence_boundary": "主要分析为每组25人的符合方案人群，样本较小，症状改善仅为趋势。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "主要分析为每组25人的符合方案人群，样本较小，症状改善仅为趋势。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "AKK益生元配方调节肠道菌群的随机试验",
+        "research_background": "靶向Akkermansia muciniphila的益生元配方临床证据仍有限。",
+        "research_objective": "评价AKK配方8周对菌群、人体指标和胃肠不适的影响。",
+        "study_design": "单中心随机安慰剂对照试验，基线、第4周和第8周进行人体、血液和粪便检测。",
+        "core_results": [
+          "AKK配方提高A. muciniphila相对丰度，并选择性改变双歧杆菌等菌群。",
+          "未见显著肝肾功能异常，胃肠不适评分呈下降趋势。"
+        ],
+        "limitations": [
+          "主要分析为每组25人的符合方案人群，样本较小，症状改善仅为趋势。"
+        ],
+        "rd_implications": [
+          "可围绕配方靶向菌群作用开展更大规模试验，并预设临床终点。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42158814/",
+          "https://doi.org/10.7150/ijms.125881"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "主要分析为每组25人的符合方案人群，样本较小，症状改善仅为趋势。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "主要分析为每组25人的符合方案人群，样本较小，症状改善仅为趋势。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "International journal of medical sciences. 2026-04-23.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
+    },
+    {
+      "paper_id": 77,
+      "paper_task_id": "confirmed-gut_health-41957107-20261224",
+      "title": "Volatomics-based biomarkers for non-invasive diagnosis and monitoring of inflammatory bowel disease.",
+      "ai_title": "挥发物组学标志物无创诊断和监测IBD",
+      "authors": [
+        {
+          "name": "Li X",
+          "orcid": null,
+          "affiliation": "Department of Gastroenterology, Huadong Hospital, Fudan University, Shanghai, 200040, China."
+        },
+        {
+          "name": "Pan S",
+          "orcid": null,
+          "affiliation": "Department of Gastroenterology, Huadong Hospital, Fudan University, Shanghai, 200040, China."
+        },
+        {
+          "name": "Li Q",
+          "orcid": null,
+          "affiliation": "Department of Gastroenterology, Huadong Hospital, Fudan University, Shanghai, 200040, China."
+        },
+        {
+          "name": "Yu B",
+          "orcid": null,
+          "affiliation": "Department of Gastroenterology, Huadong Hospital, Fudan University, Shanghai, 200040, China."
+        },
+        {
+          "name": "Ma J",
+          "orcid": null,
+          "affiliation": "Department of Gastroenterology, Huadong Hospital, Fudan University, Shanghai, 200040, China. yz_mjx@fudan.edu.cn."
+        },
+        {
+          "name": "Chen Y",
+          "orcid": null,
+          "affiliation": "Department of Gastroenterology, Huadong Hospital, Fudan University, Shanghai, 200040, China. chenywhdgi@fudan.edu.cn."
+        }
+      ],
+      "journal": "Journal of gastroenterology",
+      "journal_metric": {
+        "canonical_name": "Journal of gastroenterology",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-04-09",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-04-09",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-04-09",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "observational",
+      "identifiers": {
+        "pmid": "41957107",
+        "doi": "10.1007/s00535-026-02409-1",
+        "pmcid": null
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/41957107/",
+        "https://doi.org/10.1007/s00535-026-02409-1"
+      ],
+      "domain_codes": [
+        "gut_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "observational",
+        "evidence_level": null,
+        "background": "IBD诊断与监测依赖侵入性检查，呼气及粪便VOCs提供无创候选路径。",
+        "objective": "识别IBD相关VOCs并建立AI诊断和活动度监测模型。",
+        "methods": {
+          "design": "人群呼气与粪便GC-IMS、机器学习、DSS结肠炎小鼠验证及部分人群16S rDNA分析。",
+          "intervention": "2% DSS诱导小鼠结肠炎7天；人群为观察性采样。",
+          "comparator": "健康对照、不同疾病活动状态及小鼠对照。",
+          "duration": "人群横断面建模；小鼠DSS处理7天。"
+        },
+        "sample": {
+          "size": null,
+          "population": "279名参与者，其中131名IBD患者、148名健康对照；62人进行16S分析，并使用DSS小鼠。",
+          "species": "人和小鼠。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "诊断和监测模型取得较高AUC。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "The diagnostic model achieved an AUC of 0.92 (sensitivity 96%, specificity 71%), and the monitoring model an AUC of 0.88, both outperforming C-reactive protein and fecal calprotectin.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "八种VOCs在结肠炎模型中得到验证。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Validation in a DSS-induced colitis model confirmed eight discriminatory VOCs, characterized by depleted SCFA-related VOCs and elevated sulfide VOCs, underscoring their robust correlation with the development and severity of intestinal inflammation.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "单研究模型可能过拟合，仍需外部前瞻验证和与标准临床路径的直接比较。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "挥发物组学与AI可发展为辅助诊断工具，但应保留标准化采样和外部校准要求。",
+            "evidence_boundary": "单研究模型可能过拟合，仍需外部前瞻验证和与标准临床路径的直接比较。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "单研究模型可能过拟合，仍需外部前瞻验证和与标准临床路径的直接比较。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "挥发物组学标志物无创诊断和监测IBD",
+        "research_background": "IBD诊断与监测依赖侵入性检查，呼气及粪便VOCs提供无创候选路径。",
+        "research_objective": "识别IBD相关VOCs并建立AI诊断和活动度监测模型。",
+        "study_design": "人群呼气与粪便GC-IMS、机器学习、DSS结肠炎小鼠验证及部分人群16S rDNA分析。",
+        "core_results": [
+          "诊断模型AUC为0.92，监测模型AUC为0.88。",
+          "多种呼气及粪便VOCs改变与菌群失调相关，八种VOCs在小鼠模型得到验证。"
+        ],
+        "limitations": [
+          "单研究模型可能过拟合，仍需外部前瞻验证和与标准临床路径的直接比较。"
+        ],
+        "rd_implications": [
+          "挥发物组学与AI可发展为辅助诊断工具，但应保留标准化采样和外部校准要求。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/41957107/",
+          "https://doi.org/10.1007/s00535-026-02409-1"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "单研究模型可能过拟合，仍需外部前瞻验证和与标准临床路径的直接比较。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "单研究模型可能过拟合，仍需外部前瞻验证和与标准临床路径的直接比较。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Journal of gastroenterology. 2026-04-09.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
     },
     {
       "paper_id": 40,
@@ -10770,6 +14439,303 @@
       ],
       "latest_edition_date": "2026-12-24",
       "collection_memberships": []
+    },
+    {
+      "paper_id": 70,
+      "paper_task_id": "confirmed-gut_health-41855263-20261224",
+      "title": "Gut microbe-derived N-acyl serinol lipids shape host postprandial metabolic homeostasis.",
+      "ai_title": "菌群来源N-酰基丝氨醇脂质调节餐后代谢",
+      "authors": [
+        {
+          "name": "Dutta S",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Mahen KK",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Massey WJ",
+          "orcid": null,
+          "affiliation": "Department of Inflammation and Immunity, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Varadharajan V",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Burrows AC",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Horak AJ 3rd",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Mrdjen M",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Mouannes N",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Orabi D",
+          "orcid": null,
+          "affiliation": "Center for Microbiome and Human Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Osborn LJ",
+          "orcid": null,
+          "affiliation": "Department of Heart, Blood, and Kidney Research, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Grubb T",
+          "orcid": null,
+          "affiliation": "Department of Cancer Sciences, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Hohe RC",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Banerjee R",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Uppin V",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Laungani D",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Hamilton GE",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Ye X",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Sangwan N",
+          "orcid": null,
+          "affiliation": "Center for Microbiome and Human Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Dwidar M",
+          "orcid": null,
+          "affiliation": "Center for Microbiome and Human Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Hajjar AM",
+          "orcid": null,
+          "affiliation": "Center for Microbiome and Human Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Willard B",
+          "orcid": null,
+          "affiliation": "Proteomics Core Facility, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Martin M",
+          "orcid": null,
+          "affiliation": "Cayman Chemical, Ann Arbor, MI 48108."
+        },
+        {
+          "name": "Guetschow E",
+          "orcid": null,
+          "affiliation": "Cayman Chemical, Ann Arbor, MI 48108."
+        },
+        {
+          "name": "Westcott P",
+          "orcid": null,
+          "affiliation": "Cayman Chemical, Ann Arbor, MI 48108."
+        },
+        {
+          "name": "McMullen MR",
+          "orcid": null,
+          "affiliation": "Department of Inflammation and Immunity, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Nagy LE",
+          "orcid": null,
+          "affiliation": "Department of Inflammation and Immunity, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Wang Z",
+          "orcid": null,
+          "affiliation": "Center for Microbiome and Human Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Hazen SL",
+          "orcid": null,
+          "affiliation": "Center for Microbiome and Human Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        },
+        {
+          "name": "Brown JM",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland, OH 44195."
+        }
+      ],
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "journal_metric": {
+        "canonical_name": "Proceedings of the National Academy of Sciences of the United States of America",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-03-19",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-03-19",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-03-19",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "animal",
+      "identifiers": {
+        "pmid": "41855263",
+        "doi": "10.1073/pnas.2517314123",
+        "pmcid": "PMC13012048"
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/41855263/",
+        "https://doi.org/10.1073/pnas.2517314123"
+      ],
+      "domain_codes": [
+        "gut_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "animal",
+        "evidence_level": null,
+        "background": "菌群影响代谢疾病，但其调节餐后激素和代谢转换的分子机制仍待明确。",
+        "objective": "研究菌群来源N-酰基酰胺在餐后代谢生理中的作用。",
+        "methods": {
+          "design": "分析细菌产生及外源补充N-酰基酰胺对餐后激素、基因表达和菌群组成的影响。",
+          "intervention": "外源提供N-酰基酰胺并分析细菌产生。",
+          "comparator": "相应未补充及代谢状态对照。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "细菌产生和外源N-酰基酰胺实验模型；摘要未报告样本量。",
+          "species": "实验动物及细菌体系。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "N-酰基酰胺影响餐后激素驱动的代谢转换。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Here, we show that both bacterial production and provision of exogenous N-acyl amides reorganize host hormone-driven metabolic transition after a meal.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "该类代谢物影响餐后及昼夜节律相关生理。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Moreover, N-acyl amides exert broad effects on the meal- and circadian-related reorganization of gene expression, metabolic hormones, and gut microbiome composition.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "实验性补充结果不能直接推断人群膳食或补充剂剂量及长期效应。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "可将特定N-酰基酰胺作为饮食—菌群—宿主代谢互作的候选机制分子。",
+            "evidence_boundary": "实验性补充结果不能直接推断人群膳食或补充剂剂量及长期效应。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "实验性补充结果不能直接推断人群膳食或补充剂剂量及长期效应。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "菌群来源N-酰基丝氨醇脂质调节餐后代谢",
+        "research_background": "菌群影响代谢疾病，但其调节餐后激素和代谢转换的分子机制仍待明确。",
+        "research_objective": "研究菌群来源N-酰基酰胺在餐后代谢生理中的作用。",
+        "study_design": "分析细菌产生及外源补充N-酰基酰胺对餐后激素、基因表达和菌群组成的影响。",
+        "core_results": [
+          "细菌产生及外源N-酰基酰胺均可重组餐后激素驱动的代谢转换。",
+          "该类脂质广泛影响与进餐和昼夜节律相关的基因表达、代谢激素和菌群组成。"
+        ],
+        "limitations": [
+          "实验性补充结果不能直接推断人群膳食或补充剂剂量及长期效应。"
+        ],
+        "rd_implications": [
+          "可将特定N-酰基酰胺作为饮食—菌群—宿主代谢互作的候选机制分子。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/41855263/",
+          "https://doi.org/10.1073/pnas.2517314123"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "实验性补充结果不能直接推断人群膳食或补充剂剂量及长期效应。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "实验性补充结果不能直接推断人群膳食或补充剂剂量及长期效应。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Proceedings of the National Academy of Sciences of the United States of America. 2026-03-19.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
     },
     {
       "paper_id": 44,
@@ -11726,6 +15692,258 @@
       "collection_memberships": [],
       "entry_route": "entry_3_microbiome_intervention",
       "publication_confirmation": "用户于2026-12-24最终确认沿用旧候选名单并替换指定肌骨文献"
+    },
+    {
+      "paper_id": 69,
+      "paper_task_id": "confirmed-gut_health-41638212-20261224",
+      "title": "HMGB1 functions as a critical mediator of host defense at the gut mucosal barrier.",
+      "ai_title": "HMGB1介导肠黏膜屏障的宿主防御",
+      "authors": [
+        {
+          "name": "Overstreet AC",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Burge M",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Anderson B",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Zhu X",
+          "orcid": null,
+          "affiliation": "Department of Medicine, University of Chicago, Chicago, IL 60637, USA."
+        },
+        {
+          "name": "Tao Y",
+          "orcid": null,
+          "affiliation": "Department of Medicine, University of Chicago, Chicago, IL 60637, USA."
+        },
+        {
+          "name": "Cham CM",
+          "orcid": null,
+          "affiliation": "Department of Medicine, University of Chicago, Chicago, IL 60637, USA."
+        },
+        {
+          "name": "Michaud B",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Horam S",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Sangwan N",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA; Department of Heart, Blood and Kidney Research, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA; Center for Microbiome and Human Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Dwidar M",
+          "orcid": null,
+          "affiliation": "Department of Heart, Blood and Kidney Research, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA; Center for Microbiome and Human Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Liu X",
+          "orcid": null,
+          "affiliation": "Department of Quantitative Health Sciences, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Santos A",
+          "orcid": null,
+          "affiliation": "Department of Heart, Blood and Kidney Research, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA; Center for Microbiome and Human Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Srivastava V",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Finney C",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Goins CM",
+          "orcid": null,
+          "affiliation": "Center for Therapeutics Discovery, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Dai Z",
+          "orcid": null,
+          "affiliation": "Department of Gastroenterology, Renji Hospital, Shanghai 200127, China."
+        },
+        {
+          "name": "Koff BB",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Stauffer SR",
+          "orcid": null,
+          "affiliation": "Center for Therapeutics Discovery, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA."
+        },
+        {
+          "name": "Leone VA",
+          "orcid": null,
+          "affiliation": "Department of Animal & Dairy Sciences, University of Wisconsin-Madison, Madison, WI 53706, USA."
+        },
+        {
+          "name": "Messer JS",
+          "orcid": null,
+          "affiliation": "Department of Microbial Sciences in Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA; Center for Microbiome and Human Health, Cleveland Clinic Research, Cleveland Clinic, Cleveland, OH 44195, USA. Electronic address: messerj3@ccf.org."
+        }
+      ],
+      "journal": "Cell host & microbe",
+      "journal_metric": {
+        "canonical_name": "Cell host & microbe",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-02-03",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-02-03",
+        "precision": "day",
+        "source_path": "EuropePMC.firstPublicationDate",
+        "raw_issue_date": {},
+        "publication_model": "electronic",
+        "citation_status": null,
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": "2026-02-03",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": "other",
+      "identifiers": {
+        "pmid": "41638212",
+        "doi": "10.1016/j.chom.2026.01.008",
+        "pmcid": "PMC13005999"
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/41638212/",
+        "https://doi.org/10.1016/j.chom.2026.01.008"
+      ],
+      "domain_codes": [
+        "gut_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "宿主与细菌在肠黏膜屏障持续互作，其防御性分子反馈机制尚不清晰。",
+        "objective": "解析HMGB1与细菌ToH1序列介导的黏膜防御反馈环。",
+        "methods": {
+          "design": "研究HMGB1与细菌表面ToH1蛋白结合、聚集和黏附，并分析溃疡性结肠炎相关变化。",
+          "intervention": "研究HMGB1与ToH1阳性细菌互作。",
+          "comparator": "不同HMGB1水平、细菌黏附和疾病状态对照。",
+          "duration": "摘要未报告统一研究周期。"
+        },
+        "sample": {
+          "size": null,
+          "population": "细菌、肠黏膜实验体系及溃疡性结肠炎相关样本；摘要未报告样本量。",
+          "species": "人相关样本、细菌和实验模型。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "HMGB1结合ToH1并限制细菌黏膜入侵。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "This binding promotes bacterial aggregation, limits mucosal invasion, and blocks adhesion to host tissues.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "溃疡性结肠炎中HMGB1防御受损。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "In ulcerative colitis, HMGB1 defense is compromised, and low HMGB1 levels associate with enrichment of ToH1-positive adherent bacteria.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "疾病关联不等同于临床治疗效果，靶向ToH1的选择性和安全性仍需验证。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "ToH1可作为精准针对毒力状态的候选靶点，减少对非致病共生菌的广谱影响。",
+            "evidence_boundary": "疾病关联不等同于临床治疗效果，靶向ToH1的选择性和安全性仍需验证。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "疾病关联不等同于临床治疗效果，靶向ToH1的选择性和安全性仍需验证。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "HMGB1介导肠黏膜屏障的宿主防御",
+        "research_background": "宿主与细菌在肠黏膜屏障持续互作，其防御性分子反馈机制尚不清晰。",
+        "research_objective": "解析HMGB1与细菌ToH1序列介导的黏膜防御反馈环。",
+        "study_design": "研究HMGB1与细菌表面ToH1蛋白结合、聚集和黏附，并分析溃疡性结肠炎相关变化。",
+        "core_results": [
+          "HMGB1在菌群刺激下释放至结肠黏液，结合ToH1并促进细菌聚集、限制入侵和黏附。",
+          "溃疡性结肠炎中HMGB1防御受损，低水平与ToH1阳性黏附细菌富集相关。"
+        ],
+        "limitations": [
+          "疾病关联不等同于临床治疗效果，靶向ToH1的选择性和安全性仍需验证。"
+        ],
+        "rd_implications": [
+          "ToH1可作为精准针对毒力状态的候选靶点，减少对非致病共生菌的广谱影响。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/41638212/",
+          "https://doi.org/10.1016/j.chom.2026.01.008"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "疾病关联不等同于临床治疗效果，靶向ToH1的选择性和安全性仍需验证。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "疾病关联不等同于临床治疗效果，靶向ToH1的选择性和安全性仍需验证。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "confirmed-immune-gut-selection-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "Cell host & microbe. 2026-02-03.",
+      "collection_memberships": [],
+      "entry_route": "user_confirmed_direct_selection",
+      "publication_confirmation": "用户于2026-12-24明确提供名单并要求直接提取呈现，无需二次筛选"
     },
     {
       "paper_id": 41,
@@ -14400,6 +18618,36 @@
   ],
   "batches": [
     {
+      "batch_id": "confirmed-immune-gut-selection-20261224",
+      "edition_date": "2026-12-24",
+      "edition_type": "user_confirmed_immune_gut_selection",
+      "title": "科研文献速递 2026-12-24",
+      "status": "published",
+      "paper_ids": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "paper_count": 20
+    },
+    {
       "batch_id": "confirmed-healthy-aging-supplements-20261224",
       "edition_date": "2026-12-24",
       "edition_type": "user_confirmed_healthy_aging_supplements",
@@ -14536,6 +18784,7 @@
       "slug": "2026-12-24",
       "title": "科研文献速递 2026-12-24",
       "batch_ids": [
+        "confirmed-immune-gut-selection-20261224",
         "confirmed-healthy-aging-supplements-20261224",
         "approved-weight-joint-collections-20261224",
         "confirmed-entry-additions-round-2-20261224",
@@ -14548,6 +18797,26 @@
         "draft"
       ],
       "paper_ids": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
         50,
         51,
         52,
@@ -14589,11 +18858,11 @@
         17,
         19
       ],
-      "paper_count": 40,
+      "paper_count": 60,
       "domain_counts": {
-        "immune_health": 0,
+        "immune_health": 10,
         "healthy_aging": 10,
-        "gut_health": 0,
+        "gut_health": 10,
         "musculoskeletal_health": 10,
         "cardiovascular_health": 10,
         "weight_management": 10
@@ -14689,7 +18958,7 @@
   },
   "sources": {
     "database_mode": "cumulative",
-    "publication_batch_count": 8,
+    "publication_batch_count": 9,
     "journal_metrics": {
       "version": "1.0",
       "metric_name": "Journal Impact Factor",
@@ -14778,6 +19047,35 @@
         ],
         "confirmation": "用户明确指定八篇延衰补充文献，并要求删除本期延衰前两篇。",
         "content_scope": "PubMed题录与摘要；观点文章按观点证据标注，核心发现保留逐字英文证据。"
+      },
+      {
+        "batch_id": "confirmed-immune-gut-selection-20261224",
+        "selection_path": "D:/KimiData/kimi/Workspaces/文献速递工具/AI-Literature-Intelligence-System/data/previews/immune_gut_records_complete.json",
+        "selection_sha256": "bc8e0a158ebb308dec91bd57097c003202fa5b9ae71bbfc379ff97c3d14e86e2",
+        "pmids": [
+          "43178875",
+          "42309448",
+          "42483178",
+          "42345378",
+          "42659932",
+          "43186863",
+          "43148783",
+          "42067095",
+          "43060541",
+          "42270221",
+          "42956747",
+          "41638212",
+          "41855263",
+          "42810338",
+          "42700718",
+          "42158814",
+          "42486470",
+          "42553192",
+          "42861887",
+          "41957107"
+        ],
+        "confirmation": "用户明确提供免疫和肠胃各十篇，要求直接提取呈现，无需筛选。",
+        "content_scope": "题录与摘要；指定PMID 42270221标注为Europe PMC，其余标注为PubMed。"
       }
     ]
   },

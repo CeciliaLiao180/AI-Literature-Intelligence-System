@@ -66,6 +66,7 @@ STUDY_TYPE_ZH = {
     "review": "综述",
     "journal_article": "期刊论文",
     "other": "其他/混合研究",
+    "theoretical_review": "理论研究（非临床试验）",
 }
 
 SOURCE_DATABASE_ZH = {
@@ -74,6 +75,8 @@ SOURCE_DATABASE_ZH = {
     "pmc": "PubMed Central",
     "openalex": "OpenAlex",
     "crossref": "Crossref",
+    "publisher": "期刊出版平台",
+    "sinomed": "SinoMed",
 }
 
 
@@ -922,7 +925,9 @@ def _paper_list(
             f'<a href="{_e(paper["verified_source_links"][0])}" target="_blank" rel="noopener noreferrer">原文链接</a>'
             if paper.get("verified_source_links") else "原文链接暂无"
         )
-        rows.append(f'''<li class="paper-row"><div><div class="paper-row-head"><span class="journal-name">{_e(paper["journal"])}</span>{impact_factor}</div><h3><a href="{root}papers/{paper["paper_id"]}.html">{_e(paper["ai_title"])}</a></h3><p class="original">{_e(paper["title"])}</p><div class="paper-meta"><span class="source-label">{_e(source)}</span><span>{_e(STUDY_TYPE_ZH.get(article_type, article_type))}</span><span>{_e(electronic_date_label)}</span><span>PMID {_e(paper["identifiers"].get("pmid"))}</span>{f'<span>作者 {_e(authors)}</span>' if authors else ''}<span>{source_link}</span></div><p class="paper-conclusion">{_e(conclusion)}</p>{recommendation}<div class="tag-row">{tags}</div></div></li>''')
+        pmid = paper["identifiers"].get("pmid")
+        pmid_html = f'<span>PMID {_e(pmid)}</span>' if pmid else ''
+        rows.append(f'''<li class="paper-row"><div><div class="paper-row-head"><span class="journal-name">{_e(paper["journal"])}</span>{impact_factor}</div><h3><a href="{root}papers/{paper["paper_id"]}.html">{_e(paper["ai_title"])}</a></h3><p class="original">{_e(paper["title"])}</p><div class="paper-meta"><span class="source-label">{_e(source)}</span><span>{_e(STUDY_TYPE_ZH.get(article_type, article_type))}</span><span>{_e(electronic_date_label)}</span>{pmid_html}{f'<span>作者 {_e(authors)}</span>' if authors else ''}<span>{source_link}</span></div><p class="paper-conclusion">{_e(conclusion)}</p>{recommendation}<div class="tag-row">{tags}</div></div></li>''')
     return '<ol class="paper-list">' + "".join(rows) + '</ol>'
 
 
@@ -960,7 +965,7 @@ def _render_index(data: dict[str, Any]) -> str:
         sections.append(f'''<section class="domain-section"><div class="domain-title-row"><h2>{_e(domain["name"])}</h2><a class="view-all" href="domains/{_e(domain["slug"])}.html">查看领域全部文献 →</a></div>{_paper_list(domain_papers,domain_by_code,root="",limit=data["site"]["home_latest_per_domain"],empty_message=_domain_empty_message(domain))}</section>''')
     count_label = (
         "篇累计收录并通过 Quality Gate 的文献"
-        if data.get("data_mode") == "cumulative_database"
+        if data.get("data_mode", "").startswith("cumulative")
         else "篇已通过 Quality Gate 的本期文献"
     )
     latest_archive = data.get("archives", [None])[0] if data.get("archives") else None
@@ -991,11 +996,18 @@ def _render_domain(data: dict[str, Any], domain: dict[str, Any]) -> str:
     domain_by_code = {item["code"]: item for item in domains}
     papers = [paper for paper in data["papers"] if domain["code"] in paper["domain_codes"]]
     count_label = (
-        "检索配置待接入"
+        "人工选编 · 自动检索待接入"
+        if domain.get("status") == "manual_curation"
+        else "检索配置待接入"
         if domain.get("status") == "pending_configuration"
         else f"本领域共 {len(papers)} 篇"
     )
-    body = f'''<main class="shell"><div class="breadcrumb"><a href="../index.html">首页</a><span>/</span>{_e(domain["name"])}</div><div class="content-switch"><a href="../collections/{_e(domain["slug"])}.html">专题精选</a><a class="active" href="{_e(domain["slug"])}.html" aria-current="page">最新速递</a></div><section class="page-head"><span class="kicker">Research Domain</span><h1>{_e(domain["name"])}</h1><p>{_e(domain["description"])}</p><span class="page-count">{_e(count_label)}</span></section><div class="section-head"><div><h2>最新文献</h2><p>按 PubMed 期刊日期由新到旧排列，卡片日期统一显示 EPubDate。</p></div></div>{_paper_list(papers,domain_by_code,root="../",empty_message=_domain_empty_message(domain))}</main>'''
+    date_guidance = (
+        "按已核验的原始出版日期由新到旧排列；电子出版日期仅在来源明确时显示。"
+        if domain.get("status") == "manual_curation"
+        else "按 PubMed 期刊日期由新到旧排列，卡片日期统一显示 EPubDate。"
+    )
+    body = f'''<main class="shell"><div class="breadcrumb"><a href="../index.html">首页</a><span>/</span>{_e(domain["name"])}</div><div class="content-switch"><a href="../collections/{_e(domain["slug"])}.html">专题精选</a><a class="active" href="{_e(domain["slug"])}.html" aria-current="page">最新速递</a></div><section class="page-head"><span class="kicker">Research Domain</span><h1>{_e(domain["name"])}</h1><p>{_e(domain["description"])}</p><span class="page-count">{_e(count_label)}</span></section><div class="section-head"><div><h2>最新文献</h2><p>{date_guidance}</p></div></div>{_paper_list(papers,domain_by_code,root="../",empty_message=_domain_empty_message(domain))}</main>'''
     return _page(
         domain["name"],
         body,
@@ -1056,7 +1068,7 @@ def _render_about(data: dict[str, Any]) -> str:
         for name, description, usage, status, url in sources
     )
     domain_rows = "".join(
-        f'''<article class="domain-about"><h3>{_e(domain["name"])}</h3><p>{_e(domain["description"])}</p><span>{_e("检索配置待接入" if domain["status"] == "pending_configuration" else "使用现有 PubMed 领域检索配置")}</span></article>'''
+        f'''<article class="domain-about"><h3>{_e(domain["name"])}</h3><p>{_e(domain["description"])}</p><span>{_e("人工选编收录，自动检索配置待接入" if domain["status"] == "manual_curation" else "检索配置待接入" if domain["status"] == "pending_configuration" else "使用现有 PubMed 领域检索配置")}</span></article>'''
         for domain in data["domains"]
     )
     latest = data["site"]["latest_digest"]
@@ -1151,7 +1163,7 @@ def _render_paper(data: dict[str, Any], paper: dict[str, Any]) -> str:
         ) for finding in analysis["key_findings"]
     )
     links = "".join(
-        f'<a class="button{(" secondary" if "doi.org" in link else "")}" href="{_e(link)}" target="_blank" rel="noopener noreferrer">{("查看 DOI" if "doi.org" in link else "查看 PubMed")}</a>'
+        f'<a class="button{(" secondary" if "doi.org" in link else "")}" href="{_e(link)}" target="_blank" rel="noopener noreferrer">{("查看 DOI" if "doi.org" in link else "查看 PubMed" if "pubmed.ncbi.nlm.nih.gov" in link else "查看原始记录")}</a>'
         for link in paper["verified_source_links"]
     )
     sidebar_links = "".join(f'<a href="../domains/{_e(domain_by_code[code]["slug"])}.html">← 返回{_e(domain_by_code[code]["short_name"])}文献列表</a>' for code in paper["domain_codes"])
@@ -1168,7 +1180,10 @@ def _render_paper(data: dict[str, Any], paper: dict[str, Any]) -> str:
         f'（精度：{_e(paper["epub_date_precision"])}）'
         if paper.get("epub_date") else ""
     )
-    body = f'''<main class="shell"><div class="breadcrumb"><a href="../index.html">首页</a><span>/</span><a href="../domains/{_e(primary_domain["slug"])}.html">{_e(primary_domain["name"])}</a><span>/</span>文献详情</div><div class="detail-layout"><article class="detail-main"><span class="kicker">Paper Detail · PMID {_e(paper["identifiers"].get("pmid"))}</span><h1 class="detail-title">{_e(paper["ai_title"])}</h1><p class="detail-original">{_e(paper["title"])}</p><dl class="detail-meta"><dt>作者</dt><dd>{_e(authors)}</dd><dt>期刊</dt><dd>{_e(paper["journal"])}</dd><dt>电子出版日期</dt><dd>{_e(electronic_date)}{electronic_precision}</dd><dt>原始出版日期</dt><dd>{_e(publication_date)}（精度：{_e(paper["publication_date_precision"]) }）</dd><dt>PMID</dt><dd>{_e(paper["identifiers"].get("pmid"))}</dd><dt>DOI</dt><dd>{_e(paper["identifiers"].get("doi"))}</dd><dt>研究类型</dt><dd>{_e(STUDY_TYPE_ZH.get(analysis["study_type"], analysis["study_type"]))} / {_e(analysis["evidence_level"])}</dd></dl>{warning_html}<h2 id="background">研究背景</h2><p>{_e(analysis["background"])}</p><h2 id="objective">研究目的</h2><p>{_e(analysis["objective"])}</p><h2 id="design">实验设计与主要方法</h2><h3>设计</h3><p>{_e(methods["design"])}</p><h3>样本量 / 研究对象</h3><p>样本量：{_e(sample["size"])}；研究对象：{_e(sample["population"])}；物种：{_e(sample["species"])}</p><h3>干预与对照</h3><p>干预：{_e(methods["intervention"])}<br>对照：{_e(methods["comparator"])}</p><h3>周期</h3><p>{_e(methods["duration"])}</p><h2 id="results">核心研究结果</h2>{_ul(report["core_results"])}<h2 id="limitations">研究局限</h2>{_ul(report["limitations"])}<h2 id="implications">对研发的启示</h2>{_ul(report["rd_implications"])}<h2 id="evidence">证据 / 原文支持</h2>{evidence_html}<div class="quality-box"><strong>Quality Gate：{_e(paper["quality_gate"]["decision"]) } · {_e(paper["quality_gate"]["quality_score"])}</strong><br>{quality_notice}</div><div class="source-actions">{links}</div></article><aside class="detail-sidebar"><h2>页面目录</h2><a href="#background">研究背景</a><a href="#objective">研究目的</a><a href="#design">实验设计</a><a href="#results">核心结果</a><a href="#limitations">研究局限</a><a href="#implications">研发启示</a><a href="#evidence">原文证据</a><hr>{sidebar_links}<a href="../index.html">← 返回首页</a></aside></div></main>'''
+    identifier = paper["identifiers"].get("pmid") or paper["identifiers"].get("doi")
+    identifier_label = "PMID" if paper["identifiers"].get("pmid") else "DOI"
+    evidence_level = analysis["evidence_level"] or "不适用（理论研究）"
+    body = f'''<main class="shell"><div class="breadcrumb"><a href="../index.html">首页</a><span>/</span><a href="../domains/{_e(primary_domain["slug"])}.html">{_e(primary_domain["name"])}</a><span>/</span>文献详情</div><div class="detail-layout"><article class="detail-main"><span class="kicker">Paper Detail · {identifier_label} {_e(identifier)}</span><h1 class="detail-title">{_e(paper["ai_title"])}</h1><p class="detail-original">{_e(paper["title"])}</p><dl class="detail-meta"><dt>作者</dt><dd>{_e(authors)}</dd><dt>期刊</dt><dd>{_e(paper["journal"])}</dd><dt>电子出版日期</dt><dd>{_e(electronic_date)}{electronic_precision}</dd><dt>原始出版日期</dt><dd>{_e(publication_date)}（精度：{_e(paper["publication_date_precision"]) }）</dd><dt>PMID</dt><dd>{_e(paper["identifiers"].get("pmid"))}</dd><dt>DOI</dt><dd>{_e(paper["identifiers"].get("doi"))}</dd><dt>研究类型</dt><dd>{_e("理论研究（非临床试验）" if paper.get("curated_content") else STUDY_TYPE_ZH.get(analysis["study_type"], analysis["study_type"]))} / {_e(evidence_level)}</dd></dl>{warning_html}<h2 id="background">研究背景</h2><p>{_e(analysis["background"])}</p><h2 id="objective">研究目的</h2><p>{_e(analysis["objective"])}</p><h2 id="design">实验设计与主要方法</h2><h3>设计</h3><p>{_e(methods["design"])}</p><h3>样本量 / 研究对象</h3><p>样本量：{_e(sample["size"])}；研究对象：{_e(sample["population"])}；物种：{_e(sample["species"])}</p><h3>干预与对照</h3><p>干预：{_e(methods["intervention"])}<br>对照：{_e(methods["comparator"])}</p><h3>周期</h3><p>{_e(methods["duration"])}</p><h2 id="results">核心研究结果</h2>{_ul(report["core_results"])}<h2 id="limitations">研究局限</h2>{_ul(report["limitations"])}<h2 id="implications">对研发的启示</h2>{_ul(report["rd_implications"])}<h2 id="evidence">证据 / 原文支持</h2>{evidence_html}<div class="quality-box"><strong>Quality Gate：{_e(paper["quality_gate"]["decision"]) } · {_e(paper["quality_gate"]["quality_score"])}</strong><br>{quality_notice}</div><div class="source-actions">{links}</div></article><aside class="detail-sidebar"><h2>页面目录</h2><a href="#background">研究背景</a><a href="#objective">研究目的</a><a href="#design">实验设计</a><a href="#results">核心结果</a><a href="#limitations">研究局限</a><a href="#implications">研发启示</a><a href="#evidence">原文证据</a><hr>{sidebar_links}<a href="../index.html">← 返回首页</a></aside></div></main>'''
     return _page(
         paper["ai_title"],
         body,

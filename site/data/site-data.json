@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-23T19:49:52.068485Z",
+  "generated_at": "2026-12-24T02:12:14.740084Z",
   "publication_status": "published",
-  "data_mode": "cumulative_database",
-  "batch_id": "ee50d89a-6d46-4a86-a976-20261224a001",
+  "data_mode": "cumulative_mixed_sources",
+  "batch_id": "cardiovascular-state-target-20261224",
   "latest_edition_date": "2026-12-24",
   "site": {
     "title": "科研文献速递",
@@ -23,11 +23,11 @@
     }
   },
   "summary": {
-    "retrieved": 19,
-    "included": 16,
+    "retrieved": 29,
+    "included": 26,
     "excluded": 2,
     "manual_review": 1,
-    "quality_pass": 16,
+    "quality_pass": 26,
     "quality_review": 0,
     "quality_reject": 0
   },
@@ -61,11 +61,11 @@
       "paper_ids": [
         11,
         10,
-        15,
         16,
         17,
         18,
-        19
+        19,
+        15
       ],
       "paper_count": 7
     },
@@ -112,9 +112,20 @@
       "name": "心血管",
       "short_name": "心血管",
       "description": "关注心脏与血管功能、血脂和血压管理，以及相关营养与生活方式干预研究。",
-      "status": "pending_configuration",
-      "paper_ids": [],
-      "paper_count": 0
+      "status": "manual_curation",
+      "paper_ids": [
+        27,
+        22,
+        21,
+        26,
+        24,
+        23,
+        20,
+        25,
+        28,
+        29
+      ],
+      "paper_count": 10
     },
     {
       "code": "weight_management",
@@ -452,6 +463,204 @@
       "source_database": "pubmed",
       "article_type": null,
       "collection_memberships": []
+    },
+    {
+      "paper_id": 27,
+      "paper_task_id": "cv-state-008",
+      "title": "基于“态靶理论”探讨慢性心衰的辨治思路",
+      "ai_title": "慢性心衰五态演变与调态打靶思路",
+      "authors": [
+        {
+          "name": "陈绍诚",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "廉坤",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "郭倩倩",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "曹灿",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "李琳",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "胡志希",
+          "orcid": null,
+          "affiliation": null
+        }
+      ],
+      "journal": "中国实验方剂学杂志",
+      "journal_metric": {
+        "canonical_name": "中国实验方剂学杂志",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-12-16",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-12-16",
+        "precision": "day",
+        "source_path": "verified publisher or index record",
+        "raw_issue_date": {
+          "citation": "2026，网络首发，页码 1-12"
+        },
+        "publication_model": "curated_record",
+        "citation_status": "verified",
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "publisher",
+      "article_type": "theoretical_review",
+      "identifiers": {
+        "doi": "10.13422/j.cnki.syfjx.20261118"
+      },
+      "verified_source_links": [
+        "https://www.syfjxzz.com/cn/article/doi/10.13422/j.cnki.syfjx.20261118",
+        "https://doi.org/10.13422/j.cnki.syfjx.20261118"
+      ],
+      "domain_codes": [
+        "cardiovascular_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "慢性心衰涉及心脏结构与功能改变，文章关注疾病全程动态演变和理化指标干预的理论衔接。",
+        "objective": "以态靶理论分析慢性心衰的态、靶内涵与演变，探讨相应治法方药。",
+        "methods": {
+          "design": "理论辨治框架研究。网络首发文章，按公开摘要整理，不是对照性临床研究。",
+          "intervention": null,
+          "comparator": null,
+          "duration": null
+        },
+        "sample": {
+          "size": null,
+          "population": "理论或辨治框架探讨；无本研究自身临床样本。",
+          "species": "不适用（理论研究）"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "文章将慢性心衰划分为五态并描述其病程定位。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "在辨证层面，将慢性心衰分为五态：心肺气虚态，属早期虚态；气虚血瘀态与气滞血瘀态，属中期瘀态之虚实两途；心肾阳虚态，属晚期虚水交织；毒邪内犯态，属危重期毒损心络。",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "五态相互关联并动态转化。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "五态相互关联、动态转化，体现了疾病状态、动态、态势之三重内涵。",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_3",
+            "claim": "治疗层面提出调态为基、打靶为辅。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "在治疗层面，强调调态与打靶同施，调态为基、打靶为辅，态方复机体之偏态、靶药精准靶向",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "五态模型及方药原则属于理论框架，尚需验证判别标准、可重复性和临床价值。",
+            "basis": "inferred"
+          },
+          {
+            "text": "网络首发摘要未提供对照试验和疗效估计。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "五态动态转化可作为纵向证候研究和病程分层的研究假设。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          },
+          {
+            "text": "可进一步把各态与可重复测量指标关联，但不应预设其临床有效性。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          }
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "慢性心衰五态演变与调态打靶思路",
+        "research_background": "慢性心衰涉及心脏结构与功能改变，文章关注疾病全程动态演变和理化指标干预的理论衔接。",
+        "research_objective": "以态靶理论分析慢性心衰的态、靶内涵与演变，探讨相应治法方药。",
+        "study_design": "理论辨治框架研究。网络首发文章，按公开摘要整理，不是对照性临床研究。",
+        "core_results": [
+          "将慢性心衰分为心肺气虚、气虚血瘀、气滞血瘀、心肾阳虚和毒邪内犯五态。",
+          "五态对应早期虚态、中期瘀态的虚实两途、晚期虚水交织及危重期毒损心络，并强调动态转化。",
+          "提出调态为基、打靶为辅，态方与靶药配合的辨治思路。"
+        ],
+        "limitations": [
+          "五态模型及方药原则属于理论框架，尚需验证判别标准、可重复性和临床价值。",
+          "网络首发摘要未提供对照试验和疗效估计。"
+        ],
+        "rd_implications": [
+          "五态动态转化可作为纵向证候研究和病程分层的研究假设。",
+          "可进一步把各态与可重复测量指标关联，但不应预设其临床有效性。"
+        ],
+        "source_links": [
+          "https://www.syfjxzz.com/cn/article/doi/10.13422/j.cnki.syfjx.20261118",
+          "https://doi.org/10.13422/j.cnki.syfjx.20261118"
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "cardiovascular-state-target-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "2026，网络首发，页码 1-12",
+      "collection_memberships": [],
+      "curated_content": true
     },
     {
       "paper_id": 9,
@@ -3022,781 +3231,95 @@
       "collection_memberships": []
     },
     {
-      "paper_id": 6,
-      "paper_task_id": "00467fb7-237b-49de-bc0b-e62493a7908b",
-      "title": "Heyndrickxia coagulans IDCC 1201 Alters Gut Microbiome and Metabolome in Patients with Functional Bowel Disorders.",
-      "ai_title": "凝结芽孢杆菌干预功能性肠病的多组学观察",
+      "paper_id": 22,
+      "paper_task_id": "cv-state-003",
+      "title": "基于“态靶辨治”探赜冠心病不稳定型心绞痛病机及益气活血方干预策略",
+      "ai_title": "不稳定型心绞痛的态靶病机与益气活血思路",
       "authors": [
         {
-          "name": "Hyeon Ji Jeon",
+          "name": "蔡欣怡",
           "orcid": null,
-          "affiliation": "School of Food Science and Biotechnology, Kyungpook National University, Daegu 41566, Republic of Korea."
+          "affiliation": null
         },
         {
-          "name": "Jin Seok Moon",
-          "orcid": "0000-0003-0375-7175",
-          "affiliation": "ILDONG Bioscience Co., Ltd., 17 Poseunggongdan-ro, Poseung-eup, Pyeongtaek-si 17957, Republic of Korea."
-        },
-        {
-          "name": "Hye Min Jeong",
+          "name": "魏小童",
           "orcid": null,
-          "affiliation": "School of Food Science and Biotechnology, Kyungpook National University, Daegu 41566, Republic of Korea."
+          "affiliation": null
         },
         {
-          "name": "Won Yeong Bang",
-          "orcid": "0000-0002-2788-1157",
-          "affiliation": "ILDONG Bioscience Co., Ltd., 17 Poseunggongdan-ro, Poseung-eup, Pyeongtaek-si 17957, Republic of Korea."
-        },
-        {
-          "name": "Hayoung Kim",
+          "name": "刘昭炎",
           "orcid": null,
-          "affiliation": "ILDONG Bioscience Co., Ltd., 17 Poseunggongdan-ro, Poseung-eup, Pyeongtaek-si 17957, Republic of Korea."
+          "affiliation": null
         },
         {
-          "name": "Donggyu Kim",
+          "name": "顾宁",
           "orcid": null,
-          "affiliation": "Department of Microbiology, College of Medicine, Inha University, Incheon 22212, Republic of Korea."
-        },
-        {
-          "name": "Minhye Shin",
-          "orcid": null,
-          "affiliation": "Department of Microbiology, College of Medicine, Inha University, Incheon 22212, Republic of Korea."
-        },
-        {
-          "name": "Jungwoo Yang",
-          "orcid": "0000-0003-3836-729X",
-          "affiliation": "Department of Microbiology, College of Medicine, Dongguk University, 123 Dongdae-ro, Gyeongju 38066, Republic of Korea."
-        },
-        {
-          "name": "Jongbeom Shin",
-          "orcid": null,
-          "affiliation": "Division of Gastroenterology, Department of Internal Medicine, Inha University Hospital, Inha University School of Medicine, Incheon 22212, Republic of Korea."
-        },
-        {
-          "name": "Young Hoon Jung",
-          "orcid": "0000-0002-0781-3608",
-          "affiliation": "School of Food Science and Biotechnology, Kyungpook National University, Daegu 41566, Republic of Korea."
+          "affiliation": null
         }
       ],
-      "journal": "Nutrients",
+      "journal": "中国医药导报",
       "journal_metric": {
-        "canonical_name": "Nutrients",
-        "aliases": [
-          "Nutrients"
-        ],
-        "impact_factor": 5.8,
-        "metric_year": 2025,
-        "source_name": "MDPI",
-        "source_url": "https://www.mdpi.com/journal/nutrients/imprint"
-      },
-      "publication_date": "2026-07-29",
-      "publication_date_precision": "day",
-      "publication_date_metadata": {
-        "normalized_date": "2026-07-29",
-        "precision": "day",
-        "source_path": "Article/Journal/JournalIssue/PubDate",
-        "raw_issue_date": {
-          "year": 2026,
-          "month": "Jul",
-          "day": 29,
-          "medline_date": null
-        },
-        "publication_model": "Electronic",
-        "citation_status": "MEDLINE",
-        "article_dates": [
-          {
-            "date_type": "Electronic",
-            "year": "2026",
-            "month": "07",
-            "day": "29"
-          }
-        ],
-        "history_dates": [
-          {
-            "pub_status": "received",
-            "year": "2026",
-            "month": "5",
-            "day": "28",
-            "hour": null,
-            "minute": null
-          },
-          {
-            "pub_status": "revised",
-            "year": "2026",
-            "month": "7",
-            "day": "22",
-            "hour": null,
-            "minute": null
-          },
-          {
-            "pub_status": "accepted",
-            "year": "2026",
-            "month": "7",
-            "day": "24",
-            "hour": null,
-            "minute": null
-          },
-          {
-            "pub_status": "medline",
-            "year": "2026",
-            "month": "8",
-            "day": "13",
-            "hour": "5",
-            "minute": "36"
-          },
-          {
-            "pub_status": "pubmed",
-            "year": "2026",
-            "month": "8",
-            "day": "13",
-            "hour": "5",
-            "minute": "35"
-          },
-          {
-            "pub_status": "entrez",
-            "year": "2026",
-            "month": "8",
-            "day": "13",
-            "hour": "1",
-            "minute": "2"
-          },
-          {
-            "pub_status": "pmc-release",
-            "year": "2026",
-            "month": "7",
-            "day": "29",
-            "hour": null,
-            "minute": null
-          }
-        ],
-        "is_future_date": false,
-        "warnings": []
-      },
-      "identifiers": {
-        "pmid": "42588089",
-        "doi": "10.3390/nu18152466",
-        "pmcid": "PMC13467927"
-      },
-      "verified_source_links": [
-        "https://pubmed.ncbi.nlm.nih.gov/42588089/",
-        "https://doi.org/10.3390/nu18152466"
-      ],
-      "domain_codes": [
-        "gut_health"
-      ],
-      "analysis": {
-        "schema_version": "1.0",
-        "study_type": "randomized_controlled_trial",
-        "evidence_level": "human_interventional",
-        "background": "功能性肠病是会影响生活质量的慢性胃肠道疾病，益生菌可能通过调节肠道菌群和代谢物影响相关症状。",
-        "objective": "评价Heyndrickxia coagulans IDCC 1201对功能性肠病成人胃肠症状、生活质量、排便活动、粪便菌群和代谢组的影响。",
-        "methods": {
-          "design": "随机、双盲、安慰剂对照试验；通过IBS症状严重程度、生活质量、排便活动、16S rRNA基因测序和气相色谱-质谱代谢组学进行评价。",
-          "intervention": "Heyndrickxia coagulans IDCC 1201（COA 1201）。",
-          "comparator": "安慰剂。",
-          "duration": "8周。"
-        },
-        "sample": {
-          "size": null,
-          "population": "患有功能性肠病的成年人。",
-          "species": "人类。"
-        },
-        "key_findings": [
-          {
-            "finding_id": "finding_1",
-            "claim": "两组症状均较基线改善，但COA 1201组在腹胀、排便后不适和IBS生活质量身体形象维度表现出更大的改善。",
-            "evidence": [
-              {
-                "section_id": "abstract",
-                "quote": "Both groups showed improvement from baseline, but COA 1201 produced greater symptom relief, particularly in abdominal bloating, post-defecation discomfort, and the body image domain of IBS-QOL.",
-                "support_level": "direct"
-              }
-            ],
-            "certainty": "reported"
-          },
-          {
-            "finding_id": "finding_2",
-            "claim": "COA 1201组富集了与糖分解和短链脂肪酸产生相关的部分菌群，而安慰剂组的Clostridium leptum增加。",
-            "evidence": [
-              {
-                "section_id": "abstract",
-                "quote": "Fecal microbiome profiling revealed modest changes in global diversity, yet taxa linked to saccharolytic activity and short-chain fatty acid production-including Ruminococcus bromii, Agathobacter rectalis, and Bifidobacterium-were enriched in participants receiving COA 1201, whereas Clostridium leptum increased in those receiving a placebo.",
-                "support_level": "direct"
-              }
-            ],
-            "certainty": "reported"
-          },
-          {
-            "finding_id": "finding_3",
-            "claim": "两组呈现不同的非靶向代谢组特征，丙氨酸和脯氨酸表现出时间相关变化，色氨酸、乳酸和植物鞘氨醇与COA 1201处理相关。",
-            "evidence": [
-              {
-                "section_id": "abstract",
-                "quote": "Untargeted metabolomics demonstrated distinct metabolic signatures between groups, confirmed by supervised partial least squares discriminant analysis.",
-                "support_level": "direct"
-              },
-              {
-                "section_id": "abstract",
-                "quote": "Alanine and proline emerged as time-dependent metabolites, while tryptophan, lactic acid, and phytosphingosine were specifically associated with COA 1201 treatment.",
-                "support_level": "direct"
-              }
-            ],
-            "certainty": "reported"
-          }
-        ],
-        "limitations": [
-          {
-            "text": "摘要未报告随机分组样本量，无法从当前输入判断统计效能或失访情况。",
-            "basis": "inferred"
-          },
-          {
-            "text": "两组均较基线改善，且摘要将菌群整体多样性变化描述为有限。",
-            "basis": "reported"
-          },
-          {
-            "text": "代谢物结果为探索性筛选，当前输入不足以确认其与症状变化之间的因果关系。",
-            "basis": "inferred"
-          }
-        ],
-        "rd_implications": [
-          {
-            "text": "该菌株可作为功能性肠病方向的候选研发对象，后续项目可同时设置症状、排便、菌群和代谢物终点。",
-            "evidence_boundary": "仅反映该摘要报告的8周人体试验结果，尚不能推及其他菌株、剂量或人群。"
-          },
-          {
-            "text": "菌群和代谢组信号可用于提出作用路径假设，但应在独立试验中预先设定并验证。",
-            "evidence_boundary": "当前摘要报告的是组间关联及探索性代谢物，不足以建立介导机制。"
-          }
-        ],
-        "confidence": 0.94,
-        "warnings": [
-          "摘要未报告样本量。",
-          "分析仅基于PubMed摘要，未核对全文。"
-        ],
-        "needs_human_review": false
-      },
-      "report": {
-        "schema_version": "1.0",
-        "ai_title": "凝结芽孢杆菌干预功能性肠病的多组学观察",
-        "research_background": "功能性肠病常伴随腹胀、排便不适和生活质量下降。该研究关注一种凝结芽孢杆菌干预能否同步影响症状、肠道菌群和代谢物。",
-        "research_objective": "评价COA 1201对功能性肠病成人胃肠症状、生活质量、排便活动以及粪便菌群和代谢组的影响。",
-        "study_design": "随机、双盲、安慰剂对照人体试验。参与者接受COA 1201或安慰剂8周，并通过症状量表、生活质量、排便指标、16S rRNA基因测序和代谢组学进行评价；摘要未报告样本量。",
-        "core_results": [
-          "两组均较基线改善，但COA 1201组在腹胀、排便后不适和生活质量身体形象维度显示更大的症状改善。",
-          "COA 1201组富集了部分与糖分解和短链脂肪酸产生相关的菌群；摘要同时指出整体多样性变化有限。",
-          "非靶向代谢组显示组间特征差异，若干氨基酸及相关代谢物与时间或COA 1201处理相关。"
-        ],
-        "limitations": [
-          "摘要未报告样本量、失访和统计效能信息。",
-          "两组均有基线后改善，菌群整体多样性变化有限。",
-          "代谢物结果为探索性关联，不能据此确认症状改善机制。"
-        ],
-        "rd_implications": [
-          "可将该菌株视为功能性肠病候选研发对象，并考虑同步布局症状、排便、菌群和代谢组终点。",
-          "菌群与代谢物信号更适合用于提出后续验证假设，不宜直接作为已确定的作用机制。"
-        ],
-        "source_links": [
-          "https://pubmed.ncbi.nlm.nih.gov/42588089/",
-          "https://doi.org/10.3390/nu18152466"
-        ],
-        "confidence": 0.94,
-        "warnings": [
-          "当前内容仅依据PubMed摘要。"
-        ],
-        "needs_human_review": false
-      },
-      "quality_gate": {
-        "schema_version": "1.0",
-        "decision": "pass",
-        "quality_score": 0.97,
-        "issues": [],
-        "confidence": 0.97,
-        "warnings": [
-          "样本量未在摘要中报告，预览已明确标注。"
-        ],
-        "needs_human_review": false
-      },
-      "publication_batch_ids": [
-        "b031d6db-5d87-4506-96c6-5364ad63606a"
-      ],
-      "latest_edition_date": "2026-09-07",
-      "epub_date": "2026-07-29",
-      "epub_date_precision": "day",
-      "source_database": "pubmed",
-      "article_type": null,
-      "collection_memberships": []
-    },
-    {
-      "paper_id": 7,
-      "paper_task_id": "3b7f7f4b-9758-411b-ab7c-d3615c3c35a4",
-      "title": "Synbiotic Supplementation With Heyndrickxia coagulans TBC169 Improves Chronic Constipation in Middle-Aged and Elderly.",
-      "ai_title": "合生元改善中老年慢性便秘的随机对照证据",
-      "authors": [
-        {
-          "name": "Xiaoni Zhou",
-          "orcid": null,
-          "affiliation": "Department of Obstetrics & Gynecology, the Second People's Hospital of Jingdezhen, Jingdezhen, Jiangxi, China."
-        },
-        {
-          "name": "Canhui Guo",
-          "orcid": null,
-          "affiliation": "Department of Geriatrics, the Second Affiliated Hospital of Nanchang University, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
-        },
-        {
-          "name": "Gang Hu",
-          "orcid": null,
-          "affiliation": "School of Life Sciences, Nanchang University, Nanchang, Jiangxi, China."
-        },
-        {
-          "name": "Leiping Ding",
-          "orcid": null,
-          "affiliation": "Nanchang University Queen Mary School, Nanchang, Jiangxi, China."
-        },
-        {
-          "name": "Tingting Zou",
-          "orcid": null,
-          "affiliation": "Jiangxi Province Key Laboratory of Bioengineering Drugs, School of Pharmacy, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
-        },
-        {
-          "name": "Mei Wang",
-          "orcid": null,
-          "affiliation": "Jiangxi Province Key Laboratory of Bioengineering Drugs, School of Pharmacy, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
-        },
-        {
-          "name": "Wenjie Xiong",
-          "orcid": null,
-          "affiliation": "National Engineering Research Center for Bioengineering Drugs and the Technologies, Jiangxi Province Key Laboratory of Bioengineering Drugs, Institute of Translational Medicine, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
-        },
-        {
-          "name": "Wen Deng",
-          "orcid": null,
-          "affiliation": "Clinical Laboratory, Key Laboratory of Jingdezhen for Cellular and Molecular Medicine, the Second People's Hospital of Jingdezhen, Jingdezhen, Jiangxi, China."
-        },
-        {
-          "name": "Jing Wei",
-          "orcid": null,
-          "affiliation": "National Engineering Research Center for Bioengineering Drugs and the Technologies, Jiangxi Province Key Laboratory of Bioengineering Drugs, Institute of Translational Medicine, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
-        },
-        {
-          "name": "Jiangqing Yu",
-          "orcid": null,
-          "affiliation": "Department of Respiratory Medicine, the Second People's Hospital of Jingdezhen, Jingdezhen, Jiangxi, China."
-        },
-        {
-          "name": "Chunbo Zhang",
-          "orcid": "0000-0001-9618-9415",
-          "affiliation": "Jiangxi Province Key Laboratory of Bioengineering Drugs, School of Pharmacy, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
-        },
-        {
-          "name": "Huaijun Tu",
-          "orcid": null,
-          "affiliation": "Department of Geriatrics, the Second Affiliated Hospital of Nanchang University, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
-        },
-        {
-          "name": "Tingtao Chen",
-          "orcid": "0000-0002-0506-8536",
-          "affiliation": "Department of Obstetrics & Gynecology, the Second People's Hospital of Jingdezhen, Jingdezhen, Jiangxi, China."
-        }
-      ],
-      "journal": "Biotechnology journal",
-      "journal_metric": {
-        "canonical_name": "Biotechnology Journal",
-        "aliases": [
-          "Biotechnology journal"
-        ],
-        "impact_factor": 3.7,
-        "metric_year": null,
-        "source_name": "Wiley Online Library",
-        "source_url": "https://analyticalsciencejournals.onlinelibrary.wiley.com/journal/18607314"
-      },
-      "publication_date": "2026-06-01",
-      "publication_date_precision": "month",
-      "publication_date_metadata": {
-        "normalized_date": "2026-06-01",
-        "precision": "month",
-        "source_path": "Article/Journal/JournalIssue/PubDate",
-        "raw_issue_date": {
-          "year": 2026,
-          "month": "Jun",
-          "day": null,
-          "medline_date": null
-        },
-        "publication_model": "Print",
-        "citation_status": "MEDLINE",
-        "article_dates": [],
-        "history_dates": [
-          {
-            "pub_status": "revised",
-            "year": "2026",
-            "month": "4",
-            "day": "30",
-            "hour": null,
-            "minute": null
-          },
-          {
-            "pub_status": "received",
-            "year": "2026",
-            "month": "2",
-            "day": "2",
-            "hour": null,
-            "minute": null
-          },
-          {
-            "pub_status": "accepted",
-            "year": "2026",
-            "month": "5",
-            "day": "15",
-            "hour": null,
-            "minute": null
-          },
-          {
-            "pub_status": "medline",
-            "year": "2026",
-            "month": "6",
-            "day": "4",
-            "hour": "12",
-            "minute": "43"
-          },
-          {
-            "pub_status": "pubmed",
-            "year": "2026",
-            "month": "6",
-            "day": "2",
-            "hour": "6",
-            "minute": "36"
-          },
-          {
-            "pub_status": "entrez",
-            "year": "2026",
-            "month": "6",
-            "day": "2",
-            "hour": "3",
-            "minute": "33"
-          },
-          {
-            "pub_status": "pmc-release",
-            "year": "2026",
-            "month": "7",
-            "day": "20",
-            "hour": null,
-            "minute": null
-          }
-        ],
-        "is_future_date": false,
-        "warnings": []
-      },
-      "identifiers": {
-        "pmid": "42226670",
-        "doi": "10.1002/biot.70250",
-        "pmcid": "PMC13383594"
-      },
-      "verified_source_links": [
-        "https://pubmed.ncbi.nlm.nih.gov/42226670/",
-        "https://doi.org/10.1002/biot.70250"
-      ],
-      "domain_codes": [
-        "gut_health"
-      ],
-      "analysis": {
-        "schema_version": "1.0",
-        "study_type": "randomized_controlled_trial",
-        "evidence_level": "human_interventional",
-        "background": "慢性便秘在中老年人群中常见，并可能影响生活质量；该人群需要兼顾耐受性的干预选择。",
-        "objective": "评价含Heyndrickxia coagulans TBC169和膳食纤维的合生元作为辅助干预，对中老年慢性便秘结局、肠道菌群和耐受性的影响。",
-        "methods": {
-          "design": "随机、双盲、对照临床试验；评估排便次数、Bristol粪便性状、Wexner评分、便秘生活质量和干预后肠道菌群。",
-          "intervention": "含Heyndrickxia coagulans TBC169及膳食纤维的合生元。",
-          "comparator": "单独膳食纤维。",
-          "duration": null
-        },
-        "sample": {
-          "size": 140,
-          "population": "年龄不低于45岁的慢性便秘参与者。",
-          "species": "人类。"
-        },
-        "key_findings": [
-          {
-            "finding_id": "finding_1",
-            "claim": "与单独膳食纤维相比，合生元改善了每周排便次数、Bristol粪便评分、Wexner评分及便秘相关生活质量。",
-            "evidence": [
-              {
-                "section_id": "abstract",
-                "quote": "Compared with dietary fiber alone, the TBC169-based synbiotic significantly improved constipation outcomes, including increased weekly bowel movements (WBMs), higher Bristol stool scale (BSS) scores, and reduced Wexner and Patient Assessment of Constipation Quality of Life (PAC-QOL) scores.",
-                "support_level": "direct"
-              }
-            ],
-            "certainty": "reported"
-          },
-          {
-            "finding_id": "finding_2",
-            "claim": "干预后合生元组的菌群多样性指标更高、群落组成不同，并观察到若干菌属的相对丰度差异。",
-            "evidence": [
-              {
-                "section_id": "abstract",
-                "quote": "Post-intervention gut microbiota profiling showed higher Shannon and Faith_PD diversity indices and distinct community composition in the synbiotic group compared with the dietary-fiber control group, along with higher relative abundance of Blautia, Akkermansia, Faecalibacterium, and Bacillus and lower relative abundance of Collinsella.",
-                "support_level": "direct"
-              }
-            ],
-            "certainty": "reported"
-          },
-          {
-            "finding_id": "finding_3",
-            "claim": "由于缺少基线粪便样本，菌群差异只能作为探索性组间关联解释。",
-            "evidence": [
-              {
-                "section_id": "abstract",
-                "quote": "Because baseline faecal samples were not collected, these microbiota findings should be interpreted as exploratory between-group associations.",
-                "support_level": "direct"
-              }
-            ],
-            "certainty": "reported"
-          },
-          {
-            "finding_id": "finding_4",
-            "claim": "该合生元总体耐受良好，报告的不良事件为轻度和短暂事件。",
-            "evidence": [
-              {
-                "section_id": "abstract",
-                "quote": "The intervention was well-tolerated, with only mild, transient adverse events.",
-                "support_level": "direct"
-              }
-            ],
-            "certainty": "reported"
-          }
-        ],
-        "limitations": [
-          {
-            "text": "未采集基线粪便样本，菌群结果只能解释为探索性组间关联。",
-            "basis": "reported"
-          },
-          {
-            "text": "产品同时含益生菌和纤维，观察结果不能归因于TBC169单一成分。",
-            "basis": "reported"
-          },
-          {
-            "text": "摘要未报告干预周期。",
-            "basis": "inferred"
-          }
-        ],
-        "rd_implications": [
-          {
-            "text": "合生元组合可作为中老年慢性便秘方向的候选方案，临床终点可优先覆盖排便频率、粪便性状、症状和生活质量。",
-            "evidence_boundary": "现有结果针对组合产品，不能拆分为单菌株TBC169的独立效果。"
-          },
-          {
-            "text": "后续菌群研究应设置基线采样并预先定义关键菌群终点，以支持纵向变化判断。",
-            "evidence_boundary": "当前菌群结果缺少基线，只能作为探索性组间信号。"
-          }
-        ],
-        "confidence": 0.96,
-        "warnings": [
-          "干预周期未在摘要中报告。",
-          "菌群分析缺少基线粪便样本。"
-        ],
-        "needs_human_review": false
-      },
-      "report": {
-        "schema_version": "1.0",
-        "ai_title": "合生元改善中老年慢性便秘的随机对照证据",
-        "research_background": "慢性便秘会影响中老年人群的生活质量。该研究考察益生菌与膳食纤维组成的合生元能否在单独膳食纤维基础上改善便秘结局。",
-        "research_objective": "评价含TBC169和膳食纤维的合生元对慢性便秘临床指标、肠道菌群及耐受性的影响。",
-        "study_design": "随机、双盲、对照人体试验，共纳入140名年龄不低于45岁的慢性便秘参与者；合生元组与单独膳食纤维组比较。摘要未报告干预周期。",
-        "core_results": [
-          "与单独膳食纤维相比，合生元组的每周排便次数、Bristol粪便性状、Wexner评分和便秘相关生活质量均得到改善。",
-          "干预后合生元组表现出更高的部分菌群多样性指标和不同的群落组成，但由于缺少基线粪便样本，这些结果属于探索性组间关联。",
-          "干预总体耐受良好，摘要报告的不良事件为轻度和短暂事件。"
-        ],
-        "limitations": [
-          "缺少基线粪便样本，不能判断个体菌群的纵向变化。",
-          "合生元同时包含益生菌和纤维，不能将效果单独归因于TBC169。",
-          "摘要未报告干预周期。"
-        ],
-        "rd_implications": [
-          "该组合为中老年便秘方向提供了候选产品信号，可在后续研究中继续关注排便频率、粪便性状、症状和生活质量。",
-          "若希望建立菌群与临床改善的联系，后续试验应增加基线采样并预先设定菌群终点。"
-        ],
-        "source_links": [
-          "https://pubmed.ncbi.nlm.nih.gov/42226670/",
-          "https://doi.org/10.1002/biot.70250"
-        ],
-        "confidence": 0.96,
-        "warnings": [
-          "组合产品结果不能解释为单一菌株效果。"
-        ],
-        "needs_human_review": false
-      },
-      "quality_gate": {
-        "schema_version": "1.0",
-        "decision": "pass",
-        "quality_score": 0.98,
-        "issues": [],
-        "confidence": 0.98,
-        "warnings": [
-          "预览已保留缺少基线菌群样本和组合归因限制。"
-        ],
-        "needs_human_review": false
-      },
-      "publication_batch_ids": [
-        "b031d6db-5d87-4506-96c6-5364ad63606a"
-      ],
-      "latest_edition_date": "2026-09-07",
-      "epub_date": null,
-      "epub_date_precision": "unknown",
-      "source_database": "pubmed",
-      "article_type": null,
-      "collection_memberships": []
-    },
-    {
-      "paper_id": 15,
-      "paper_task_id": "e7dd84e2-e191-4029-aabd-cf5f0e7713f0",
-      "title": "Effects of exercise and physical activity on circulating inflammaging- and immunosenescence-related biomarkers in older adults and adults with chronic diseases: an umbrella review.",
-      "ai_title": "运动对炎症衰老标志物的证据仍不确定",
-      "authors": [
-        {
-          "name": "Guangwei Chai",
-          "orcid": null,
-          "affiliation": "Department of Sports Human Science, Hebei Sport University, Shijiazhuang, China."
-        },
-        {
-          "name": "Jinhong Xue",
-          "orcid": null,
-          "affiliation": "Department of Wushu, Hebei Sport University, Shijiazhuang, China."
-        },
-        {
-          "name": "Bin Xie",
-          "orcid": null,
-          "affiliation": "Department of Physical Education, Hebei Chemical & Pharmaceutical College, Shijiazhuang, Hebei, China."
-        }
-      ],
-      "journal": "Frontiers in immunology",
-      "journal_metric": {
-        "canonical_name": "Frontiers in immunology",
+        "canonical_name": "中国医药导报",
         "impact_factor": null,
         "metric_year": null,
         "source_name": null,
         "source_url": null
       },
-      "publication_date": "2026-01-01",
-      "publication_date_precision": "year",
+      "publication_date": "2026-09",
+      "publication_date_precision": "month",
       "publication_date_metadata": {
-        "normalized_date": "2026-01-01",
-        "precision": "year",
-        "source_path": "Article/Journal/JournalIssue/PubDate",
+        "normalized_date": "2026-09",
+        "precision": "month",
+        "source_path": "verified publisher or index record",
         "raw_issue_date": {
-          "year": 2026,
-          "month": null,
-          "day": null,
-          "medline_date": null
+          "citation": "2026, 23(26): 141-146"
         },
-        "publication_model": "Electronic-eCollection",
-        "citation_status": "MEDLINE",
-        "article_dates": [
-          {
-            "date_type": "Electronic",
-            "year": "2026",
-            "month": "09",
-            "day": "29"
-          }
-        ],
-        "history_dates": [
-          {
-            "pub_status": "received",
-            "year": "2026",
-            "month": "7",
-            "day": "8",
-            "hour": null,
-            "minute": null
-          },
-          {
-            "pub_status": "revised",
-            "year": "2026",
-            "month": "8",
-            "day": "22",
-            "hour": null,
-            "minute": null
-          },
-          {
-            "pub_status": "accepted",
-            "year": "2026",
-            "month": "8",
-            "day": "30",
-            "hour": null,
-            "minute": null
-          },
-          {
-            "pub_status": "medline",
-            "year": "2026",
-            "month": "10",
-            "day": "14",
-            "hour": "18",
-            "minute": "15"
-          },
-          {
-            "pub_status": "pubmed",
-            "year": "2026",
-            "month": "10",
-            "day": "14",
-            "hour": "18",
-            "minute": "14"
-          },
-          {
-            "pub_status": "entrez",
-            "year": "2026",
-            "month": "10",
-            "day": "14",
-            "hour": "11",
-            "minute": "31"
-          },
-          {
-            "pub_status": "pmc-release",
-            "year": "2026",
-            "month": "9",
-            "day": "29",
-            "hour": null,
-            "minute": null
-          }
-        ],
+        "publication_model": "curated_record",
+        "citation_status": "verified",
+        "article_dates": [],
+        "history_dates": [],
         "is_future_date": false,
         "warnings": []
       },
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "publisher",
+      "article_type": "theoretical_review",
       "identifiers": {
-        "pmid": "42871766",
-        "doi": "10.3389/fimmu.2026.1931607",
-        "pmcid": "PMC13659453"
+        "doi": "10.20047/j.issn1673-7210.25121070"
       },
       "verified_source_links": [
-        "https://pubmed.ncbi.nlm.nih.gov/42871766/",
-        "https://doi.org/10.3389/fimmu.2026.1931607"
+        "https://www.zgyydb.ac.cn/zgyydb/article/html/202626024",
+        "https://doi.org/10.20047/j.issn1673-7210.25121070"
       ],
       "domain_codes": [
-        "immune_health",
-        "healthy_aging"
+        "cardiovascular_health"
       ],
       "analysis": {
         "schema_version": "1.0",
-        "study_type": "systematic_review",
-        "evidence_level": "mixed",
-        "background": "慢性低度炎症和免疫衰老伴随衰老及慢病，但运动对相关循环标志物的综述证据分散。",
-        "objective": "整合老年人和慢病成人中运动或身体活动对炎症衰老、免疫衰老相关循环标志物影响的综述层证据。",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "不稳定型心绞痛被置于胸痹心痛等中医范畴，文章尝试将宏观病态势与现代微观病理环节对应。",
+        "objective": "分析不稳定型心绞痛的病态势、证型态和症状态，并讨论益气活血方宁心痛颗粒的调态打靶机制。",
         "methods": {
-          "design": "umbrella review；检索6个数据库至2026年3月1日，使用AMSTAR-2评价方法质量、CCA评价研究重叠、GRADE评价确定性，并进行结构化叙述综合。",
-          "intervention": "运动或身体活动。",
-          "comparator": "各纳入综述中的对照条件。",
+          "design": "理论探研并附验案的文章。本页仅依据摘要整理论点，不将文内验案或所引实验研究视为本研究的对照性疗效证据。",
+          "intervention": null,
+          "comparator": null,
           "duration": null
         },
         "sample": {
           "size": null,
-          "population": "21篇综述，其中14篇完全符合PICOS并进入主要综合，7篇仅用于证据图谱；涉及老年人和慢病成人。",
-          "species": "人类。"
+          "population": "理论或辨治框架探讨；无本研究自身临床样本。",
+          "species": "不适用（理论研究）"
         },
         "key_findings": [
           {
             "finding_id": "finding_1",
-            "claim": "纳入21篇综述，其中14篇进入主要综合，7篇仅用于证据图谱。",
+            "claim": "文章将宏观三种状态与炎症、脂代谢、内皮和血小板相关微观靶点关联。",
             "evidence": [
               {
                 "section_id": "abstract",
-                "quote": "Twenty-one reviews were included: 14 core-eligible (full Population, Intervention, Comparator, Outcomes, and Study design [PICOS] match, contributing to the primary synthesis and conclusions) and seven evidence-map-only (partial PICOS match, used only for mapping and background).",
+                "quote": "系统剖析冠心病UAP“阳微阴弦”之病态势、“气虚血瘀”之证型态、“胸闷胸痛”之症状态，其与炎症反应、脂质代谢紊乱、内皮损伤、血小板活化等微观靶点相关",
                 "support_level": "direct"
               }
             ],
@@ -3804,35 +3327,11 @@
           },
           {
             "finding_id": "finding_2",
-            "claim": "运动与TNF-α和CRP的小幅降低相关，而IL-6结果不一致。",
+            "claim": "文章以宁心痛颗粒为例讨论益气活血与调态打靶。",
             "evidence": [
               {
                 "section_id": "abstract",
-                "quote": "Among core-eligible reviews reporting standardised mean differences, exercise was associated with small reductions in tumour necrosis factor-alpha (TNF-alpha; point estimates - 1.42 to - 0.05, two of five confidence intervals excluding the null) and C-reactive protein (CRP; - 0.65 to - 0.47, two of three excluding the null), whereas interleukin-6 (IL-6) estimates were inconsistent (- 0.81 to + 0.09, two of five excluding the null).",
-                "support_level": "direct"
-              }
-            ],
-            "certainty": "reported"
-          },
-          {
-            "finding_id": "finding_3",
-            "claim": "21篇综述中11篇AMSTAR-2为极低、9篇为低、1篇为中等，所有标志物构念的GRADE确定性均很低。",
-            "evidence": [
-              {
-                "section_id": "abstract",
-                "quote": "AMSTAR-2 confidence was critically low in 11 reviews, low in nine, and moderate in one; GRADE certainty was very low for every biomarker construct.",
-                "support_level": "direct"
-              }
-            ],
-            "certainty": "reported"
-          },
-          {
-            "finding_id": "finding_4",
-            "claim": "免疫衰老和细胞衰老标志物的运动效应仍是证据缺口，现有标志物证据不足以支持为降低炎症标志物而特异性开具运动处方。",
-            "evidence": [
-              {
-                "section_id": "abstract",
-                "quote": "Effects on immunosenescence and cellular-senescence markers remain an evidence gap. This biomarker evidence alone is insufficient to justify prescribing exercise specifically to lower inflammatory biomarkers and does not alter broader physical-activity recommendations based on clinical and functional outcomes.",
+                "quote": "进而探讨益气活血方——宁心痛颗粒（医院院内制剂）通过“宏观调态”与“微观打靶”干预冠心病UAP的作用机制",
                 "support_level": "direct"
               }
             ],
@@ -3841,85 +3340,71 @@
         ],
         "limitations": [
           {
-            "text": "所有标志物构念的GRADE确定性均很低。",
-            "basis": "reported"
+            "text": "理论对应关系不能替代方剂本身的临床对照评价。",
+            "basis": "inferred"
           },
           {
-            "text": "纳入综述方法学质量主要为低或极低，且部分疾病集群存在很高研究重叠。",
-            "basis": "reported"
-          },
-          {
-            "text": "本研究未进行新的meta分析或meta回归。",
-            "basis": "reported"
+            "text": "摘要未报告对照组、样本量和统计终点；验案不能用于估计总体疗效。",
+            "basis": "inferred"
           }
         ],
         "rd_implications": [
           {
-            "text": "未来免疫健康研究应优先补足免疫衰老和细胞衰老标志物，并预设TNF-α、CRP和IL-6的证据等级。",
-            "evidence_boundary": "现有综述层证据确定性很低，不能据此建立产品或运动功效声称。"
+            "text": "可据此提出炎症、脂代谢、内皮与血小板相关指标的研究假设。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
           },
           {
-            "text": "研发评价不应只依赖循环炎症标志物，还需结合临床和功能结局。",
-            "evidence_boundary": "摘要明确指出标志物证据不足以支持特异性处方。"
+            "text": "方剂和微观靶点的联系需通过成分、机制及临床研究分层验证。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
           }
         ],
-        "confidence": 0.97,
-        "warnings": [
-          "所有标志物构念证据确定性均很低。"
-        ],
+        "confidence": 0.94,
+        "warnings": [],
         "needs_human_review": false
       },
       "report": {
         "schema_version": "1.0",
-        "ai_title": "运动对炎症衰老标志物的证据仍不确定",
-        "research_background": "慢性低度炎症和免疫衰老常见于衰老和慢病，但运动对相关循环标志物的综述结论并不一致。",
-        "research_objective": "整合老年人和慢病成人中运动对炎症衰老及免疫衰老相关标志物的综述层证据。",
-        "study_design": "umbrella review，纳入二十一篇综述，其中十四篇进入主要综合；使用AMSTAR-2、CCA和GRADE评价方法质量、重叠和确定性，未进行新的meta分析。",
+        "ai_title": "不稳定型心绞痛的态靶病机与益气活血思路",
+        "research_background": "不稳定型心绞痛被置于胸痹心痛等中医范畴，文章尝试将宏观病态势与现代微观病理环节对应。",
+        "research_objective": "分析不稳定型心绞痛的病态势、证型态和症状态，并讨论益气活血方宁心痛颗粒的调态打靶机制。",
+        "study_design": "理论探研并附验案的文章。本页仅依据摘要整理论点，不将文内验案或所引实验研究视为本研究的对照性疗效证据。",
         "core_results": [
-          "运动与TNF-α和CRP的小幅降低相关，但IL-6结果不一致。",
-          "纳入综述的方法学可信度几乎全部为低或极低，仅一篇为中等。",
-          "所有标志物构念的GRADE确定性均很低。",
-          "免疫衰老和细胞衰老标志物仍存在明显证据缺口。"
+          "文章从阳微阴弦、气虚血瘀及胸闷胸痛三个层面组织不稳定型心绞痛的态靶分析。",
+          "将炎症反应、脂质代谢紊乱、内皮损伤和血小板活化列为相关微观靶点。",
+          "围绕宁心痛颗粒讨论益气活血调态与多靶干预的理论机制。"
         ],
         "limitations": [
-          "所有标志物构念的证据确定性均很低。",
-          "纳入综述方法学质量普遍不足，部分领域存在高研究重叠。",
-          "研究未进行新的定量合并或meta回归。"
+          "理论对应关系不能替代方剂本身的临床对照评价。",
+          "摘要未报告对照组、样本量和统计终点；验案不能用于估计总体疗效。"
         ],
         "rd_implications": [
-          "免疫健康研究应补充免疫衰老和细胞衰老标志物，并同时保留功能或临床结局。",
-          "现有证据不支持仅为降低循环炎症标志物而提出特异性运动或产品声称。"
+          "可据此提出炎症、脂代谢、内皮与血小板相关指标的研究假设。",
+          "方剂和微观靶点的联系需通过成分、机制及临床研究分层验证。"
         ],
         "source_links": [
-          "https://pubmed.ncbi.nlm.nih.gov/42871766/",
-          "https://doi.org/10.3389/fimmu.2026.1931607"
+          "https://www.zgyydb.ac.cn/zgyydb/article/html/202626024",
+          "https://doi.org/10.20047/j.issn1673-7210.25121070"
         ],
-        "confidence": 0.97,
-        "warnings": [
-          "综述层证据确定性很低，不能据此提出特异性功效或处方。"
-        ],
+        "confidence": 0.94,
+        "warnings": [],
         "needs_human_review": false
       },
       "quality_gate": {
         "schema_version": "1.0",
         "decision": "pass",
-        "quality_score": 0.99,
+        "quality_score": 0.96,
         "issues": [],
-        "confidence": 0.99,
-        "warnings": [
-          "报告突出低确定性和不支持特异性处方的结论。"
-        ],
+        "confidence": 0.96,
+        "warnings": [],
         "needs_human_review": false
       },
       "publication_batch_ids": [
-        "b9d2568e-3d17-4f65-b006-8b691907f453"
+        "cardiovascular-state-target-20261224"
       ],
-      "latest_edition_date": "2026-11-12",
-      "epub_date": "2026-09-29",
-      "epub_date_precision": "day",
-      "source_database": "pubmed",
-      "article_type": null,
-      "collection_memberships": []
+      "latest_edition_date": "2026-12-24",
+      "citation": "2026, 23(26): 141-146",
+      "collection_memberships": [],
+      "curated_content": true
     },
     {
       "paper_id": 16,
@@ -4240,6 +3725,984 @@
         "ee50d89a-6d46-4a86-a976-20261224a001"
       ],
       "latest_edition_date": "2026-12-24",
+      "collection_memberships": []
+    },
+    {
+      "paper_id": 6,
+      "paper_task_id": "00467fb7-237b-49de-bc0b-e62493a7908b",
+      "title": "Heyndrickxia coagulans IDCC 1201 Alters Gut Microbiome and Metabolome in Patients with Functional Bowel Disorders.",
+      "ai_title": "凝结芽孢杆菌干预功能性肠病的多组学观察",
+      "authors": [
+        {
+          "name": "Hyeon Ji Jeon",
+          "orcid": null,
+          "affiliation": "School of Food Science and Biotechnology, Kyungpook National University, Daegu 41566, Republic of Korea."
+        },
+        {
+          "name": "Jin Seok Moon",
+          "orcid": "0000-0003-0375-7175",
+          "affiliation": "ILDONG Bioscience Co., Ltd., 17 Poseunggongdan-ro, Poseung-eup, Pyeongtaek-si 17957, Republic of Korea."
+        },
+        {
+          "name": "Hye Min Jeong",
+          "orcid": null,
+          "affiliation": "School of Food Science and Biotechnology, Kyungpook National University, Daegu 41566, Republic of Korea."
+        },
+        {
+          "name": "Won Yeong Bang",
+          "orcid": "0000-0002-2788-1157",
+          "affiliation": "ILDONG Bioscience Co., Ltd., 17 Poseunggongdan-ro, Poseung-eup, Pyeongtaek-si 17957, Republic of Korea."
+        },
+        {
+          "name": "Hayoung Kim",
+          "orcid": null,
+          "affiliation": "ILDONG Bioscience Co., Ltd., 17 Poseunggongdan-ro, Poseung-eup, Pyeongtaek-si 17957, Republic of Korea."
+        },
+        {
+          "name": "Donggyu Kim",
+          "orcid": null,
+          "affiliation": "Department of Microbiology, College of Medicine, Inha University, Incheon 22212, Republic of Korea."
+        },
+        {
+          "name": "Minhye Shin",
+          "orcid": null,
+          "affiliation": "Department of Microbiology, College of Medicine, Inha University, Incheon 22212, Republic of Korea."
+        },
+        {
+          "name": "Jungwoo Yang",
+          "orcid": "0000-0003-3836-729X",
+          "affiliation": "Department of Microbiology, College of Medicine, Dongguk University, 123 Dongdae-ro, Gyeongju 38066, Republic of Korea."
+        },
+        {
+          "name": "Jongbeom Shin",
+          "orcid": null,
+          "affiliation": "Division of Gastroenterology, Department of Internal Medicine, Inha University Hospital, Inha University School of Medicine, Incheon 22212, Republic of Korea."
+        },
+        {
+          "name": "Young Hoon Jung",
+          "orcid": "0000-0002-0781-3608",
+          "affiliation": "School of Food Science and Biotechnology, Kyungpook National University, Daegu 41566, Republic of Korea."
+        }
+      ],
+      "journal": "Nutrients",
+      "journal_metric": {
+        "canonical_name": "Nutrients",
+        "aliases": [
+          "Nutrients"
+        ],
+        "impact_factor": 5.8,
+        "metric_year": 2025,
+        "source_name": "MDPI",
+        "source_url": "https://www.mdpi.com/journal/nutrients/imprint"
+      },
+      "publication_date": "2026-07-29",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-07-29",
+        "precision": "day",
+        "source_path": "Article/Journal/JournalIssue/PubDate",
+        "raw_issue_date": {
+          "year": 2026,
+          "month": "Jul",
+          "day": 29,
+          "medline_date": null
+        },
+        "publication_model": "Electronic",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "07",
+            "day": "29"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2026",
+            "month": "5",
+            "day": "28",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "revised",
+            "year": "2026",
+            "month": "7",
+            "day": "22",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "7",
+            "day": "24",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "8",
+            "day": "13",
+            "hour": "5",
+            "minute": "36"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "8",
+            "day": "13",
+            "hour": "5",
+            "minute": "35"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "8",
+            "day": "13",
+            "hour": "1",
+            "minute": "2"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2026",
+            "month": "7",
+            "day": "29",
+            "hour": null,
+            "minute": null
+          }
+        ],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "identifiers": {
+        "pmid": "42588089",
+        "doi": "10.3390/nu18152466",
+        "pmcid": "PMC13467927"
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42588089/",
+        "https://doi.org/10.3390/nu18152466"
+      ],
+      "domain_codes": [
+        "gut_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "randomized_controlled_trial",
+        "evidence_level": "human_interventional",
+        "background": "功能性肠病是会影响生活质量的慢性胃肠道疾病，益生菌可能通过调节肠道菌群和代谢物影响相关症状。",
+        "objective": "评价Heyndrickxia coagulans IDCC 1201对功能性肠病成人胃肠症状、生活质量、排便活动、粪便菌群和代谢组的影响。",
+        "methods": {
+          "design": "随机、双盲、安慰剂对照试验；通过IBS症状严重程度、生活质量、排便活动、16S rRNA基因测序和气相色谱-质谱代谢组学进行评价。",
+          "intervention": "Heyndrickxia coagulans IDCC 1201（COA 1201）。",
+          "comparator": "安慰剂。",
+          "duration": "8周。"
+        },
+        "sample": {
+          "size": null,
+          "population": "患有功能性肠病的成年人。",
+          "species": "人类。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "两组症状均较基线改善，但COA 1201组在腹胀、排便后不适和IBS生活质量身体形象维度表现出更大的改善。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Both groups showed improvement from baseline, but COA 1201 produced greater symptom relief, particularly in abdominal bloating, post-defecation discomfort, and the body image domain of IBS-QOL.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "COA 1201组富集了与糖分解和短链脂肪酸产生相关的部分菌群，而安慰剂组的Clostridium leptum增加。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Fecal microbiome profiling revealed modest changes in global diversity, yet taxa linked to saccharolytic activity and short-chain fatty acid production-including Ruminococcus bromii, Agathobacter rectalis, and Bifidobacterium-were enriched in participants receiving COA 1201, whereas Clostridium leptum increased in those receiving a placebo.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_3",
+            "claim": "两组呈现不同的非靶向代谢组特征，丙氨酸和脯氨酸表现出时间相关变化，色氨酸、乳酸和植物鞘氨醇与COA 1201处理相关。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Untargeted metabolomics demonstrated distinct metabolic signatures between groups, confirmed by supervised partial least squares discriminant analysis.",
+                "support_level": "direct"
+              },
+              {
+                "section_id": "abstract",
+                "quote": "Alanine and proline emerged as time-dependent metabolites, while tryptophan, lactic acid, and phytosphingosine were specifically associated with COA 1201 treatment.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "摘要未报告随机分组样本量，无法从当前输入判断统计效能或失访情况。",
+            "basis": "inferred"
+          },
+          {
+            "text": "两组均较基线改善，且摘要将菌群整体多样性变化描述为有限。",
+            "basis": "reported"
+          },
+          {
+            "text": "代谢物结果为探索性筛选，当前输入不足以确认其与症状变化之间的因果关系。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "该菌株可作为功能性肠病方向的候选研发对象，后续项目可同时设置症状、排便、菌群和代谢物终点。",
+            "evidence_boundary": "仅反映该摘要报告的8周人体试验结果，尚不能推及其他菌株、剂量或人群。"
+          },
+          {
+            "text": "菌群和代谢组信号可用于提出作用路径假设，但应在独立试验中预先设定并验证。",
+            "evidence_boundary": "当前摘要报告的是组间关联及探索性代谢物，不足以建立介导机制。"
+          }
+        ],
+        "confidence": 0.94,
+        "warnings": [
+          "摘要未报告样本量。",
+          "分析仅基于PubMed摘要，未核对全文。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "凝结芽孢杆菌干预功能性肠病的多组学观察",
+        "research_background": "功能性肠病常伴随腹胀、排便不适和生活质量下降。该研究关注一种凝结芽孢杆菌干预能否同步影响症状、肠道菌群和代谢物。",
+        "research_objective": "评价COA 1201对功能性肠病成人胃肠症状、生活质量、排便活动以及粪便菌群和代谢组的影响。",
+        "study_design": "随机、双盲、安慰剂对照人体试验。参与者接受COA 1201或安慰剂8周，并通过症状量表、生活质量、排便指标、16S rRNA基因测序和代谢组学进行评价；摘要未报告样本量。",
+        "core_results": [
+          "两组均较基线改善，但COA 1201组在腹胀、排便后不适和生活质量身体形象维度显示更大的症状改善。",
+          "COA 1201组富集了部分与糖分解和短链脂肪酸产生相关的菌群；摘要同时指出整体多样性变化有限。",
+          "非靶向代谢组显示组间特征差异，若干氨基酸及相关代谢物与时间或COA 1201处理相关。"
+        ],
+        "limitations": [
+          "摘要未报告样本量、失访和统计效能信息。",
+          "两组均有基线后改善，菌群整体多样性变化有限。",
+          "代谢物结果为探索性关联，不能据此确认症状改善机制。"
+        ],
+        "rd_implications": [
+          "可将该菌株视为功能性肠病候选研发对象，并考虑同步布局症状、排便、菌群和代谢组终点。",
+          "菌群与代谢物信号更适合用于提出后续验证假设，不宜直接作为已确定的作用机制。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42588089/",
+          "https://doi.org/10.3390/nu18152466"
+        ],
+        "confidence": 0.94,
+        "warnings": [
+          "当前内容仅依据PubMed摘要。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.97,
+        "issues": [],
+        "confidence": 0.97,
+        "warnings": [
+          "样本量未在摘要中报告，预览已明确标注。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "b031d6db-5d87-4506-96c6-5364ad63606a"
+      ],
+      "latest_edition_date": "2026-09-07",
+      "epub_date": "2026-07-29",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
+    },
+    {
+      "paper_id": 21,
+      "paper_task_id": "cv-state-002",
+      "title": "基于“态靶辨治”论治冠心病心绞痛痰瘀互结证",
+      "ai_title": "痰瘀互结型冠心病心绞痛的态靶辨治策略",
+      "authors": [
+        {
+          "name": "唐绍杰",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "曹瑛",
+          "orcid": null,
+          "affiliation": null
+        }
+      ],
+      "journal": "实用中医内科杂志",
+      "journal_metric": {
+        "canonical_name": "实用中医内科杂志",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-07-09",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-07-09",
+        "precision": "day",
+        "source_path": "verified publisher or index record",
+        "raw_issue_date": {
+          "citation": "网络出版：2026-07-09"
+        },
+        "publication_model": "curated_record",
+        "citation_status": "verified",
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "publisher",
+      "article_type": "theoretical_review",
+      "identifiers": {},
+      "verified_source_links": [
+        "https://syzy.cbpt.cnki.net/portal/journal/portal/client/paper/2334c2a382b35e9ce3efb8b0caf4f1e2"
+      ],
+      "domain_codes": [
+        "cardiovascular_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "文章以冠心病心绞痛中期的核心病机为对象，讨论痰瘀互结证在态靶辨治框架下的认识。",
+        "objective": "从态、靶、因、果梳理痰瘀互结型冠心病心绞痛，并提出相应基础态方和靶药选择思路。",
+        "methods": {
+          "design": "理论探讨与方药思路整理。未报告病例系列、对照试验或实验研究设计。",
+          "intervention": null,
+          "comparator": null,
+          "duration": null
+        },
+        "sample": {
+          "size": null,
+          "population": "理论或辨治框架探讨；无本研究自身临床样本。",
+          "species": "不适用（理论研究）"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "文章将中期冠心病心绞痛概括为壅、瘀态，并聚焦痰瘀互结证。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "冠心病心绞痛中期以壅、瘀态为主，痰瘀互结型是较为常见证型之一",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "文章以瓜蒌薤白半夏汤合血府逐瘀汤为基础态方讨论调态打靶。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "以经典方瓜蒌薤白半夏合血府逐瘀汤为基础态方，结合现代药理学寻找特效靶药",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "文章摘要呈现的是理论与方药策略，未提供可评价的临床样本、对照或疗效统计。",
+            "basis": "inferred"
+          },
+          {
+            "text": "基础态方和靶药的实际获益与风险需另行研究。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "可围绕痰瘀互结证的客观表征及方药作用开展分层研究。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          },
+          {
+            "text": "当前内容适合作为研究假说与文献线索，不作为临床用药建议。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          }
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "痰瘀互结型冠心病心绞痛的态靶辨治策略",
+        "research_background": "文章以冠心病心绞痛中期的核心病机为对象，讨论痰瘀互结证在态靶辨治框架下的认识。",
+        "research_objective": "从态、靶、因、果梳理痰瘀互结型冠心病心绞痛，并提出相应基础态方和靶药选择思路。",
+        "study_design": "理论探讨与方药思路整理。未报告病例系列、对照试验或实验研究设计。",
+        "core_results": [
+          "将中期冠心病心绞痛概括为以壅、瘀态为主，并聚焦痰瘀互结证。",
+          "将治疗目标区分为病、症、标三个层次。",
+          "提出以瓜蒌薤白半夏汤合血府逐瘀汤为基础态方，并结合现代药理学讨论靶药。"
+        ],
+        "limitations": [
+          "文章摘要呈现的是理论与方药策略，未提供可评价的临床样本、对照或疗效统计。",
+          "基础态方和靶药的实际获益与风险需另行研究。"
+        ],
+        "rd_implications": [
+          "可围绕痰瘀互结证的客观表征及方药作用开展分层研究。",
+          "当前内容适合作为研究假说与文献线索，不作为临床用药建议。"
+        ],
+        "source_links": [
+          "https://syzy.cbpt.cnki.net/portal/journal/portal/client/paper/2334c2a382b35e9ce3efb8b0caf4f1e2"
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "cardiovascular-state-target-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "网络出版：2026-07-09",
+      "collection_memberships": [],
+      "curated_content": true
+    },
+    {
+      "paper_id": 26,
+      "paper_task_id": "cv-state-007",
+      "title": "基于“虚气留滞”理论探讨“态靶结合”辨治慢性心力衰竭",
+      "ai_title": "虚气留滞视角下的慢性心衰态靶辨治",
+      "authors": [
+        {
+          "name": "李沛铫",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "胡志希",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "廖晓倩",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "欧阳吉",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "徐月杭",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "赵震宇",
+          "orcid": null,
+          "affiliation": null
+        }
+      ],
+      "journal": "中医学报",
+      "journal_metric": {
+        "canonical_name": "中医学报",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-06-10",
+      "publication_date_precision": "day",
+      "publication_date_metadata": {
+        "normalized_date": "2026-06-10",
+        "precision": "day",
+        "source_path": "verified publisher or index record",
+        "raw_issue_date": {
+          "citation": "2026, 41(6): 1175-1179"
+        },
+        "publication_model": "curated_record",
+        "citation_status": "verified",
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "publisher",
+      "article_type": "theoretical_review",
+      "identifiers": {
+        "doi": "10.16368/j.issn.1674-8999.2026.06.175"
+      },
+      "verified_source_links": [
+        "https://castjournals.cast.org.cn/joweb/zyxb/EN/1326949604597280974",
+        "https://doi.org/10.16368/j.issn.1674-8999.2026.06.175"
+      ],
+      "domain_codes": [
+        "cardiovascular_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "文章以慢性心力衰竭为对象，从元气亏虚、气血失和及气血津液运化失常认识虚气留滞的病理过程。",
+        "objective": "结合虚气留滞与态靶结合理论讨论慢性心力衰竭的辨治。",
+        "methods": {
+          "design": "理论论著。本页按公开摘要片段、期刊关键词与出版信息整理，不补写未获得的正文方药细节。",
+          "intervention": null,
+          "comparator": null,
+          "duration": null
+        },
+        "sample": {
+          "size": null,
+          "population": "理论或辨治框架探讨；无本研究自身临床样本。",
+          "species": "不适用（理论研究）"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "文章以虚气留滞解释慢性心衰相关病理过程。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "\"虚气留滞\"理论指因元气亏虚,气血失和,气血津液运化失常而导致的气滞、痰阻、血瘀、经络壅滞的病理过程",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "出版关键词呈现心肺气虚、气虚血瘀、心肾阳虚三种状态。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "state of cardiopulmonary Qi deficiency / state of Qi deficiency with blood stasis / state of Heart-Kidney Yang deficiency",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "公开页面未返回完整摘要，本页仅整理可核验的摘要片段和关键词，细节覆盖有限。",
+            "basis": "inferred"
+          },
+          {
+            "text": "理论辨治内容未提供本研究自身的对照性临床证据。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "三种状态可作为后续证候分层与指标研究的线索。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          },
+          {
+            "text": "具体方药及效应须在获得完整原文后另行核验，不在本页推断。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          }
+        ],
+        "confidence": 0.88,
+        "warnings": [
+          "公开页面仅获得摘要片段与关键词，已限制整理范围。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "虚气留滞视角下的慢性心衰态靶辨治",
+        "research_background": "文章以慢性心力衰竭为对象，从元气亏虚、气血失和及气血津液运化失常认识虚气留滞的病理过程。",
+        "research_objective": "结合虚气留滞与态靶结合理论讨论慢性心力衰竭的辨治。",
+        "study_design": "理论论著。本页按公开摘要片段、期刊关键词与出版信息整理，不补写未获得的正文方药细节。",
+        "core_results": [
+          "虚气留滞被描述为元气亏虚、气血失和及运化失常导致气滞、痰阻、血瘀和经络壅滞的过程。",
+          "出版关键词将心肺气虚、气虚血瘀、心肾阳虚列为三种状态，并以态靶结合组织辨治。"
+        ],
+        "limitations": [
+          "公开页面未返回完整摘要，本页仅整理可核验的摘要片段和关键词，细节覆盖有限。",
+          "理论辨治内容未提供本研究自身的对照性临床证据。"
+        ],
+        "rd_implications": [
+          "三种状态可作为后续证候分层与指标研究的线索。",
+          "具体方药及效应须在获得完整原文后另行核验，不在本页推断。"
+        ],
+        "source_links": [
+          "https://castjournals.cast.org.cn/joweb/zyxb/EN/1326949604597280974",
+          "https://doi.org/10.16368/j.issn.1674-8999.2026.06.175"
+        ],
+        "confidence": 0.88,
+        "warnings": [
+          "公开页面仅获得摘要片段与关键词，已限制整理范围。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.9,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [
+          "公开页面仅获得摘要片段与关键词，已限制整理范围。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "cardiovascular-state-target-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "2026, 41(6): 1175-1179",
+      "collection_memberships": [],
+      "curated_content": true
+    },
+    {
+      "paper_id": 7,
+      "paper_task_id": "3b7f7f4b-9758-411b-ab7c-d3615c3c35a4",
+      "title": "Synbiotic Supplementation With Heyndrickxia coagulans TBC169 Improves Chronic Constipation in Middle-Aged and Elderly.",
+      "ai_title": "合生元改善中老年慢性便秘的随机对照证据",
+      "authors": [
+        {
+          "name": "Xiaoni Zhou",
+          "orcid": null,
+          "affiliation": "Department of Obstetrics & Gynecology, the Second People's Hospital of Jingdezhen, Jingdezhen, Jiangxi, China."
+        },
+        {
+          "name": "Canhui Guo",
+          "orcid": null,
+          "affiliation": "Department of Geriatrics, the Second Affiliated Hospital of Nanchang University, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
+        },
+        {
+          "name": "Gang Hu",
+          "orcid": null,
+          "affiliation": "School of Life Sciences, Nanchang University, Nanchang, Jiangxi, China."
+        },
+        {
+          "name": "Leiping Ding",
+          "orcid": null,
+          "affiliation": "Nanchang University Queen Mary School, Nanchang, Jiangxi, China."
+        },
+        {
+          "name": "Tingting Zou",
+          "orcid": null,
+          "affiliation": "Jiangxi Province Key Laboratory of Bioengineering Drugs, School of Pharmacy, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
+        },
+        {
+          "name": "Mei Wang",
+          "orcid": null,
+          "affiliation": "Jiangxi Province Key Laboratory of Bioengineering Drugs, School of Pharmacy, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
+        },
+        {
+          "name": "Wenjie Xiong",
+          "orcid": null,
+          "affiliation": "National Engineering Research Center for Bioengineering Drugs and the Technologies, Jiangxi Province Key Laboratory of Bioengineering Drugs, Institute of Translational Medicine, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
+        },
+        {
+          "name": "Wen Deng",
+          "orcid": null,
+          "affiliation": "Clinical Laboratory, Key Laboratory of Jingdezhen for Cellular and Molecular Medicine, the Second People's Hospital of Jingdezhen, Jingdezhen, Jiangxi, China."
+        },
+        {
+          "name": "Jing Wei",
+          "orcid": null,
+          "affiliation": "National Engineering Research Center for Bioengineering Drugs and the Technologies, Jiangxi Province Key Laboratory of Bioengineering Drugs, Institute of Translational Medicine, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
+        },
+        {
+          "name": "Jiangqing Yu",
+          "orcid": null,
+          "affiliation": "Department of Respiratory Medicine, the Second People's Hospital of Jingdezhen, Jingdezhen, Jiangxi, China."
+        },
+        {
+          "name": "Chunbo Zhang",
+          "orcid": "0000-0001-9618-9415",
+          "affiliation": "Jiangxi Province Key Laboratory of Bioengineering Drugs, School of Pharmacy, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
+        },
+        {
+          "name": "Huaijun Tu",
+          "orcid": null,
+          "affiliation": "Department of Geriatrics, the Second Affiliated Hospital of Nanchang University, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China."
+        },
+        {
+          "name": "Tingtao Chen",
+          "orcid": "0000-0002-0506-8536",
+          "affiliation": "Department of Obstetrics & Gynecology, the Second People's Hospital of Jingdezhen, Jingdezhen, Jiangxi, China."
+        }
+      ],
+      "journal": "Biotechnology journal",
+      "journal_metric": {
+        "canonical_name": "Biotechnology Journal",
+        "aliases": [
+          "Biotechnology journal"
+        ],
+        "impact_factor": 3.7,
+        "metric_year": null,
+        "source_name": "Wiley Online Library",
+        "source_url": "https://analyticalsciencejournals.onlinelibrary.wiley.com/journal/18607314"
+      },
+      "publication_date": "2026-06-01",
+      "publication_date_precision": "month",
+      "publication_date_metadata": {
+        "normalized_date": "2026-06-01",
+        "precision": "month",
+        "source_path": "Article/Journal/JournalIssue/PubDate",
+        "raw_issue_date": {
+          "year": 2026,
+          "month": "Jun",
+          "day": null,
+          "medline_date": null
+        },
+        "publication_model": "Print",
+        "citation_status": "MEDLINE",
+        "article_dates": [],
+        "history_dates": [
+          {
+            "pub_status": "revised",
+            "year": "2026",
+            "month": "4",
+            "day": "30",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "received",
+            "year": "2026",
+            "month": "2",
+            "day": "2",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "5",
+            "day": "15",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "6",
+            "day": "4",
+            "hour": "12",
+            "minute": "43"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "6",
+            "day": "2",
+            "hour": "6",
+            "minute": "36"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "6",
+            "day": "2",
+            "hour": "3",
+            "minute": "33"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2026",
+            "month": "7",
+            "day": "20",
+            "hour": null,
+            "minute": null
+          }
+        ],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "identifiers": {
+        "pmid": "42226670",
+        "doi": "10.1002/biot.70250",
+        "pmcid": "PMC13383594"
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42226670/",
+        "https://doi.org/10.1002/biot.70250"
+      ],
+      "domain_codes": [
+        "gut_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "randomized_controlled_trial",
+        "evidence_level": "human_interventional",
+        "background": "慢性便秘在中老年人群中常见，并可能影响生活质量；该人群需要兼顾耐受性的干预选择。",
+        "objective": "评价含Heyndrickxia coagulans TBC169和膳食纤维的合生元作为辅助干预，对中老年慢性便秘结局、肠道菌群和耐受性的影响。",
+        "methods": {
+          "design": "随机、双盲、对照临床试验；评估排便次数、Bristol粪便性状、Wexner评分、便秘生活质量和干预后肠道菌群。",
+          "intervention": "含Heyndrickxia coagulans TBC169及膳食纤维的合生元。",
+          "comparator": "单独膳食纤维。",
+          "duration": null
+        },
+        "sample": {
+          "size": 140,
+          "population": "年龄不低于45岁的慢性便秘参与者。",
+          "species": "人类。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "与单独膳食纤维相比，合生元改善了每周排便次数、Bristol粪便评分、Wexner评分及便秘相关生活质量。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Compared with dietary fiber alone, the TBC169-based synbiotic significantly improved constipation outcomes, including increased weekly bowel movements (WBMs), higher Bristol stool scale (BSS) scores, and reduced Wexner and Patient Assessment of Constipation Quality of Life (PAC-QOL) scores.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "干预后合生元组的菌群多样性指标更高、群落组成不同，并观察到若干菌属的相对丰度差异。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Post-intervention gut microbiota profiling showed higher Shannon and Faith_PD diversity indices and distinct community composition in the synbiotic group compared with the dietary-fiber control group, along with higher relative abundance of Blautia, Akkermansia, Faecalibacterium, and Bacillus and lower relative abundance of Collinsella.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_3",
+            "claim": "由于缺少基线粪便样本，菌群差异只能作为探索性组间关联解释。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Because baseline faecal samples were not collected, these microbiota findings should be interpreted as exploratory between-group associations.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_4",
+            "claim": "该合生元总体耐受良好，报告的不良事件为轻度和短暂事件。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "The intervention was well-tolerated, with only mild, transient adverse events.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "未采集基线粪便样本，菌群结果只能解释为探索性组间关联。",
+            "basis": "reported"
+          },
+          {
+            "text": "产品同时含益生菌和纤维，观察结果不能归因于TBC169单一成分。",
+            "basis": "reported"
+          },
+          {
+            "text": "摘要未报告干预周期。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "合生元组合可作为中老年慢性便秘方向的候选方案，临床终点可优先覆盖排便频率、粪便性状、症状和生活质量。",
+            "evidence_boundary": "现有结果针对组合产品，不能拆分为单菌株TBC169的独立效果。"
+          },
+          {
+            "text": "后续菌群研究应设置基线采样并预先定义关键菌群终点，以支持纵向变化判断。",
+            "evidence_boundary": "当前菌群结果缺少基线，只能作为探索性组间信号。"
+          }
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "干预周期未在摘要中报告。",
+          "菌群分析缺少基线粪便样本。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "合生元改善中老年慢性便秘的随机对照证据",
+        "research_background": "慢性便秘会影响中老年人群的生活质量。该研究考察益生菌与膳食纤维组成的合生元能否在单独膳食纤维基础上改善便秘结局。",
+        "research_objective": "评价含TBC169和膳食纤维的合生元对慢性便秘临床指标、肠道菌群及耐受性的影响。",
+        "study_design": "随机、双盲、对照人体试验，共纳入140名年龄不低于45岁的慢性便秘参与者；合生元组与单独膳食纤维组比较。摘要未报告干预周期。",
+        "core_results": [
+          "与单独膳食纤维相比，合生元组的每周排便次数、Bristol粪便性状、Wexner评分和便秘相关生活质量均得到改善。",
+          "干预后合生元组表现出更高的部分菌群多样性指标和不同的群落组成，但由于缺少基线粪便样本，这些结果属于探索性组间关联。",
+          "干预总体耐受良好，摘要报告的不良事件为轻度和短暂事件。"
+        ],
+        "limitations": [
+          "缺少基线粪便样本，不能判断个体菌群的纵向变化。",
+          "合生元同时包含益生菌和纤维，不能将效果单独归因于TBC169。",
+          "摘要未报告干预周期。"
+        ],
+        "rd_implications": [
+          "该组合为中老年便秘方向提供了候选产品信号，可在后续研究中继续关注排便频率、粪便性状、症状和生活质量。",
+          "若希望建立菌群与临床改善的联系，后续试验应增加基线采样并预先设定菌群终点。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42226670/",
+          "https://doi.org/10.1002/biot.70250"
+        ],
+        "confidence": 0.96,
+        "warnings": [
+          "组合产品结果不能解释为单一菌株效果。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.98,
+        "issues": [],
+        "confidence": 0.98,
+        "warnings": [
+          "预览已保留缺少基线菌群样本和组合归因限制。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "b031d6db-5d87-4506-96c6-5364ad63606a"
+      ],
+      "latest_edition_date": "2026-09-07",
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "pubmed",
+      "article_type": null,
       "collection_memberships": []
     },
     {
@@ -4746,6 +5209,363 @@
       ],
       "latest_edition_date": "2026-12-24",
       "collection_memberships": []
+    },
+    {
+      "paper_id": 24,
+      "paper_task_id": "cv-state-005",
+      "title": "基于“虚-瘀-毒”态靶辨治探讨糖尿病下肢动脉病变防治策略",
+      "ai_title": "糖尿病下肢动脉病变的虚瘀毒态靶策略",
+      "authors": [
+        {
+          "name": "程新",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "冷锦红",
+          "orcid": null,
+          "affiliation": null
+        }
+      ],
+      "journal": "辽宁中医药大学学报",
+      "journal_metric": {
+        "canonical_name": "辽宁中医药大学学报",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-03",
+      "publication_date_precision": "month",
+      "publication_date_metadata": {
+        "normalized_date": "2026-03",
+        "precision": "month",
+        "source_path": "verified publisher or index record",
+        "raw_issue_date": {
+          "citation": "2026, 28(3): 171-176"
+        },
+        "publication_model": "curated_record",
+        "citation_status": "verified",
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "publisher",
+      "article_type": "theoretical_review",
+      "identifiers": {
+        "doi": "10.13194/j.issn.1673-842X.2026.03.028"
+      },
+      "verified_source_links": [
+        "https://www.cjwk.cn/journal/guidelinesDetails/2037424285764689920",
+        "https://doi.org/10.13194/j.issn.1673-842X.2026.03.028"
+      ],
+      "domain_codes": [
+        "cardiovascular_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "糖尿病下肢动脉病变涉及动脉粥样硬化、内皮损伤、微循环及炎症氧化应激等病理过程，文章从整体失衡认识其病机。",
+        "objective": "以虚、瘀、毒的动态演变为主线，构建糖尿病下肢动脉病变的态靶辨治理论体系。",
+        "methods": {
+          "design": "理论机制与防治策略探讨。结合现代病理认识和药理学研究组织病靶、症靶、标靶及方药，不是干预试验。",
+          "intervention": null,
+          "comparator": null,
+          "duration": null
+        },
+        "sample": {
+          "size": null,
+          "population": "理论或辨治框架探讨；无本研究自身临床样本。",
+          "species": "不适用（理论研究）"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "文章以本虚标实、脉络瘀阻及虚瘀毒动态演变概括核心病机。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "认为其核心病机为“本虚标实，脉络瘀阻”，具体呈现“虚-瘀-毒”动态演变的病理态势",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "文章提出证候要素与病靶、症靶、标靶和现代病理指标对接。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "选出“病靶”“症靶”“标靶”“靶方”“靶药”，完成中医证候要素与现代病理指标的对接",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "文章为理论体系构建，不能据此确认具体方药对患者结局的影响。",
+            "basis": "inferred"
+          },
+          {
+            "text": "证候与现代指标的对应关系需要客观化及前瞻性验证。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "可围绕内皮功能、微循环、炎症和氧化应激开展证候分层机制研究。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          },
+          {
+            "text": "该文属于血管并发症延伸文献，不应与糖尿病下肢动脉病变治疗效果直接等同。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          }
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "糖尿病下肢动脉病变的虚瘀毒态靶策略",
+        "research_background": "糖尿病下肢动脉病变涉及动脉粥样硬化、内皮损伤、微循环及炎症氧化应激等病理过程，文章从整体失衡认识其病机。",
+        "research_objective": "以虚、瘀、毒的动态演变为主线，构建糖尿病下肢动脉病变的态靶辨治理论体系。",
+        "study_design": "理论机制与防治策略探讨。结合现代病理认识和药理学研究组织病靶、症靶、标靶及方药，不是干预试验。",
+        "core_results": [
+          "将核心病机概括为本虚标实、脉络瘀阻，并描述虚、瘀、毒的动态演变。",
+          "把中医证候要素与病靶、症靶、标靶及现代病理指标对应。",
+          "提出宏观调态与微观打靶结合的双重干预路径。"
+        ],
+        "limitations": [
+          "文章为理论体系构建，不能据此确认具体方药对患者结局的影响。",
+          "证候与现代指标的对应关系需要客观化及前瞻性验证。"
+        ],
+        "rd_implications": [
+          "可围绕内皮功能、微循环、炎症和氧化应激开展证候分层机制研究。",
+          "该文属于血管并发症延伸文献，不应与糖尿病下肢动脉病变治疗效果直接等同。"
+        ],
+        "source_links": [
+          "https://www.cjwk.cn/journal/guidelinesDetails/2037424285764689920",
+          "https://doi.org/10.13194/j.issn.1673-842X.2026.03.028"
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "cardiovascular-state-target-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "2026, 28(3): 171-176",
+      "collection_memberships": [],
+      "curated_content": true
+    },
+    {
+      "paper_id": 23,
+      "paper_task_id": "cv-state-004",
+      "title": "高血压病态靶辨治策略新论",
+      "ai_title": "高血压三期五态的态靶辨治框架",
+      "authors": [
+        {
+          "name": "鲍婷婷",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "姚成增",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "杨映映",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "宫萍",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "张湘苑",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "于同月",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "赵林华",
+          "orcid": null,
+          "affiliation": null
+        }
+      ],
+      "journal": "吉林中医药",
+      "journal_metric": {
+        "canonical_name": "吉林中医药",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-03",
+      "publication_date_precision": "month",
+      "publication_date_metadata": {
+        "normalized_date": "2026-03",
+        "precision": "month",
+        "source_path": "verified publisher or index record",
+        "raw_issue_date": {
+          "citation": "2026, 46(3): 301-305"
+        },
+        "publication_model": "curated_record",
+        "citation_status": "verified",
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "sinomed",
+      "article_type": "theoretical_review",
+      "identifiers": {
+        "doi": "10.13463/j.cnki.jlzyy.2026.03.008"
+      },
+      "verified_source_links": [
+        "https://www.sinomed.ac.cn/article.do?ui=2026257190",
+        "https://doi.org/10.13463/j.cnki.jlzyy.2026.03.008"
+      ],
+      "domain_codes": [
+        "cardiovascular_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "文章从现代高血压生理病理与临床诊疗特征出发，探索中医动态辨治框架。",
+        "objective": "构建高血压病的现代中医态靶辨治策略，以病程阶段与状态分类组织治疗思路。",
+        "methods": {
+          "design": "理论策略构建。根据已公开摘要整理，未将其表述为临床验证研究。",
+          "intervention": null,
+          "comparator": null,
+          "duration": null
+        },
+        "sample": {
+          "size": null,
+          "population": "理论或辨治框架探讨；无本研究自身临床样本。",
+          "species": "不适用（理论研究）"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "文章提出高血压病的三期五态框架。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "根据高血压病疾病发展演变态势,可概括为病气血、病脉络、病脏腑“三期”及壅态、热态、寒态、水态、老态“五态”",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "治疗思路为态靶结合、态下分证并随病机加减。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "治疗以态靶结合,态下分证,在各态核心方的基础上随病机变化进行加减",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "摘要未提供临床分组或随访数据，三期五态的判别一致性与临床效用待验证。",
+            "basis": "inferred"
+          },
+          {
+            "text": "本页依据公开摘要整理，不补写未取得的正文细节。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "三期五态可作为病程分层和证候研究的候选框架。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          },
+          {
+            "text": "核心方加减策略需在明确人群和结局指标的研究中评价。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          }
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "高血压三期五态的态靶辨治框架",
+        "research_background": "文章从现代高血压生理病理与临床诊疗特征出发，探索中医动态辨治框架。",
+        "research_objective": "构建高血压病的现代中医态靶辨治策略，以病程阶段与状态分类组织治疗思路。",
+        "study_design": "理论策略构建。根据已公开摘要整理，未将其表述为临床验证研究。",
+        "core_results": [
+          "文章将高血压病程概括为病气血、病脉络、病脏腑三期。",
+          "将病态划分为壅、热、寒、水、老五态。",
+          "提出态靶结合、态下分证，并在各态核心方基础上随病机变化加减。"
+        ],
+        "limitations": [
+          "摘要未提供临床分组或随访数据，三期五态的判别一致性与临床效用待验证。",
+          "本页依据公开摘要整理，不补写未取得的正文细节。"
+        ],
+        "rd_implications": [
+          "三期五态可作为病程分层和证候研究的候选框架。",
+          "核心方加减策略需在明确人群和结局指标的研究中评价。"
+        ],
+        "source_links": [
+          "https://www.sinomed.ac.cn/article.do?ui=2026257190",
+          "https://doi.org/10.13463/j.cnki.jlzyy.2026.03.008"
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "cardiovascular-state-target-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "2026, 46(3): 301-305",
+      "collection_memberships": [],
+      "curated_content": true
     },
     {
       "paper_id": 18,
@@ -5448,9 +6268,1039 @@
       ],
       "latest_edition_date": "2026-12-24",
       "collection_memberships": []
+    },
+    {
+      "paper_id": 15,
+      "paper_task_id": "e7dd84e2-e191-4029-aabd-cf5f0e7713f0",
+      "title": "Effects of exercise and physical activity on circulating inflammaging- and immunosenescence-related biomarkers in older adults and adults with chronic diseases: an umbrella review.",
+      "ai_title": "运动对炎症衰老标志物的证据仍不确定",
+      "authors": [
+        {
+          "name": "Guangwei Chai",
+          "orcid": null,
+          "affiliation": "Department of Sports Human Science, Hebei Sport University, Shijiazhuang, China."
+        },
+        {
+          "name": "Jinhong Xue",
+          "orcid": null,
+          "affiliation": "Department of Wushu, Hebei Sport University, Shijiazhuang, China."
+        },
+        {
+          "name": "Bin Xie",
+          "orcid": null,
+          "affiliation": "Department of Physical Education, Hebei Chemical & Pharmaceutical College, Shijiazhuang, Hebei, China."
+        }
+      ],
+      "journal": "Frontiers in immunology",
+      "journal_metric": {
+        "canonical_name": "Frontiers in immunology",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2026-01-01",
+      "publication_date_precision": "year",
+      "publication_date_metadata": {
+        "normalized_date": "2026-01-01",
+        "precision": "year",
+        "source_path": "Article/Journal/JournalIssue/PubDate",
+        "raw_issue_date": {
+          "year": 2026,
+          "month": null,
+          "day": null,
+          "medline_date": null
+        },
+        "publication_model": "Electronic-eCollection",
+        "citation_status": "MEDLINE",
+        "article_dates": [
+          {
+            "date_type": "Electronic",
+            "year": "2026",
+            "month": "09",
+            "day": "29"
+          }
+        ],
+        "history_dates": [
+          {
+            "pub_status": "received",
+            "year": "2026",
+            "month": "7",
+            "day": "8",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "revised",
+            "year": "2026",
+            "month": "8",
+            "day": "22",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "accepted",
+            "year": "2026",
+            "month": "8",
+            "day": "30",
+            "hour": null,
+            "minute": null
+          },
+          {
+            "pub_status": "medline",
+            "year": "2026",
+            "month": "10",
+            "day": "14",
+            "hour": "18",
+            "minute": "15"
+          },
+          {
+            "pub_status": "pubmed",
+            "year": "2026",
+            "month": "10",
+            "day": "14",
+            "hour": "18",
+            "minute": "14"
+          },
+          {
+            "pub_status": "entrez",
+            "year": "2026",
+            "month": "10",
+            "day": "14",
+            "hour": "11",
+            "minute": "31"
+          },
+          {
+            "pub_status": "pmc-release",
+            "year": "2026",
+            "month": "9",
+            "day": "29",
+            "hour": null,
+            "minute": null
+          }
+        ],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "identifiers": {
+        "pmid": "42871766",
+        "doi": "10.3389/fimmu.2026.1931607",
+        "pmcid": "PMC13659453"
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/42871766/",
+        "https://doi.org/10.3389/fimmu.2026.1931607"
+      ],
+      "domain_codes": [
+        "immune_health",
+        "healthy_aging"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "systematic_review",
+        "evidence_level": "mixed",
+        "background": "慢性低度炎症和免疫衰老伴随衰老及慢病，但运动对相关循环标志物的综述证据分散。",
+        "objective": "整合老年人和慢病成人中运动或身体活动对炎症衰老、免疫衰老相关循环标志物影响的综述层证据。",
+        "methods": {
+          "design": "umbrella review；检索6个数据库至2026年3月1日，使用AMSTAR-2评价方法质量、CCA评价研究重叠、GRADE评价确定性，并进行结构化叙述综合。",
+          "intervention": "运动或身体活动。",
+          "comparator": "各纳入综述中的对照条件。",
+          "duration": null
+        },
+        "sample": {
+          "size": null,
+          "population": "21篇综述，其中14篇完全符合PICOS并进入主要综合，7篇仅用于证据图谱；涉及老年人和慢病成人。",
+          "species": "人类。"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "纳入21篇综述，其中14篇进入主要综合，7篇仅用于证据图谱。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Twenty-one reviews were included: 14 core-eligible (full Population, Intervention, Comparator, Outcomes, and Study design [PICOS] match, contributing to the primary synthesis and conclusions) and seven evidence-map-only (partial PICOS match, used only for mapping and background).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "运动与TNF-α和CRP的小幅降低相关，而IL-6结果不一致。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Among core-eligible reviews reporting standardised mean differences, exercise was associated with small reductions in tumour necrosis factor-alpha (TNF-alpha; point estimates - 1.42 to - 0.05, two of five confidence intervals excluding the null) and C-reactive protein (CRP; - 0.65 to - 0.47, two of three excluding the null), whereas interleukin-6 (IL-6) estimates were inconsistent (- 0.81 to + 0.09, two of five excluding the null).",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_3",
+            "claim": "21篇综述中11篇AMSTAR-2为极低、9篇为低、1篇为中等，所有标志物构念的GRADE确定性均很低。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "AMSTAR-2 confidence was critically low in 11 reviews, low in nine, and moderate in one; GRADE certainty was very low for every biomarker construct.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_4",
+            "claim": "免疫衰老和细胞衰老标志物的运动效应仍是证据缺口，现有标志物证据不足以支持为降低炎症标志物而特异性开具运动处方。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "Effects on immunosenescence and cellular-senescence markers remain an evidence gap. This biomarker evidence alone is insufficient to justify prescribing exercise specifically to lower inflammatory biomarkers and does not alter broader physical-activity recommendations based on clinical and functional outcomes.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "所有标志物构念的GRADE确定性均很低。",
+            "basis": "reported"
+          },
+          {
+            "text": "纳入综述方法学质量主要为低或极低，且部分疾病集群存在很高研究重叠。",
+            "basis": "reported"
+          },
+          {
+            "text": "本研究未进行新的meta分析或meta回归。",
+            "basis": "reported"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "未来免疫健康研究应优先补足免疫衰老和细胞衰老标志物，并预设TNF-α、CRP和IL-6的证据等级。",
+            "evidence_boundary": "现有综述层证据确定性很低，不能据此建立产品或运动功效声称。"
+          },
+          {
+            "text": "研发评价不应只依赖循环炎症标志物，还需结合临床和功能结局。",
+            "evidence_boundary": "摘要明确指出标志物证据不足以支持特异性处方。"
+          }
+        ],
+        "confidence": 0.97,
+        "warnings": [
+          "所有标志物构念证据确定性均很低。"
+        ],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "运动对炎症衰老标志物的证据仍不确定",
+        "research_background": "慢性低度炎症和免疫衰老常见于衰老和慢病，但运动对相关循环标志物的综述结论并不一致。",
+        "research_objective": "整合老年人和慢病成人中运动对炎症衰老及免疫衰老相关标志物的综述层证据。",
+        "study_design": "umbrella review，纳入二十一篇综述，其中十四篇进入主要综合；使用AMSTAR-2、CCA和GRADE评价方法质量、重叠和确定性，未进行新的meta分析。",
+        "core_results": [
+          "运动与TNF-α和CRP的小幅降低相关，但IL-6结果不一致。",
+          "纳入综述的方法学可信度几乎全部为低或极低，仅一篇为中等。",
+          "所有标志物构念的GRADE确定性均很低。",
+          "免疫衰老和细胞衰老标志物仍存在明显证据缺口。"
+        ],
+        "limitations": [
+          "所有标志物构念的证据确定性均很低。",
+          "纳入综述方法学质量普遍不足，部分领域存在高研究重叠。",
+          "研究未进行新的定量合并或meta回归。"
+        ],
+        "rd_implications": [
+          "免疫健康研究应补充免疫衰老和细胞衰老标志物，并同时保留功能或临床结局。",
+          "现有证据不支持仅为降低循环炎症标志物而提出特异性运动或产品声称。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/42871766/",
+          "https://doi.org/10.3389/fimmu.2026.1931607"
+        ],
+        "confidence": 0.97,
+        "warnings": [
+          "综述层证据确定性很低，不能据此提出特异性功效或处方。"
+        ],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.99,
+        "issues": [],
+        "confidence": 0.99,
+        "warnings": [
+          "报告突出低确定性和不支持特异性处方的结论。"
+        ],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "b9d2568e-3d17-4f65-b006-8b691907f453"
+      ],
+      "latest_edition_date": "2026-11-12",
+      "epub_date": "2026-09-29",
+      "epub_date_precision": "day",
+      "source_database": "pubmed",
+      "article_type": null,
+      "collection_memberships": []
+    },
+    {
+      "paper_id": 20,
+      "paper_task_id": "cv-state-001",
+      "title": "基于“态靶辨治”论治冠心病心绞痛气陷血瘀证",
+      "ai_title": "气陷血瘀型冠心病心绞痛的态靶辨治思路",
+      "authors": [
+        {
+          "name": "周心怡",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "谢迪",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "李彦丕",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "王子涵",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "熊昊哲",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "黄力",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "鹿小燕",
+          "orcid": null,
+          "affiliation": null
+        }
+      ],
+      "journal": "北京中医药大学学报",
+      "journal_metric": {
+        "canonical_name": "北京中医药大学学报",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2025-05",
+      "publication_date_precision": "month",
+      "publication_date_metadata": {
+        "normalized_date": "2025-05",
+        "precision": "month",
+        "source_path": "verified publisher or index record",
+        "raw_issue_date": {
+          "citation": "2025, 48(5): 599-604"
+        },
+        "publication_model": "curated_record",
+        "citation_status": "verified",
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "publisher",
+      "article_type": "theoretical_review",
+      "identifiers": {
+        "doi": "10.3969/j.issn.1006-2157.2025.05.002"
+      },
+      "verified_source_links": [
+        "https://cjournal.hep.com.cn/1006-2157/CN/1276164828041851087",
+        "https://doi.org/10.3969/j.issn.1006-2157.2025.05.002"
+      ],
+      "domain_codes": [
+        "cardiovascular_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "文章围绕冠心病心绞痛心肌缺血性损伤及疾病演变，讨论宏观调态与微观打靶相结合的病机认识。",
+        "objective": "以态、靶、因、果为框架阐释冠心病心绞痛，重点整理后期气陷血瘀证的调态打靶与方药配伍思路。",
+        "methods": {
+          "design": "理论探讨。文章基于态靶辨治理论梳理疾病阶段、证候与症状及指标靶点，不涉及对照性临床试验。",
+          "intervention": null,
+          "comparator": null,
+          "duration": null
+        },
+        "sample": {
+          "size": null,
+          "population": "理论或辨治框架探讨；无本研究自身临床样本。",
+          "species": "不适用（理论研究）"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "文章提出冠心病心绞痛由郁态、瘀态向虚态递进。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "“态”揭示疾病发展呈气→血→虚的递进过程，即初期为气郁、寒凝之郁态，中期为血瘀、痰阻之瘀态，后期为气、血亏虚之虚态",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "文章以升陷祛瘀汤为基础态方讨论气陷血瘀证的调态打靶。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "冠心病心绞痛后期以气陷血瘀证为主，通过系统阐述对其的调态打靶方药策略，以经验方升陷祛瘀汤为基础态方，探讨症靶药物与标靶药物的优化配伍规律",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "本文为理论探讨，摘要未报告前瞻性病例队列、对照组或疗效终点，不能据此判断临床疗效。",
+            "basis": "inferred"
+          },
+          {
+            "text": "方药与靶点关系仍需规范临床和机制研究验证。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "可将病程分期、证候状态与可测量指标的组合作为后续研究设计线索。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          },
+          {
+            "text": "现阶段应视为辨治框架参考，不宜直接外推为人体干预效果。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          }
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "气陷血瘀型冠心病心绞痛的态靶辨治思路",
+        "research_background": "文章围绕冠心病心绞痛心肌缺血性损伤及疾病演变，讨论宏观调态与微观打靶相结合的病机认识。",
+        "research_objective": "以态、靶、因、果为框架阐释冠心病心绞痛，重点整理后期气陷血瘀证的调态打靶与方药配伍思路。",
+        "study_design": "理论探讨。文章基于态靶辨治理论梳理疾病阶段、证候与症状及指标靶点，不涉及对照性临床试验。",
+        "core_results": [
+          "文章提出冠心病心绞痛呈气、血、虚递进，初期为郁态，中期为瘀态，后期为虚态。",
+          "将后期气陷血瘀证作为重点，以升陷祛瘀汤为基础态方。",
+          "讨论症靶药物与标靶药物的配伍，体现调态与打靶结合的思路。"
+        ],
+        "limitations": [
+          "本文为理论探讨，摘要未报告前瞻性病例队列、对照组或疗效终点，不能据此判断临床疗效。",
+          "方药与靶点关系仍需规范临床和机制研究验证。"
+        ],
+        "rd_implications": [
+          "可将病程分期、证候状态与可测量指标的组合作为后续研究设计线索。",
+          "现阶段应视为辨治框架参考，不宜直接外推为人体干预效果。"
+        ],
+        "source_links": [
+          "https://cjournal.hep.com.cn/1006-2157/CN/1276164828041851087",
+          "https://doi.org/10.3969/j.issn.1006-2157.2025.05.002"
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "cardiovascular-state-target-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "2025, 48(5): 599-604",
+      "collection_memberships": [],
+      "curated_content": true
+    },
+    {
+      "paper_id": 25,
+      "paper_task_id": "cv-state-006",
+      "title": "基于态靶辨证辨治Ⅱ型心肾综合征",
+      "ai_title": "Ⅱ型心肾综合征的四态与三类靶点",
+      "authors": [
+        {
+          "name": "徐凡",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "崔玮璐",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "李海霞",
+          "orcid": null,
+          "affiliation": null
+        }
+      ],
+      "journal": "吉林中医药",
+      "journal_metric": {
+        "canonical_name": "吉林中医药",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2025-03",
+      "publication_date_precision": "month",
+      "publication_date_metadata": {
+        "normalized_date": "2025-03",
+        "precision": "month",
+        "source_path": "verified publisher or index record",
+        "raw_issue_date": {
+          "citation": "2025, 45(3): 274-277"
+        },
+        "publication_model": "curated_record",
+        "citation_status": "verified",
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "publisher",
+      "article_type": "theoretical_review",
+      "identifiers": {
+        "doi": "10.13463/j.cnki.jlzyy.2025.03.006"
+      },
+      "verified_source_links": [
+        "https://cjournal.hep.com.cn/1003-5699/CN/10.13463/j.cnki.jlzyy.2025.03.006",
+        "https://doi.org/10.13463/j.cnki.jlzyy.2025.03.006"
+      ],
+      "domain_codes": [
+        "cardiovascular_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "Ⅱ型心肾综合征由慢性心力衰竭导致肾功能障碍，其复杂机制和异质性增加诊疗难度。",
+        "objective": "运用态靶辨证理论梳理Ⅱ型心肾综合征的状态分类和靶药选择，构建辨治框架。",
+        "methods": {
+          "design": "理论探讨。结合病理生理特点、现代中医学认识与药理学研究构建辨治体系。",
+          "intervention": null,
+          "comparator": null,
+          "duration": null
+        },
+        "sample": {
+          "size": null,
+          "population": "理论或辨治框架探讨；无本研究自身临床样本。",
+          "species": "不适用（理论研究）"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "文章将Ⅱ型心肾综合征划分为虚、瘀、水、浊四态。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "结合Ⅱ型心肾综合征病理生理特点，将其分为“虚态、瘀态、水态、浊态”四态",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "文章从病靶、证靶和标靶三个层面选择靶药。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "结合现代中医学对心肾综合征的认识及药理学研究成果，选出“病靶”“证靶”“标靶”靶药",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "摘要未报告临床病例、干预对照或疗效终点，不能据此判断方案有效性。",
+            "basis": "inferred"
+          },
+          {
+            "text": "四态与靶药选择的可操作性仍需临床评价。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "四态分类可作为心肾共病人群表型与证候研究的参考。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          },
+          {
+            "text": "病、证、标靶点应分别设置可测量指标，避免把理论对应直接视作治疗效应。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          }
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "Ⅱ型心肾综合征的四态与三类靶点",
+        "research_background": "Ⅱ型心肾综合征由慢性心力衰竭导致肾功能障碍，其复杂机制和异质性增加诊疗难度。",
+        "research_objective": "运用态靶辨证理论梳理Ⅱ型心肾综合征的状态分类和靶药选择，构建辨治框架。",
+        "study_design": "理论探讨。结合病理生理特点、现代中医学认识与药理学研究构建辨治体系。",
+        "core_results": [
+          "将Ⅱ型心肾综合征分为虚、瘀、水、浊四态。",
+          "按病靶、证靶、标靶组织靶药选择。",
+          "文章目标是形成心肾综合征的态靶辨治理论体系。"
+        ],
+        "limitations": [
+          "摘要未报告临床病例、干预对照或疗效终点，不能据此判断方案有效性。",
+          "四态与靶药选择的可操作性仍需临床评价。"
+        ],
+        "rd_implications": [
+          "四态分类可作为心肾共病人群表型与证候研究的参考。",
+          "病、证、标靶点应分别设置可测量指标，避免把理论对应直接视作治疗效应。"
+        ],
+        "source_links": [
+          "https://cjournal.hep.com.cn/1003-5699/CN/10.13463/j.cnki.jlzyy.2025.03.006",
+          "https://doi.org/10.13463/j.cnki.jlzyy.2025.03.006"
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "cardiovascular-state-target-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "2025, 45(3): 274-277",
+      "collection_memberships": [],
+      "curated_content": true
+    },
+    {
+      "paper_id": 28,
+      "paper_task_id": "cv-state-009",
+      "title": "基于脂噬角度探讨“态靶辨治”理念下高血压病“病-期-态”的生物学内涵",
+      "ai_title": "从脂噬角度理解高血压病期态框架",
+      "authors": [
+        {
+          "name": "王宗玉",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "农婷隽",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "郑景辉",
+          "orcid": null,
+          "affiliation": null
+        }
+      ],
+      "journal": "中国实验方剂学杂志",
+      "journal_metric": {
+        "canonical_name": "中国实验方剂学杂志",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2024-05",
+      "publication_date_precision": "month",
+      "publication_date_metadata": {
+        "normalized_date": "2024-05",
+        "precision": "month",
+        "source_path": "verified publisher or index record",
+        "raw_issue_date": {
+          "citation": "2024, 30(9): 193-201"
+        },
+        "publication_model": "curated_record",
+        "citation_status": "verified",
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "publisher",
+      "article_type": "theoretical_review",
+      "identifiers": {
+        "doi": "10.13422/j.cnki.syfjx.20241293"
+      },
+      "verified_source_links": [
+        "https://www.syfjxzz.com/cn/article/doi/10.13422/j.cnki.syfjx.20241293",
+        "https://doi.org/10.13422/j.cnki.syfjx.20241293"
+      ],
+      "domain_codes": [
+        "cardiovascular_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "文章尝试以脂噬这一细胞脂质代谢过程，为高血压病的病、期、态理论提供现代生物学解释。",
+        "objective": "探讨脂噬动态变化与高血压病程阶段和病态之间的关系，衔接宏观辨治与微观指标。",
+        "methods": {
+          "design": "理论机制阐述与文献观点整合。不是脂噬干预实验，也不是高血压临床试验。",
+          "intervention": null,
+          "comparator": null,
+          "duration": null
+        },
+        "sample": {
+          "size": null,
+          "population": "理论或辨治框架探讨；无本研究自身临床样本。",
+          "species": "不适用（理论研究）"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "文章将脂噬与高血压多个病理环节联系起来。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "脂噬可通过干预脂质代谢、动脉粥样硬化、动脉斑块形成、血管重塑、血管内皮损伤等高血压发病环节，在高血压病的发病机制中发挥重要作用",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "文章提出脂噬动态变化与三个阶段对应，并作为病态的微观体现。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "其动态病理变化与高血压病3个阶段疾病发生发展的时间点互相对应，另一方面认为脂噬是高血压态靶辨治“态”的重要微观体现",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "文章提出的是机制对应观点，不能证明调节脂噬即可改善高血压患者结局。",
+            "basis": "inferred"
+          },
+          {
+            "text": "本研究摘要未报告独立实验数据，具体因果关系需实验和临床研究检验。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "脂噬可作为高血压证候客观化研究的候选机制切入点。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          },
+          {
+            "text": "后续宜先验证不同阶段脂噬标志物的可测量性，再评估其与证候及结局的关系。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          }
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "从脂噬角度理解高血压病期态框架",
+        "research_background": "文章尝试以脂噬这一细胞脂质代谢过程，为高血压病的病、期、态理论提供现代生物学解释。",
+        "research_objective": "探讨脂噬动态变化与高血压病程阶段和病态之间的关系，衔接宏观辨治与微观指标。",
+        "study_design": "理论机制阐述与文献观点整合。不是脂噬干预实验，也不是高血压临床试验。",
+        "core_results": [
+          "文章讨论脂噬与脂质代谢、动脉粥样硬化、斑块形成、血管重塑和内皮损伤等环节的关系。",
+          "提出脂噬动态病理变化与高血压病三个阶段相对应的观点。",
+          "将脂噬视为高血压病态的候选微观体现，以解释病、期、态模式的生物学内涵。"
+        ],
+        "limitations": [
+          "文章提出的是机制对应观点，不能证明调节脂噬即可改善高血压患者结局。",
+          "本研究摘要未报告独立实验数据，具体因果关系需实验和临床研究检验。"
+        ],
+        "rd_implications": [
+          "脂噬可作为高血压证候客观化研究的候选机制切入点。",
+          "后续宜先验证不同阶段脂噬标志物的可测量性，再评估其与证候及结局的关系。"
+        ],
+        "source_links": [
+          "https://www.syfjxzz.com/cn/article/doi/10.13422/j.cnki.syfjx.20241293",
+          "https://doi.org/10.13422/j.cnki.syfjx.20241293"
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "cardiovascular-state-target-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "2024, 30(9): 193-201",
+      "collection_memberships": [],
+      "curated_content": true
+    },
+    {
+      "paper_id": 29,
+      "paper_task_id": "cv-state-010",
+      "title": "State-target strategy: a bridge for the integration of Chinese and Western Medicine",
+      "ai_title": "态靶策略：连接中医整体调节与现代靶点",
+      "authors": [
+        {
+          "name": "Xiaowen Gou",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Zezheng Gao",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Yingying Yang",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Qingwei Li",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Keyu Chen",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Ye Lei",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Bin Song",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Linhua Zhao",
+          "orcid": null,
+          "affiliation": null
+        },
+        {
+          "name": "Xiaolin Tong",
+          "orcid": null,
+          "affiliation": null
+        }
+      ],
+      "journal": "Journal of Traditional Chinese Medicine",
+      "journal_metric": {
+        "canonical_name": "Journal of Traditional Chinese Medicine",
+        "impact_factor": null,
+        "metric_year": null,
+        "source_name": null,
+        "source_url": null
+      },
+      "publication_date": "2021-02",
+      "publication_date_precision": "month",
+      "publication_date_metadata": {
+        "normalized_date": "2021-02",
+        "precision": "month",
+        "source_path": "verified publisher or index record",
+        "raw_issue_date": {
+          "citation": "2021, 41(1): 1-5"
+        },
+        "publication_model": "curated_record",
+        "citation_status": "verified",
+        "article_dates": [],
+        "history_dates": [],
+        "is_future_date": false,
+        "warnings": []
+      },
+      "epub_date": null,
+      "epub_date_precision": "unknown",
+      "source_database": "pubmed",
+      "article_type": "theoretical_review",
+      "identifiers": {
+        "pmid": "33522191",
+        "doi": "10.19852/j.cnki.jtcm.2021.01.001"
+      },
+      "verified_source_links": [
+        "https://pubmed.ncbi.nlm.nih.gov/33522191/",
+        "https://doi.org/10.19852/j.cnki.jtcm.2021.01.001"
+      ],
+      "domain_codes": [
+        "cardiovascular_health"
+      ],
+      "analysis": {
+        "schema_version": "1.0",
+        "study_type": "other",
+        "evidence_level": null,
+        "background": "该英文理论论文讨论中医诊疗标准化与个体化的结合，以及中西医整合的方法学框架。",
+        "objective": "介绍态靶策略的基本构成，并以糖尿病中医诊疗体系重构为例说明该理论。",
+        "methods": {
+          "design": "理论模型阐述与示例说明。并非心血管专门临床研究，摘要中的示例疾病为糖尿病。",
+          "intervention": null,
+          "comparator": null,
+          "duration": null
+        },
+        "sample": {
+          "size": null,
+          "population": "理论或辨治框架探讨；无本研究自身临床样本。",
+          "species": "不适用（理论研究）"
+        },
+        "key_findings": [
+          {
+            "finding_id": "finding_1",
+            "claim": "态靶策略将中医病理状态调节与疾病、症状及生化指标靶点结合。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "It is a model based on modern medical disease concepts and using the method of TCM to balance the pathological states and adopting the achievements of pharmacology of Chinese medicine to focus on the disease targets, symptom targets, and biochemical indicator targets.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          },
+          {
+            "finding_id": "finding_2",
+            "claim": "文章以糖尿病诊疗体系重构作为理论示例。",
+            "evidence": [
+              {
+                "section_id": "abstract",
+                "quote": "The reconstruction of TCM diagnosis and treatment system for diabetes is a good example to demonstrate this theory.",
+                "support_level": "direct"
+              }
+            ],
+            "certainty": "reported"
+          }
+        ],
+        "limitations": [
+          {
+            "text": "本文为理论论文，不提供心血管疾病临床干预证据。",
+            "basis": "inferred"
+          },
+          {
+            "text": "糖尿病示例不能直接外推为冠心病、高血压或心衰的治疗有效性。",
+            "basis": "inferred"
+          }
+        ],
+        "rd_implications": [
+          {
+            "text": "可作为理解本组心血管态靶文献的理论背景，而非心血管疗效证据。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          },
+          {
+            "text": "后续研究可将状态评价与疾病、症状、生化指标靶点分别定义并验证。",
+            "evidence_boundary": "理论文献整理所得的研发参考，不构成人体疗效或用药结论。"
+          }
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "report": {
+        "schema_version": "1.0",
+        "ai_title": "态靶策略：连接中医整体调节与现代靶点",
+        "research_background": "该英文理论论文讨论中医诊疗标准化与个体化的结合，以及中西医整合的方法学框架。",
+        "research_objective": "介绍态靶策略的基本构成，并以糖尿病中医诊疗体系重构为例说明该理论。",
+        "study_design": "理论模型阐述与示例说明。并非心血管专门临床研究，摘要中的示例疾病为糖尿病。",
+        "core_results": [
+          "态靶策略以现代医学疾病概念为基础，结合中医调整病理状态的方法。",
+          "将中药药理学成果用于疾病、症状和生化指标三类靶点。",
+          "文章以糖尿病诊疗体系重构为示例，说明理论在中医标准化和个体化中的应用。"
+        ],
+        "limitations": [
+          "本文为理论论文，不提供心血管疾病临床干预证据。",
+          "糖尿病示例不能直接外推为冠心病、高血压或心衰的治疗有效性。"
+        ],
+        "rd_implications": [
+          "可作为理解本组心血管态靶文献的理论背景，而非心血管疗效证据。",
+          "后续研究可将状态评价与疾病、症状、生化指标靶点分别定义并验证。"
+        ],
+        "source_links": [
+          "https://pubmed.ncbi.nlm.nih.gov/33522191/",
+          "https://doi.org/10.19852/j.cnki.jtcm.2021.01.001"
+        ],
+        "confidence": 0.94,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "quality_gate": {
+        "schema_version": "1.0",
+        "decision": "pass",
+        "quality_score": 0.96,
+        "issues": [],
+        "confidence": 0.96,
+        "warnings": [],
+        "needs_human_review": false
+      },
+      "publication_batch_ids": [
+        "cardiovascular-state-target-20261224"
+      ],
+      "latest_edition_date": "2026-12-24",
+      "citation": "2021, 41(1): 1-5",
+      "collection_memberships": [],
+      "curated_content": true
     }
   ],
   "batches": [
+    {
+      "batch_id": "cardiovascular-state-target-20261224",
+      "edition_date": "2026-12-24",
+      "edition_type": "curated",
+      "title": "科研文献速递 2026-12-24 · 心血管态靶专题",
+      "status": "published",
+      "paper_ids": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "paper_count": 10
+    },
     {
       "batch_id": "ee50d89a-6d46-4a86-a976-20261224a001",
       "edition_date": "2026-12-24",
@@ -5502,26 +7352,38 @@
     {
       "edition_date": "2026-12-24",
       "slug": "2026-12-24",
-      "title": "科研文献速递 2026-12-24",
+      "title": "科研文献速递 2026-12-24 · 心血管态靶专题",
       "batch_ids": [
+        "cardiovascular-state-target-20261224",
         "ee50d89a-6d46-4a86-a976-20261224a001"
       ],
       "batch_statuses": [
+        "published",
         "draft"
       ],
       "paper_ids": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
         18,
         16,
         17,
         19
       ],
-      "paper_count": 4,
+      "paper_count": 14,
       "domain_counts": {
         "immune_health": 0,
         "healthy_aging": 4,
         "gut_health": 0,
         "musculoskeletal_health": 0,
-        "cardiovascular_health": 0,
+        "cardiovascular_health": 10,
         "weight_management": 0
       },
       "edition_label": "2026年第3期"
@@ -5617,13 +7479,23 @@
   },
   "sources": {
     "database_mode": "cumulative",
-    "publication_batch_count": 3,
+    "publication_batch_count": 4,
     "journal_metrics": {
       "version": "1.0",
       "metric_name": "Journal Impact Factor",
       "retrieved_at": "2026-09-03",
       "sha256": "83533f0e353a23e2d55ef51f4f7fe733d4dc6e26cdef3dd7c3fe3106d01c5772"
-    }
+    },
+    "curated_collections": [
+      {
+        "batch_id": "cardiovascular-state-target-20261224",
+        "path": "data/curated/2026-12-24_cardiovascular_state_target.json",
+        "sha256": "d2febcdf96bfe319561f4d90f344cef98aba5c288537ee1904fe7a764794fba4",
+        "selection": "用户指定材料中的第4—12项中文文献及英文 PMID 33522191；不按量化评分筛选。",
+        "publication_confirmation": "用户于2026-12-24明确要求整理并呈现到GitHub网页。",
+        "content_scope": "公开题录与摘要；所有核心发现均保留逐字证据。"
+      }
+    ]
   },
   "collections": {
     "version": "1.0",
